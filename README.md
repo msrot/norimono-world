@@ -2,9 +2,9 @@
 
 **[ダウンロードページを開く](https://msrot.github.io/norimono-world/)**
 
-[Windows 64ビット版をダウンロード（34.2 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-2c232ba76f0060975254/Norimono.exe)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-2c232ba76f0060975254)
+[Windows 64ビット版をダウンロード（ZIP・34.2 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-2c232ba76f0060975254/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-2c232ba76f0060975254)
 
-1. `Norimono.exe` だけを保存して開きます。試作版のため未署名です。
+1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約316 MBのデータを自動で取得します。インターネット接続と約800 MBの空き容量をご用意ください。GitHub へのログインは不要です。
 3. タイトル画面で「始めから」を選びます。次回からは同じファイルを開いてオフラインでも遊べます。
 
