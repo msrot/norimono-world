@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "Stratus",
+      "sha": "f3b689a0962aeb30582fd6d53497d7dea8e8b59733eb824c87bbf3fcd63c5b77",
+      "size": 6470847,
+      "raw": 23068672
+    },
+    {
+      "id": "Inscatter",
+      "sha": "29b2d172228339676d61cabea421f58914dda95c4be556bce00356362f5f4614",
+      "size": 1554208,
+      "raw": 23068672
+    },
+    {
+      "id": "Vapor",
+      "sha": "945a5400de892ee95ea50810cedff1eb44a99e8673609cdff9d6897cf97eb774",
+      "size": 8027224,
+      "raw": 8388608
+    },
+    {
+      "id": "Anvil",
+      "sha": "73ed4ed59d8df73684211e072798f63373bf57c91b70052aa200c6f3f9c14d8e",
+      "size": 3109329,
+      "raw": 12886016
+    },
+    {
+      "id": "StormSun",
+      "sha": "a997603b9e43869aacb22f4e8f1e4c812fad7f63f7c4da2c8ff0962c89abc1f9",
+      "size": 1333462,
+      "raw": 12886016
+    },
+    {
+      "id": "Polar",
+      "sha": "9f2c9f20a8d6ecc99ab49355d9225b604f5ff04fbf2c65101c36e204428ee6ac",
+      "size": 8980270,
+      "raw": 16777216
+    }
+  ]
+}

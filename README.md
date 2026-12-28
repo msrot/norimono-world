@@ -2,15 +2,30 @@
 
 ゲーム用の駅や街のデータを管理するリポジトリです。ゲーム本体やプレイヤーのセーブデータは含みません。
 
+## Windows 版の高画質データ
+
+タイトルの「設定」→「追加ダウンロード」から必要なものだけを選べます。以下の数値は初回取得時の目安です。
+
+- [雲・日射・夜空](v1/clouds/index.json) は約 29.5 MB です。ゲーム用に数値計算した立体雲と散乱光、星空などのデータを 6 個に分けています。
+- [4K の空](v1/sky/index.json) は約 47.7 MB です。時間帯別の HDR 環境マップ 5 枚です。Windows 用に BC6H 形式に変換し、縮小レベルを含めて格納しています。
+
+環境マップは [Poly Haven の CC0 素材](https://polyhaven.com/license) を使用しています。
+
+- [Table Mountain 2](https://polyhaven.com/a/table_mountain_2_puresky)
+- [Kloofendal 48d Partly Cloudy](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)
+- [Kloppenheim 06](https://polyhaven.com/a/kloppenheim_06_puresky)
+- [Syferfontein 6d Clear](https://polyhaven.com/a/syferfontein_6d_clear_puresky)
+- [Qwantani Moonrise](https://polyhaven.com/a/qwantani_moonrise_puresky)
+
 ## 立川駅の追加データ
 
-[管理ファイル](v1/tachikawa/index.json) から、改札階、ホーム、階段・エスカレーターの細部を取得できます。初回は約 3 MB です。ゲームのタイトル画面で「設定」から「立川駅の追加データ」を開きます。
+[管理ファイル](v1/tachikawa/index.json) から、改札階、ホーム、階段・エスカレーターの細部を取得できます。初回は約 3 MB です。ゲームのタイトル画面で「設定」→「追加ダウンロード」から「立川駅の細部」を開きます。
 
 ゲーム用にスクリプトで作成した立川駅の立体形状のうち、近距離で描画する部分を収録しています。写真、案内図、看板の画像、地理データベースは含みません。現実の施設とは異なる箇所があります。
 
-## 駅モデルの配信形式
+## 配信形式
 
-駅の部品を更新するときは、同じディレクトリに次のファイルを置きます。
+追加データを更新するときは、同じディレクトリに次のファイルを置きます。
 
 - `index.json` はデータ形式のバージョンと利用できる部品の一覧です。
 - `<sha>.gz` は部品ごとに gzip 圧縮したファイルです。ファイル名には圧縮後の SHA-256 を小文字の16進数で使用します。
@@ -23,12 +38,12 @@
 | sha | 圧縮ファイルの SHA-256 |
 | size | 圧縮後のバイト数 |
 | raw | 展開後のバイト数 |
-| base | 対応する同梱モデルの展開後の SHA-256 |
+| base | 駅モデルのみ。対応する同梱モデルの展開後の SHA-256 |
 
 ## 更新手順
 
 1. 配布するデータの出典と再配布条件を確認し、必要な表示を添えます。
-2. `python verify.py v1/tachikawa/index.json` で管理ファイルと各部品の整合性を検査します。
+2. `python verify.py` で管理ファイルと各部品の整合性を検査します。
 3. 新しい部品と管理ファイルを同じコミットで公開します。以前の版を利用する端末のため、既存の部品は残します。
 4. 問題があったら管理ファイルを以前の版に戻します。
 

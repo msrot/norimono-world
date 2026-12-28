@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "Day",
+      "sha": "17a8b3884b88a942fe23747c8d68c983c9f58131e4f07cb7fa04cb6383735d48",
+      "size": 10028387,
+      "raw": 11184848
+    },
+    {
+      "id": "Copper",
+      "sha": "eb915467f21321bddfcba0783e6e80f0e8df161b1e9e53d53b7134069d8494d0",
+      "size": 9808884,
+      "raw": 11184848
+    },
+    {
+      "id": "Honey",
+      "sha": "c1ed80e27379ae44436fd5f689ca6cc61d93bc14f017e1ffe2dfd5af69629577",
+      "size": 9223208,
+      "raw": 11184848
+    },
+    {
+      "id": "Embers",
+      "sha": "968003ba1401e497a6ddf415c88a95b24ec95252c8e790fbed5505f528287bce",
+      "size": 9288007,
+      "raw": 11184848
+    },
+    {
+      "id": "Moon",
+      "sha": "4474499d25943741c1c6b56f68d5a417c204e1f0923aceb199cc9407f52a304c",
+      "size": 9394158,
+      "raw": 11184848
+    }
+  ]
+}

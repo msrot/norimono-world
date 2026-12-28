@@ -7,7 +7,15 @@ import re
 import sys
 
 
+ENV = {
+    "clouds": dict(Stratus=23068672, Inscatter=23068672, Vapor=8388608, Polar=16777216,
+                   Anvil=12886016, StormSun=12886016),
+    "sky": dict.fromkeys(("Day","Copper","Honey","Embers","Moon"),11184848)
+}
+
+
 def check(path):
+    expected = ENV.get(path.parent.name)
     if path.stat().st_size > 65536:
         raise ValueError('Catalog too large')
     index = json.loads(path.read_text(encoding='utf-8'))
@@ -23,7 +31,9 @@ def check(path):
         seen.add(key)
         if not re.fullmatch('[0-9a-f]{64}', sha):
             raise ValueError(key)
-        if not re.fullmatch('[0-9a-f]{64}', item['base']):
+        if expected and expected.get(key) != item['raw']:
+            raise ValueError(key+' invalid dimensions')
+        if not expected and not re.fullmatch('[0-9a-f]{64}', item['base']):
             raise ValueError(key + ' base')
         obj = path.parent / (sha + '.gz')
         if obj.is_symlink() or not 0 < obj.stat().st_size == item['size'] <= 16 * 1024**2:
@@ -41,11 +51,14 @@ def check(path):
                 remaining -= len(chunk)
             if stream.read(1):
                 raise ValueError(key + ' oversized')
+    if expected and seen!=set(expected):
+        raise ValueError("Missing environment file")
     if path.parent.name == 'tachikawa' and seen != {'TachiAccess','TachiHall','TachiIsland'}:
         raise ValueError('Missing or unknown model')
     print('OK', len(seen), 'models')
 
 
 if __name__ == '__main__':
-    check(Path(sys.argv[1] if len(sys.argv) > 1 else 'v1/tachikawa/index.json'))
+    for path in ([Path(sys.argv[1])] if len(sys.argv)>1 else sorted(Path('v1').glob('*/index.json'))):
+        check(path)
 
