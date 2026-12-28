@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "fixtures",
+      "sha": "6931bd212b588abd01a123b836bfa6fe161a0705cfc6cdeae4c6b784822734b2",
+      "size": 5313254,
+      "raw": 6288054
+    },
+    {
+      "id": "food",
+      "sha": "aeb743dead33be6468e50e8eff3e5c8523e945ab05c8a3643d283964cc3fb168",
+      "size": 5878448,
+      "raw": 6288054
+    },
+    {
+      "id": "granite",
+      "sha": "309392fd5e13b51270a39c261ea6b15063d5f619102d94f58689983cd0269bfc",
+      "size": 944995,
+      "raw": 2359290
+    },
+    {
+      "id": "grit",
+      "sha": "d7883cf616bd365bf66bade5d44b8d1e5d71cf53644ffafa40c29cc04e85ea89",
+      "size": 2144410,
+      "raw": 2359290
+    },
+    {
+      "id": "paver",
+      "sha": "b9807138aceda2151bead556ab577ac6ccd9fb398635239bba800971957f9668",
+      "size": 867422,
+      "raw": 2359290
+    },
+    {
+      "id": "retail",
+      "sha": "57e74abbce8a2bdd04f6dadbace6d27a896a6dd8583eed3647f93ea5eecf15db",
+      "size": 5443385,
+      "raw": 6288054
+    },
+    {
+      "id": "shop",
+      "sha": "ac2f466641ab65f72fd33c2123b38c46d31437b32882d7c200afec9928f464f2",
+      "size": 4892230,
+      "raw": 6288054
+    },
+    {
+      "id": "slate",
+      "sha": "309392fd5e13b51270a39c261ea6b15063d5f619102d94f58689983cd0269bfc",
+      "size": 944995,
+      "raw": 2359290
+    },
+    {
+      "id": "stone",
+      "sha": "913e7b224a7a9f6329e56d047e286c833bce504355c23a07417e29f3fd391208",
+      "size": 1439403,
+      "raw": 2359290
+    }
+  ]
+}

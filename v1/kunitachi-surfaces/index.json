@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "kntcanopy",
+      "sha": "6244b73843697028e258061db75268e5d16896f4e5687172bf0fd488c1c0efac",
+      "size": 5463598,
+      "raw": 6288054
+    },
+    {
+      "id": "kntfixtures",
+      "sha": "6931bd212b588abd01a123b836bfa6fe161a0705cfc6cdeae4c6b784822734b2",
+      "size": 5313254,
+      "raw": 6288054
+    },
+    {
+      "id": "kntfood",
+      "sha": "aeb743dead33be6468e50e8eff3e5c8523e945ab05c8a3643d283964cc3fb168",
+      "size": 5878448,
+      "raw": 6288054
+    },
+    {
+      "id": "kntgranite",
+      "sha": "309392fd5e13b51270a39c261ea6b15063d5f619102d94f58689983cd0269bfc",
+      "size": 944995,
+      "raw": 2359290
+    },
+    {
+      "id": "kntoak",
+      "sha": "f0219c24f28ab401974f0375a5d798b96f7273d8cd04ff53235b5467bacd6241",
+      "size": 1220625,
+      "raw": 2359290
+    },
+    {
+      "id": "kntposter",
+      "sha": "561efcd28ac8a0a0f079898982a633068944d9f7163532a32c877b4b03aff1ad",
+      "size": 5090085,
+      "raw": 6291453
+    },
+    {
+      "id": "kntretail",
+      "sha": "57e74abbce8a2bdd04f6dadbace6d27a896a6dd8583eed3647f93ea5eecf15db",
+      "size": 5443385,
+      "raw": 6288054
+    },
+    {
+      "id": "kntshop",
+      "sha": "ac2f466641ab65f72fd33c2123b38c46d31437b32882d7c200afec9928f464f2",
+      "size": 4892230,
+      "raw": 6288054
+    },
+    {
+      "id": "kntstone",
+      "sha": "913e7b224a7a9f6329e56d047e286c833bce504355c23a07417e29f3fd391208",
+      "size": 1439403,
+      "raw": 2359290
+    }
+  ]
+}

@@ -14,6 +14,9 @@ ENV = {
 }
 
 
+ENV.update(json.loads(Path(__file__).with_name('surfaces.json').read_text()))
+
+
 def check(path):
     expected = ENV.get(path.parent.name)
     if path.stat().st_size > 65536:

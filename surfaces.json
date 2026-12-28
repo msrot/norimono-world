@@ -1,0 +1,45 @@
+{
+  "kunitachi-surfaces": {
+    "kntcanopy": 6288054,
+    "kntfixtures": 6288054,
+    "kntfood": 6288054,
+    "kntgranite": 2359290,
+    "kntoak": 2359290,
+    "kntposter": 6291453,
+    "kntretail": 6288054,
+    "kntshop": 6288054,
+    "kntstone": 2359290
+  },
+  "kokubunji-surfaces": {
+    "granite": 2359290,
+    "grit": 2359290,
+    "oak": 2359290,
+    "paver": 2359290,
+    "slate": 2359290,
+    "stone": 2359290
+  },
+  "nishikokubunji-surfaces": {
+    "fixtures": 6288054,
+    "food": 6288054,
+    "granite": 2359290,
+    "grit": 2359290,
+    "oak": 2359290,
+    "paver": 2359290,
+    "poster": 6291453,
+    "retail": 6288054,
+    "shop": 6288054,
+    "slate": 2359290,
+    "stone": 2359290
+  },
+  "mitaka-surfaces": {
+    "fixtures": 6288054,
+    "food": 6288054,
+    "granite": 2359290,
+    "grit": 2359290,
+    "paver": 2359290,
+    "retail": 6288054,
+    "shop": 6288054,
+    "slate": 2359290,
+    "stone": 2359290
+  }
+}
