@@ -1,6 +1,12 @@
-# のりものコレクション 地域データ
+# のりものコレクション
 
-ゲーム用の駅や街のデータを管理するリポジトリです。ゲーム本体やプレイヤーのセーブデータは含みません。
+**[Windows 64ビット版をダウンロード（34.2 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-2c232ba76f0060975254/Norimono.exe)**　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-2c232ba76f0060975254)
+
+1. `Norimono.exe` だけを保存して開きます。試作版のため未署名です。
+2. 初回は約316 MBのデータを自動で取得します。インターネット接続と約800 MBの空き容量をご用意ください。GitHub へのログインは不要です。
+3. タイトル画面で「始めから」を選びます。次回からは同じファイルを開いてオフラインでも遊べます。
+
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-2c232ba76f0060975254/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
