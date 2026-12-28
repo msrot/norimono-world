@@ -23,6 +23,8 @@ def check(path):
         seen.add(key)
         if not re.fullmatch('[0-9a-f]{64}', sha):
             raise ValueError(key)
+        if not re.fullmatch('[0-9a-f]{64}', item['base']):
+            raise ValueError(key + ' base')
         obj = path.parent / (sha + '.gz')
         if obj.is_symlink() or not 0 < obj.stat().st_size == item['size'] <= 16 * 1024**2:
             raise ValueError(key + ' size')
@@ -39,9 +41,11 @@ def check(path):
                 remaining -= len(chunk)
             if stream.read(1):
                 raise ValueError(key + ' oversized')
+    if path.parent.name == 'tachikawa' and seen != {'TachiAccess','TachiHall','TachiIsland'}:
+        raise ValueError('Missing or unknown model')
     print('OK', len(seen), 'models')
 
 
 if __name__ == '__main__':
-    check(Path(sys.argv[1] if len(sys.argv) > 1 else 'index.json'))
+    check(Path(sys.argv[1] if len(sys.argv) > 1 else 'v1/tachikawa/index.json'))
 

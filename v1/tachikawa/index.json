@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "TachiAccess",
+      "sha": "a388e167f0ac198c6092d8d2da15dd9793dfff6dadf46e4713c0749a5f46fcc2",
+      "size": 90784,
+      "raw": 324416,
+      "base": "2bc03c3ce5f45f039578befe8dc41e1e18ec67e3f26bb5c173a61c021527cc14"
+    },
+    {
+      "id": "TachiHall",
+      "sha": "17ec52a858cdbd6754e8d96abf4514ca7ff2f3b379c1d841736e9739ce4f0a44",
+      "size": 1315506,
+      "raw": 5361812,
+      "base": "e5ecace3bceba42d1629ccd1bc4a4dcba032554680a904e2b71eef4271301b76"
+    },
+    {
+      "id": "TachiIsland",
+      "sha": "ddd8fc8cb6ecc5490708d99369436a186049250f4a29ad3c9c9a880ef2426e73",
+      "size": 1551077,
+      "raw": 5180528,
+      "base": "bbd5c0647b74565b09442b08d5d99b927bad34588ba38be8121cc023c711ae42"
+    }
+  ]
+}
