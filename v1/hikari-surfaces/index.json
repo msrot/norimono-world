@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "granite",
+      "sha": "309392fd5e13b51270a39c261ea6b15063d5f619102d94f58689983cd0269bfc",
+      "size": 944995,
+      "raw": 2359290
+    },
+    {
+      "id": "grit",
+      "sha": "d7883cf616bd365bf66bade5d44b8d1e5d71cf53644ffafa40c29cc04e85ea89",
+      "size": 2144410,
+      "raw": 2359290
+    },
+    {
+      "id": "oak",
+      "sha": "f0219c24f28ab401974f0375a5d798b96f7273d8cd04ff53235b5467bacd6241",
+      "size": 1220625,
+      "raw": 2359290
+    },
+    {
+      "id": "paver",
+      "sha": "b9807138aceda2151bead556ab577ac6ccd9fb398635239bba800971957f9668",
+      "size": 867422,
+      "raw": 2359290
+    },
+    {
+      "id": "grate",
+      "sha": "ccf4087e10b1d63ebf8360bdd4ce8433c5bb9b17e24e03d47d7db1c4df2f70eb",
+      "size": 313458,
+      "raw": 589818
+    },
+    {
+      "id": "lath",
+      "sha": "7cdd39a6c903cdbb34b1e61e66ad16e1fb0d5546ddce6b041c3db75becfe455c",
+      "size": 182381,
+      "raw": 589818
+    },
+    {
+      "id": "rib",
+      "sha": "98f66ec3d7d226ebeea1464a0fa3815e802e335a8c788a5607b821158038d556",
+      "size": 83185,
+      "raw": 589818
+    },
+    {
+      "id": "weave",
+      "sha": "a60e63c487004222f433ce474b348f3e9cb9a992dd53e52b510cc3434c5ac402",
+      "size": 210825,
+      "raw": 589818
+    }
+  ]
+}

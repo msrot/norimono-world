@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "maphome",
+      "sha": "b20ef476ebea40533353b9a96315ffcb4a1db37e9d8f86591d9984c7ed277364",
+      "size": 9950667,
+      "raw": 11184824
+    },
+    {
+      "id": "mapinsets",
+      "sha": "db60d131c84adc9e75878b0239eeda97a9ebb75c2acb7d78d36a0cbd6849d6e6",
+      "size": 8589158,
+      "raw": 11184824
+    }
+  ]
+}

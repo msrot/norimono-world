@@ -41,5 +41,22 @@
     "shop": 6288054,
     "slate": 2359290,
     "stone": 2359290
+  },
+  "hikari-surfaces": {
+    "granite": 2359290,
+    "grit": 2359290,
+    "oak": 2359290,
+    "paver": 2359290,
+    "grate": 589818,
+    "lath": 589818,
+    "rib": 589818,
+    "weave": 589818
+  },
+  "kunitachi-light": {
+    "kntlight": 16777216
+  },
+  "tama-photo": {
+    "maphome": 11184824,
+    "mapinsets": 11184824
   }
 }

@@ -6,7 +6,10 @@
 
 タイトルの「設定」→「追加ダウンロード」から必要なものだけを選べます。以下の数値は初回取得時の目安です。
 
-- 駅の内装は [国立](v1/kunitachi-surfaces/index.json) 約36 MB、[国分寺](v1/kokubunji-surfaces/index.json) 約8 MB、[西国分寺](v1/nishikokubunji-surfaces/index.json) 約34 MB、[三鷹](v1/mitaka-surfaces/index.json) 約28 MBです。床や壁の模様、生成画像による商品棚などを収録しています。Windows 版の RGB24 データを縮小レベルごとに並べています。更新時は画像の寸法・形式・順序を維持し、展開後のサイズを surfaces.json で確認します。
+- [詳細な写真地図](v1/tama-photo/index.json) は約19 MBです。出典は[国土地理院の地理院タイル「全国最新写真（シームレス）」](https://maps.gsi.go.jp/development/ichiran.html#seamlessphoto)です。多摩地域の画像を切り出し、ゲームの座標に合わせて再投影・合成し、DXT1 の縮小レベルを含む形式に変換しました。
+- [ひかりプラザの内装](v1/hikari-surfaces/index.json) は約6 MBです。床や壁などの模様を RGB24 形式で収録しています。
+- [国立駅の照明](v1/kunitachi-light/index.json) は約10 MBです。駅モデルで計算した照明を BC7 形式で収録しています。
+- 駅の内装は [国立](v1/kunitachi-surfaces/index.json) 約36 MB、[国分寺](v1/kokubunji-surfaces/index.json) 約7 MB、[西国分寺](v1/nishikokubunji-surfaces/index.json) 約33 MB、[三鷹](v1/mitaka-surfaces/index.json) 約27 MBです。床や壁の模様、生成画像による商品棚などを収録しています。Windows 版の RGB24 データを縮小レベルごとに並べています。更新時は画像の寸法・形式・順序を維持し、展開後のサイズを surfaces.json で確認します。
 - [雲・日射・夜空](v1/clouds/index.json) は約 29.5 MB です。ゲーム用に数値計算した立体雲と散乱光、星空などのデータを 6 個に分けています。
 - [4K の空](v1/sky/index.json) は約 47.7 MB です。時間帯別の HDR 環境マップ 5 枚です。Windows 用に BC6H 形式に変換し、縮小レベルを含めて格納しています。
 

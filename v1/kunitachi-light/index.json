@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "kntlight",
+      "sha": "d46e2cb6e777cb462b5c8c520fe214dc73c20fee1da1743dc25fbe7ffc5d176f",
+      "size": 9977741,
+      "raw": 16777216
+    }
+  ]
+}
