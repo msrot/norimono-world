@@ -2,6 +2,16 @@
 
 **[ダウンロードページを開く](https://msrot.github.io/norimono-world/)**
 
+## Android 版
+
+[Android 版をダウンロード（APK・37.3 MB）](https://github.com/msrot/norimono-world/releases/download/android-content-dddf9bb14455a5486630/Norimono-Android-0.1.0.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-content-dddf9bb14455a5486630)
+
+Android 8.0 以降の 64ビット ARM 端末向けです。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+
+タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
+
+## Windows 版
+
 [Windows 64ビット版をダウンロード（ZIP・34.2 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-ece4aac1276137d29f8c/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-ece4aac1276137d29f8c)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。

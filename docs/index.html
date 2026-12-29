@@ -1,8 +1,10 @@
 <!doctype html>
 <html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>のりものコレクション｜Windows 版ダウンロード</title>
-<meta name="description" content="旧国立駅舎から出発。街を歩き、乗り物を呼び出し、空へ。のりものコレクション Windows 試作版のダウンロードと遊び方。">
+<title>のりものコレクション｜Android・Windows 版ダウンロード</title>
+<meta name="description" content="旧国立駅舎から出発。街を歩き、乗り物を呼び出し、空へ。のりものコレクション Android・Windows 試作版のダウンロードと遊び方。">
+<link rel="icon" type="image/png" sizes="192x192" href="norimono-icon.png">
+<link rel="apple-touch-icon" href="norimono-icon.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fffcf4;color:#15364d;font:16px/1.8 "Yu Gothic UI","Hiragino Sans",Meiryo,sans-serif}main,header,footer{width:min(1120px,90%);margin:auto}header,footer,.btn{display:flex;align-items:center}header,footer{justify-content:space-between;padding:22px 0;font-size:14px}header{border-bottom:1px solid #d2dbd4;gap:12px}a{color:#08665d;text-underline-offset:4px}header a{font-weight:bold;white-space:nowrap}
 .hero{display:grid;position:relative;isolation:isolate;width:100%;aspect-ratio:2;align-content:space-between;grid-template-columns:100%;row-gap:16px;margin:24px 0}
@@ -33,26 +35,64 @@ h1{width:36%;margin:3.5% 0 0 3.5%}
   h1{grid-area:mark;width:min(82%,312px);margin:0 auto}
   .scene{aspect-ratio:1.56;object-position:91% center}
 }
+
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:#133662;font-size:17px}
+.brand img{width:46px;height:46px;border-radius:12px;box-shadow:0 2px 4px #04153e22}
+header{padding:13px 0}
+.downloads{display:grid;gap:14px}
+.downloads .btn{width:100%;display:flex;justify-content:flex-start;gap:10px;padding:11px 17px;line-height:1.6;letter-spacing:.01em}
+.btn small{margin-left:auto;font-weight:600;white-space:nowrap}
+.btn.android{background:#087262;box-shadow:0 4px #02463c}
+.btn.windows{background:#15569c;box-shadow:0 4px #0d3264}
+.btn.android:hover{background:#005d50}.btn.windows:hover{background:#103f77}
+.btn:focus-visible,summary:focus-visible{outline:3px solid #eb7200;outline-offset:5px}
+.note{line-height:1.65}
+.guide p+p{margin-top:7px}
+@media(min-width:960px) and (max-width:1119px){
+  .downloads .btn{padding:9px 12px;gap:8px}
+  .intro{width:38%}.hero{row-gap:10px}.lead{margin-bottom:10px}
+}
+@media(max-width:959px){
+  .downloads{max-width:460px;margin:0 auto}
+  .downloads .btn{padding:14px 20px}
+  .note{font-size:14px}
+}
+@media(max-width:480px){
+  .brand{font-size:14px;gap:7px}.brand img{width:38px;height:38px}
+  header{font-size:12px}.intro .lead{font-size:14px}
+  .downloads .btn{font-size:16px;gap:8px;padding:14px}
+  .btn small,.note{font-size:13px}
+}
+@media(max-width:360px){
+  .brand{font-size:13px}.brand img{width:32px;height:32px}
+  .downloads .btn{padding:12px 10px;gap:6px}
+  .btn small{font-size:12px}
+}
 </style></head><body>
-<header><span class="badge">Windows 64ビット・ポータブル試作版</span><a href="#help">開けないとき</a></header>
+<header><span class="brand"><img src="norimono-icon.png" alt="" width="46" height="46">のりものコレクション</span><a href="#help">開けないとき</a></header>
 <main><section class="hero">
 <h1><img class="logo" src="norimono-logo.png" width="1836" height="857" alt="のりものコレクション" fetchpriority="high"></h1>
 <div class="intro">
 <p class="lead">旧国立駅舎から、街へ、空へ。<br>好きな乗り物を呼び出して、多摩を探検しよう。</p>
-<a class="btn" href="https://github.com/msrot/norimono-world/releases/download/win-content-ece4aac1276137d29f8c/Norimono.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>ZIP をダウンロード <small>34.2 MB</small></a>
-<p class="note">初回起動時に約318 MBを追加で取得します。<br>空き容量は1 GB以上を推奨します。ログイン不要です。</p>
+<div class="downloads" aria-label="ダウンロード">
+<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-content-dddf9bb14455a5486630/Norimono-Android-0.1.0.apk" aria-label="Android 版をダウンロード、APK、37.3 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.3 MB</small></a>
+<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-ece4aac1276137d29f8c/Norimono.zip" aria-label="Windows 64ビット版をダウンロード、ZIP、34.2 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.2 MB</small></a>
+</div>
+<p class="note">初回起動時にゲームデータを取得します。<br>Android 約306 MB ／ Windows 約318 MB</p>
 </div><img class="scene" src="kunitachi-departure.jpg" width="1774" height="887" alt="桜に囲まれた旧国立駅舎の前を走るトゥクトゥク。高架には中央線、青空には赤いプロペラ機。" fetchpriority="high"></section>
 <section class="guide"><h2>遊び始めるまで</h2><ol>
-<li><h3><b>1</b>ZIP を保存して展開</h3><p>「Norimono.zip」を保存し、右クリックして「すべて展開」→「展開」を選びます。</p></li>
-<li><h3><b>2</b>初回データを取得</h3><p>展開先の「Norimono.exe」をダブルクリック。地図や駅のデータを自動で取得します。</p></li>
+<li><h3><b>1</b>端末に合わせて準備</h3><p><strong>Android</strong> は APK を保存し、開いてインストールします。</p><p><strong>Windows</strong> は ZIP を保存し、右クリックして「すべて展開」を選びます。</p></li>
+<li><h3><b>2</b>初回データを取得</h3><p>Android は赤い飛行機のアイコンをタップ。Windows は展開した「Norimono.exe」を開きます。地図・駅・乗り物の取得には Wi-Fi と 1 GB 以上の空き容量をおすすめします。ログインは不要です。</p></li>
 <li><h3><b>3</b>街に出発</h3><p>「始めから」を選び、徒歩画面の「装備」→「コレクション」で乗り物を呼び出します。次回からはオフラインでも遊べます。</p></li>
 </ol></section>
 <section class="faq" id="help"><h2>開けないときは</h2>
-<details open><summary>ボタンを押してもゲームが始まりません</summary><p>ボタンを押すとファイルが保存されます。Windows キーと E キーを同時に押して「ダウンロード」を開き、「Norimono.zip」を探してください。右クリックで「すべて展開」を選び、展開したフォルダーの中にある「Norimono.exe」を開きます。拡張子が非表示の場合は、種類が「アプリケーション」の「Norimono」を選んでください。</p></details>
+<details><summary>Android 版の対応機種とインストール方法は？</summary><p>Android 8.0 以降の 64ビット ARM 端末向けの試作版です。Google Play を経由せず、このページから APK を直接配布しています。ダウンロードした「Norimono-Android-0.1.0.apk」を開いてください。インストール時に確認画面が出る場合があります。入手元を確かめ、不明な警告が出た場合は中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/android-content-dddf9bb14455a5486630">配布元で SHA-256 を確認する</a></p></details>
+<details><summary>Android 版の更新でセーブは残りますか？</summary><p>「のりものコレクション」は旧「Shoma Space Program」と別のアプリです。以前のセーブは自動で移行されません。今後の更新では「のりものコレクション」を削除せずに、新しい APK を開いてください。アプリを削除するとセーブや取得したデータも消えます。</p></details>
+<details><summary>Windows でボタンを押してもゲームが始まりません</summary><p>ボタンを押すとファイルが保存されます。Windows キーと E キーを同時に押して「ダウンロード」を開き、「Norimono.zip」を探してください。右クリックで「すべて展開」を選び、展開したフォルダーの中にある「Norimono.exe」を開きます。拡張子が非表示の場合は、種類が「アプリケーション」の「Norimono」を選んでください。</p></details>
 <details><summary>Windows やブラウザーに警告が出ます</summary><p>ZIP の中の実行ファイルは未署名です。保存時や起動時に警告が出る場合があります。警告が出たら保護機能は有効のままにして、表示された文面をご確認ください。入手元やファイルに不安がある場合は実行を中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/win-content-ece4aac1276137d29f8c">配布元で SHA-256 を確認する</a></p></details>
-<details><summary>初回データの取得が途中で止まりました</summary><p>インターネット接続と展開先のドライブの空き容量を確認し、「再試行」を押してください。確認済みの分割ファイルは再利用されます。</p></details>
-<details><summary>以前のポータブル版から更新するには？</summary><p>ゲームを終了し、新しい ZIP を展開します。これまでの NorimonoData フォルダーを残して、その隣の Norimono.exe を新しいファイルに置き換えてください。初回はデータを再取得します。今回の版からは、起動後に初めて街を読み込むときに<a href="https://github.com/msrot/norimono-world/tree/main/v2">駅とオブジェクトの更新</a>を確認します。通信できない場合は、すでに取得したデータで遊べます。</p></details>
-<details><summary>データの保存先と移動方法は？</summary><p>書き込み可能な専用フォルダーに展開してください。ゲーム本体、追加データ、セーブは Norimono.exe の隣の NorimonoData に保存されます。移動する場合はゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。</p></details>
-<details><summary>スマホやタブレットで遊べますか？</summary><p>今回の配布は Windows 64ビット版です。Android、iPhone、iPad、ブラウザー版はまだ公開していません。</p></details>
+<details><summary>初回データの取得が途中で止まりました</summary><p>通信と空き容量を確認して、Android は画面をタップ、Windows は「再試行」を押します。取得と確認が済んだ分は再利用します。</p></details>
+<details><summary>Windows のポータブル版を更新するには？</summary><p>ゲームを終了し、新しい ZIP を展開します。これまでの NorimonoData フォルダーを残して、その隣の Norimono.exe を新しいファイルに置き換えてください。初回はデータを再取得します。今回の版からは、起動後に初めて街を読み込むときに<a href="https://github.com/msrot/norimono-world/tree/main/v2">駅とオブジェクトの更新</a>を確認します。通信できない場合は、すでに取得したデータで遊べます。</p></details>
+<details><summary>Windows のデータの保存先と移動方法は？</summary><p>書き込み可能な専用フォルダーに展開してください。ゲーム本体、追加データ、セーブは Norimono.exe の隣の NorimonoData に保存されます。移動する場合はゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。</p></details>
+<details><summary>対応している端末は？</summary><p>Android の 64ビット ARM 端末と Windows 64ビットのパソコンに対応しています。iPhone、iPad、ブラウザー向けの配布はありません。</p></details>
 </section></main><footer><span>のりものコレクション</span><div><a href="https://github.com/msrot/norimono-world/releases">リリース一覧</a><a href="https://github.com/msrot/norimono-world/blob/main/CREDITS.md">出典・利用条件</a><a href="https://github.com/msrot/norimono-world">GitHub</a></div></footer>
 </body></html>
