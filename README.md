@@ -2,6 +2,14 @@
 
 **[ダウンロードページを開く](https://msrot.github.io/norimono-world/)**
 
+## 武蔵国分寺公園
+
+[3Dフロアマップを見る](https://msrot.github.io/norimono-world/musashi-kokubunji/map.html)　・　[公園を歩く](https://msrot.github.io/norimono-world/musashi-kokubunji/)　・　[であい橋から始める](https://msrot.github.io/norimono-world/musashi-kokubunji/#walk/deai)
+
+Windows・iPad・Android のブラウザーで、泉地区と西元地区の40地点を選べます。「場所を探す」で目的地を選び、「ここから歩く」を押すと地上の視点に切り替わります。
+
+対応するアプリでは、オンラインでアプリを起動し直して街を開き、地図で「武蔵国分寺公園（であい橋）」を選んでください。最初に近くへ移動すると、公園のモデル約6.4 MBを取得します。[配信内容と表示上の注意](v3/README.md)
+
 ## 施設と共通オブジェクトの自動更新
 
 Windows・Android 版 0.1.1 は、起動後に初めて街を読み込むときに[施設と共通オブジェクトの追加・更新](v3/README.md)を確認します。地図で周辺の施設を探して移動先に選ぶか、近くまで行くと、必要なモデルを取得します。プレイ中に公開された変更は次回起動時に確認します。[既存の駅の配信](v2/README.md)も継続します。

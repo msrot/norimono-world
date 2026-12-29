@@ -68,6 +68,15 @@ header{padding:13px 0}
   .downloads .btn{padding:12px 10px;gap:6px}
   .btn small{font-size:12px}
 }
+
+.park-visit{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#f2f8ef;border:1px solid #cee0d4;border-radius:18px;margin:18px 0;padding:16px 22px}
+.park-visit h2{font-size:20px;margin:0 0 3px;line-height:1.4;color:#17453c}
+.park-visit p{font-size:14px;line-height:1.6;margin:0}
+.park-visit nav{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.park-visit a{background:#fff;border:1px solid #b4d0bc;color:#00584e;border-radius:12px;padding:12px 14px;font-weight:700;font-size:14px;text-decoration:none}
+.park-visit a:last-child{color:white;background:#00695d;border-color:#00695d}
+.park-visit a:hover{text-decoration:underline}
+@media(max-width:780px){.park-visit{align-items:stretch;flex-direction:column;padding:17px;gap:12px}.park-visit a{padding:12px 5px;flex:1;text-align:center;font-size:clamp(12px,3.55vw,15px)}}
 </style></head><body>
 <header><span class="brand"><img src="norimono-icon.png" alt="" width="46" height="46">のりものコレクション</span><a href="#help">更新方法・ヘルプ</a></header>
 <main><section class="hero">
@@ -80,6 +89,10 @@ header{padding:13px 0}
 </div>
 <p class="note">初回起動時にゲームデータを取得します。<br>Android 約306 MB ／ Windows 約318 MB</p>
 </div><img class="scene" src="kunitachi-departure.jpg" width="1774" height="887" alt="桜に囲まれた旧国立駅舎の前を走るトゥクトゥク。高架には中央線、青空には赤いプロペラ機。" fetchpriority="high"></section>
+<section class="park-visit" aria-labelledby="park-title">
+<div><h2 id="park-title">武蔵国分寺公園を歩こう</h2><p>Windows・iPad・Android のブラウザーで、武蔵の池やふれあい橋を巡れます。</p></div>
+<nav aria-label="武蔵国分寺公園"><a href="musashi-kokubunji/map.html">3Dフロアマップ</a><a href="musashi-kokubunji/">3Dで散策</a></nav>
+</section>
 <section class="guide"><h2>遊び始めるまで</h2><ol>
 <li><h3><b>1</b>端末に合わせて準備</h3><p><strong>Android</strong> は APK を保存し、開いてインストールします。</p><p><strong>Windows</strong> は ZIP を保存し、右クリックして「すべて展開」を選びます。</p></li>
 <li><h3><b>2</b>初回データを取得</h3><p>Android は赤い飛行機のアイコンをタップ。Windows は展開した「Norimono.exe」を開きます。地図・駅・乗り物の取得には Wi-Fi と 1 GB 以上の空き容量をおすすめします。ログインは不要です。</p></li>
@@ -94,6 +107,6 @@ header{padding:13px 0}
 <details><summary>初回データの取得が途中で止まりました</summary><p>通信と空き容量を確認して、Android は画面をタップ、Windows は「再試行」を押します。取得と確認が済んだ分は再利用します。</p></details>
 <details><summary>Windows のポータブル版を更新するには？</summary><p>ゲームを終了し、新しい ZIP を展開します。これまでの NorimonoData フォルダーを残して、その隣の Norimono.exe を新しいファイルに置き換えてください。初回に約318 MBのゲームデータを再取得します。その後は、すでに取得したデータでオフラインでも遊べます。</p></details>
 <details><summary>Windows のデータの保存先と移動方法は？</summary><p>書き込み可能な専用フォルダーに展開してください。ゲーム本体、追加データ、セーブは Norimono.exe の隣の NorimonoData に保存されます。移動する場合はゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。</p></details>
-<details><summary>対応している端末は？</summary><p>Android の 64ビット ARM 端末と Windows 64ビットのパソコンに対応しています。iPhone、iPad、ブラウザー向けの配布はありません。</p></details>
+<details><summary>対応している端末は？</summary><p>Android の 64ビット ARM 端末と Windows 64ビットのパソコンに対応しています。武蔵国分寺公園の3Dフロアマップと散策は、iPad でもブラウザーから開けます。</p></details>
 </section></main><footer><span>のりものコレクション</span><div><a href="https://github.com/msrot/norimono-world/releases">リリース一覧</a><a href="https://github.com/msrot/norimono-world/blob/main/CREDITS.md">出典・利用条件</a><a href="https://github.com/msrot/norimono-world">GitHub</a></div></footer>
 </body></html>
