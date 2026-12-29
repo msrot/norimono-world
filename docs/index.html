@@ -84,13 +84,13 @@ header{padding:13px 0}
 <div class="intro">
 <p class="lead">旧国立駅舎から、街へ、空へ。<br>好きな乗り物を呼び出して、多摩を探検しよう。</p>
 <div class="downloads" aria-label="ダウンロード">
-<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-content-4f427fc8eb2a725028c7/Norimono-Android-0.1.1.apk" aria-label="Android 版をダウンロード、APK、37.4 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.4 MB</small></a>
-<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-433909c120f1d575e2e3/Norimono.zip" aria-label="Windows 64ビット版をダウンロード、ZIP、34.9 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.9 MB</small></a>
+<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-content-ab0fd0a13f44e783062b/Norimono-Android-0.1.3.apk" aria-label="Android 版をダウンロード、APK、37.4 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.4 MB</small></a>
+<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-6e44e5d8635a9bf4aa45/Norimono.zip" aria-label="Windows 64ビット版をダウンロード、ZIP、34.9 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.9 MB</small></a>
 </div>
 <p class="note">初回起動時にゲームデータを取得します。<br>Android 約306 MB ／ Windows 約318 MB</p>
 </div><img class="scene" src="kunitachi-departure.jpg" width="1774" height="887" alt="桜に囲まれた旧国立駅舎の前を走るトゥクトゥク。高架には中央線、青空には赤いプロペラ機。" fetchpriority="high"></section>
 <section class="park-visit" aria-labelledby="park-title">
-<div><h2 id="park-title">武蔵国分寺公園を歩こう</h2><p>Windows・iPad・Android のブラウザーで、武蔵の池やふれあい橋を巡れます。</p></div>
+<div><h2 id="park-title">武蔵国分寺公園を歩こう</h2><p>Windows・Android 版 0.1.3 では、であい橋に着いたら右上の地図ボタンから「施設マップ」を開けます。iPad でもブラウザーで40地点を巡れます。</p></div>
 <nav aria-label="武蔵国分寺公園"><a href="musashi-kokubunji/map.html">3Dフロアマップ</a><a href="musashi-kokubunji/">3Dで散策</a></nav>
 </section>
 <section class="guide"><h2>遊び始めるまで</h2><ol>
@@ -99,11 +99,12 @@ header{padding:13px 0}
 <li><h3><b>3</b>街に出発</h3><p>「始めから」を選び、徒歩画面の「装備」→「コレクション」で乗り物を呼び出します。次回からはオフラインでも遊べます。</p></li>
 </ol></section>
 <section class="faq" id="help"><h2>更新方法とよくある質問</h2>
-<details><summary>施設やオブジェクトが追加されたら、どうすればいいですか？</summary><p>対応版ではアプリの起動後、最初に街に入るときに<a href="https://github.com/msrot/norimono-world/tree/main/v3">施設と共通オブジェクトの追加・更新</a>を自動で確認します。新しい施設は、地図で周辺を見ると名前が表示されます。近づくか移動先に選ぶと、必要なモデルを取得します。プレイ中に公開された変更は次の起動時に確認します。新しい動作にはアプリの更新が必要な場合があります。</p></details>
-<details><summary>Android 版の対応機種とインストール方法は？</summary><p>Android 8.0 以降の 64ビット ARM 端末向けの試作版です。Google Play を経由せず、このページから APK を直接配布しています。ダウンロードした「Norimono-Android-0.1.1.apk」を開いてください。インストール時に確認画面が出る場合があります。入手元を確かめ、不明な警告が出た場合は中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/android-content-4f427fc8eb2a725028c7">配布元で SHA-256 を確認する</a></p></details>
-<details><summary>Android 版の更新でセーブは残りますか？</summary><p>「のりものコレクション」は旧「Shoma Space Program」と別のアプリです。以前のセーブは自動で移行されません。0.1.0 から更新する場合は「のりものコレクション」を削除せずに、新しい APK を開いてください。初回に約306 MBのゲームデータを再取得します。アプリを削除するとセーブや取得したデータも消えます。</p></details>
+<details><summary>公園の3Dフロアマップはどこで開けますか？</summary><p>Windows・Android 版を 0.1.3 以降に更新し、オンラインで街を開きます。地図で「武蔵国分寺公園（であい橋）」を選び、到着後に徒歩画面の右上の地図ボタンを押してください。「施設マップ」で全景・泉地区・西元地区・池と橋を切り替えられます。「場所一覧」から行き先を選び、「ここへ移動」を押すと園内を移動できます。橋の下の道路では街の地図が開きます。</p></details>
+<details><summary>施設やオブジェクトが追加されたら、どうすればいいですか？</summary><p>対応版ではアプリの起動後、最初に街に入るときに<a href="https://github.com/msrot/norimono-world/tree/main/v3">施設と共通オブジェクトの追加・更新</a>を自動で確認します。新しい施設は、地図で周辺を見ると名前が表示されます。施設に近づくか移動先に選ぶと、必要なモデルと案内図を取得します。0.1.3 以降は、案内図付きの施設が追加されるたびにアプリを更新する必要はありません。プレイ中に公開された変更は次の起動時に確認します。新しい動作にはアプリの更新が必要な場合があります。</p></details>
+<details><summary>Android 版の対応機種とインストール方法は？</summary><p>Android 8.0 以降の 64ビット ARM 端末向けの試作版です。Google Play を経由せず、このページから APK を直接配布しています。ダウンロードした「Norimono-Android-0.1.3.apk」を開いてください。インストール時に確認画面が出る場合があります。入手元を確かめ、不明な警告が出た場合は中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/android-content-ab0fd0a13f44e783062b">配布元で SHA-256 を確認する</a></p></details>
+<details><summary>Android 版の更新でセーブは残りますか？</summary><p>「のりものコレクション」は旧「Shoma Space Program」と別のアプリです。以前のセーブは自動で移行されません。旧版から更新する場合は「のりものコレクション」を削除せずに、新しい APK を開いてください。初回に約306 MBのゲームデータを再取得します。アプリを削除するとセーブや取得したデータも消えます。</p></details>
 <details><summary>Windows でボタンを押してもゲームが始まりません</summary><p>ボタンを押すとファイルが保存されます。Windows キーと E キーを同時に押して「ダウンロード」を開き、「Norimono.zip」を探してください。右クリックで「すべて展開」を選び、展開したフォルダーの中にある「Norimono.exe」を開きます。拡張子が非表示の場合は、種類が「アプリケーション」の「Norimono」を選んでください。</p></details>
-<details><summary>Windows やブラウザーに警告が出ます</summary><p>ZIP の中の実行ファイルは未署名です。保存時や起動時に警告が出る場合があります。警告が出たら保護機能は有効のままにして、表示された文面をご確認ください。入手元やファイルに不安がある場合は実行を中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/win-content-433909c120f1d575e2e3">配布元で SHA-256 を確認する</a></p></details>
+<details><summary>Windows やブラウザーに警告が出ます</summary><p>ZIP の中の実行ファイルは未署名です。保存時や起動時に警告が出る場合があります。警告が出たら保護機能は有効のままにして、表示された文面をご確認ください。入手元やファイルに不安がある場合は実行を中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/win-content-6e44e5d8635a9bf4aa45">配布元で SHA-256 を確認する</a></p></details>
 <details><summary>初回データの取得が途中で止まりました</summary><p>通信と空き容量を確認して、Android は画面をタップ、Windows は「再試行」を押します。取得と確認が済んだ分は再利用します。</p></details>
 <details><summary>Windows のポータブル版を更新するには？</summary><p>ゲームを終了し、新しい ZIP を展開します。これまでの NorimonoData フォルダーを残して、その隣の Norimono.exe を新しいファイルに置き換えてください。初回に約318 MBのゲームデータを再取得します。その後は、すでに取得したデータでオフラインでも遊べます。</p></details>
 <details><summary>Windows のデータの保存先と移動方法は？</summary><p>書き込み可能な専用フォルダーに展開してください。ゲーム本体、追加データ、セーブは Norimono.exe の隣の NorimonoData に保存されます。移動する場合はゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。</p></details>
