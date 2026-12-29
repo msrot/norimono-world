@@ -2,17 +2,21 @@
 
 **[ダウンロードページを開く](https://msrot.github.io/norimono-world/)**
 
+## 施設と共通オブジェクトの自動更新
+
+Windows・Android 版 0.1.1 は、起動後に初めて街を読み込むときに[施設と共通オブジェクトの追加・更新](v3/README.md)を確認します。地図で周辺の施設を探して移動先に選ぶか、近くまで行くと、必要なモデルを取得します。プレイ中に公開された変更は次回起動時に確認します。[既存の駅の配信](v2/README.md)も継続します。
+
 ## Android 版
 
-[Android 版をダウンロード（APK・37.3 MB）](https://github.com/msrot/norimono-world/releases/download/android-content-dddf9bb14455a5486630/Norimono-Android-0.1.0.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-content-dddf9bb14455a5486630)
+[Android 版をダウンロード（APK・37.4 MB）](https://github.com/msrot/norimono-world/releases/download/android-content-4f427fc8eb2a725028c7/Norimono-Android-0.1.1.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-content-4f427fc8eb2a725028c7)
 
-Android 8.0 以降の 64ビット ARM 端末向けです。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+Android 8.0 以降の 64ビット ARM 端末向けです。0.1.0 をお使いの場合は、旧版を削除せずに APK を上書きインストールしてください。今回の更新時は初回データを再取得します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
 
 タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
 
 ## Windows 版
 
-[Windows 64ビット版をダウンロード（ZIP・34.2 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-ece4aac1276137d29f8c/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-ece4aac1276137d29f8c)
+[Windows 64ビット版をダウンロード（ZIP・34.9 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-433909c120f1d575e2e3/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-433909c120f1d575e2e3)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約318 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
@@ -20,9 +24,9 @@ Android 8.0 以降の 64ビット ARM 端末向けです。APK を開いてイ�
 
 ゲーム本体・追加データ・セーブは起動ファイルの隣の `NorimonoData` に保存します。移動するときはゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。
 
-**ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の版から、起動後に初めて街を読み込むときに[駅とオブジェクトの更新](v2/README.md)を確認します。国立駅では券売機の表示と、エスカレーターの乗降口などのちらつきを修正しました。
+**ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-ece4aac1276137d29f8c/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-433909c120f1d575e2e3/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
