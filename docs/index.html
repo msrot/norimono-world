@@ -5,19 +5,33 @@
 <meta name="description" content="旧国立駅舎から出発。街を歩き、乗り物を呼び出し、空へ。のりものコレクション Windows 試作版のダウンロードと遊び方。">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fffcf4;color:#15364d;font:16px/1.8 "Yu Gothic UI","Hiragino Sans",Meiryo,sans-serif}main,header,footer{width:min(1120px,90%);margin:auto}header,footer,.btn{display:flex;align-items:center}header,footer{justify-content:space-between;padding:22px 0;font-size:14px}header{border-bottom:1px solid #d2dbd4;gap:12px}a{color:#08665d;text-underline-offset:4px}header a{font-weight:bold;white-space:nowrap}
-.hero{display:grid;grid-template-columns:45% 1fr;column-gap:24px;grid-template-areas:"mark scene" "copy scene";padding:40px 0 46px}
-h1{grid-area:mark;align-self:end;margin:0 0 20px}
-.logo{display:block;width:min(100%,412px);height:auto}
-.scene{grid-area:scene;align-self:center;width:100%;height:auto}
-.intro{grid-area:copy}.badge{display:inline-block;background:#ffdd78;font-size:14px;font-weight:bold;padding:3px 14px;border-radius:6px}.lead{font-size:17px;font-weight:600;margin-bottom:26px}.btn{background:#007467;color:white;text-decoration:none;justify-content:center;padding:16px 10px;gap:11px;border-radius:14px;box-shadow:0 5px #074f49;font-size:18px;font-weight:800;width:min(100%,388px)}.btn:hover{background:#005e53}.btn:active{transform:translateY(3px);box-shadow:0 2px #074f49}.btn small{font-size:14px;font-weight:500}.note{font-size:14px;color:#435965;margin:16px 0 0}.guide{background:#e6f4eb;padding:28px 36px 34px;border-radius:24px}h2,h3,p{margin:0}h2{font-size:24px}ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:18px 0 0;padding:0}h3{font-size:18px;margin-bottom:7px}b{display:inline-grid;place-items:center;background:#007467;color:white;border-radius:50%;width:30px;height:30px;font-size:16px;margin-right:10px}.guide p{font-size:15px}.faq{margin:40px 0 54px}.faq h2{margin-bottom:14px}details,footer{border-top:1px solid #cfdbd4}summary{cursor:pointer;font-weight:bold;padding:15px 0}details p{padding:0 0 18px;max-width:54em}code{overflow-wrap:anywhere}footer{flex-wrap:wrap;gap:14px}footer a{margin-right:16px}
+.hero{display:grid;position:relative;isolation:isolate;width:100%;aspect-ratio:2;align-content:space-between;grid-template-columns:100%;row-gap:16px;margin:24px 0}
+.scene{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:80% center;border-radius:24px}
+h1{width:36%;margin:3.5% 0 0 3.5%}
+.logo{display:block;width:100%;height:auto;filter:drop-shadow(0 3px 3px #002a6644)}
+.intro{width:36.5%;margin:0 0 3.5% 3.5%;background:rgba(255,253,246,.96);padding:clamp(15px,1.7vw,22px);border-radius:22px;box-shadow:0 4px 16px #12345429}
+.badge{display:inline-block;background:#ffdd78;font-size:14px;font-weight:bold;padding:3px 14px;border-radius:6px}.lead{font-size:clamp(14px,1.3vw,16px);font-weight:600;margin-bottom:15px}.btn{background:#007467;color:white;text-decoration:none;justify-content:center;padding:16px 10px;gap:11px;border-radius:14px;box-shadow:0 5px #074f49;font-size:18px;font-weight:800;width:min(100%,388px)}.btn:hover{background:#005e53}.btn:active{transform:translateY(3px);box-shadow:0 2px #074f49}.btn small{font-size:14px;font-weight:500}.note{font-size:13px;color:#435965;margin:16px 0 0}.guide{background:#e6f4eb;padding:28px 36px 34px;border-radius:24px}h2,h3,p{margin:0}h2{font-size:24px}ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:18px 0 0;padding:0}h3{font-size:18px;margin-bottom:7px}b{display:inline-grid;place-items:center;background:#007467;color:white;border-radius:50%;width:30px;height:30px;font-size:16px;margin-right:10px}.guide p{font-size:15px}.faq{margin:40px 0 54px}.faq h2{margin-bottom:14px}details,footer{border-top:1px solid #cfdbd4}summary{cursor:pointer;font-weight:bold;padding:15px 0}details p{padding:0 0 18px;max-width:54em}code{overflow-wrap:anywhere}footer{flex-wrap:wrap;gap:14px}footer a{margin-right:16px}
+@media(min-width:960px) and (max-width:1119px){
+  .intro{padding:14px 15px}
+  .btn{font-size:16px;gap:7px;padding:13px 8px}
+  .btn small,.note{font-size:12px}
+}
+@media(max-width:959px){
+  .hero{aspect-ratio:auto;grid-template-areas:"art" "copy";margin:18px 0 30px;text-align:center;row-gap:20px}
+  h1{grid-area:art;align-self:start;width:39%}
+  .scene{grid-area:art;position:static;display:block;height:auto;border-radius:18px}
+  .intro{grid-area:copy;width:100%;margin:0;padding:0;background:none;box-shadow:none}
+  .btn{margin:auto}.lead{font-size:15px;margin-bottom:18px}
+}
 @media(max-width:850px){
-  .hero{grid-template-columns:1fr;grid-template-areas:"mark" "scene" "copy";padding:24px 0 30px;text-align:center}
-  h1{margin:0}
-  .logo{width:min(82%,312px);margin:auto}
-  .scene{width:min(82%,306px);margin:0 auto 6px}
-  .btn{margin:auto}.lead{font-size:15px;margin-bottom:18px}.note{font-size:13px}.guide{padding:22px}ol{grid-template-columns:1fr;gap:20px}
+  .guide{padding:22px}ol{grid-template-columns:1fr;gap:20px}
   .badge{font-size:clamp(11px,3.2vw,14px);padding:3px 8px}
   header{font-size:13px;padding:12px 0;gap:6px}.faq{margin:26px 0}h2{font-size:21px}
+}
+@media(max-width:599px){
+  .hero{grid-template-areas:"mark" "art" "copy";row-gap:16px}
+  h1{grid-area:mark;width:min(82%,312px);margin:0 auto}
+  .scene{aspect-ratio:1.56;object-position:91% center}
 }
 </style></head><body>
 <header><span class="badge">Windows 64ビット・ポータブル試作版</span><a href="#help">開けないとき</a></header>
@@ -27,7 +41,7 @@ h1{grid-area:mark;align-self:end;margin:0 0 20px}
 <p class="lead">旧国立駅舎から、街へ、空へ。<br>好きな乗り物を呼び出して、多摩を探検しよう。</p>
 <a class="btn" href="https://github.com/msrot/norimono-world/releases/download/win-content-f906440cfd70d4c27add/Norimono.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>ZIP をダウンロード <small>34.2 MB</small></a>
 <p class="note">初回起動時に約316 MBを追加で取得します。<br>必要な空き容量は約800 MBです。ログイン不要です。</p>
-</div><img class="scene" src="trip.svg" width="640" height="460" alt="富士山を背景に飛行機、電車、車が走るイラスト"></section>
+</div><img class="scene" src="kunitachi-departure.jpg" width="1774" height="887" alt="桜に囲まれた旧国立駅舎の前を走るトゥクトゥク。高架には中央線、青空には赤いプロペラ機。" fetchpriority="high"></section>
 <section class="guide"><h2>遊び始めるまで</h2><ol>
 <li><h3><b>1</b>ZIP を保存して展開</h3><p>「Norimono.zip」を保存し、右クリックして「すべて展開」→「展開」を選びます。</p></li>
 <li><h3><b>2</b>初回データを取得</h3><p>展開先の「Norimono.exe」をダブルクリック。地図や駅のデータを自動で取得します。</p></li>
