@@ -2,15 +2,17 @@
 
 **[ダウンロードページを開く](https://msrot.github.io/norimono-world/)**
 
-[Windows 64ビット版をダウンロード（ZIP・34.2 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-f906440cfd70d4c27add/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-f906440cfd70d4c27add)
+[Windows 64ビット版をダウンロード（ZIP・34.2 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-ece4aac1276137d29f8c/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-ece4aac1276137d29f8c)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
-2. 初回は約316 MBのデータを自動で取得します。インターネット接続と約800 MBの空き容量をご用意ください。GitHub へのログインは不要です。
+2. 初回は約318 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
 3. タイトル画面で「始めから」を選びます。次回からは同じファイルを開いてオフラインでも遊べます。
 
-ゲーム本体・追加データ・セーブは起動ファイルの隣の `NorimonoData` に保存します。移動するときはゲームを終了し、フォルダーごと移してください。旧版のセーブは自動移行されません。
+ゲーム本体・追加データ・セーブは起動ファイルの隣の `NorimonoData` に保存します。移動するときはゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-f906440cfd70d4c27add/geodata.zip)（プレイには不要です）
+**ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の版から、起動後に初めて街を読み込むときに[駅とオブジェクトの更新](v2/README.md)を確認します。国立駅では券売機の表示と、エスカレーターの乗降口などのちらつきを修正しました。
+
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-ece4aac1276137d29f8c/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
