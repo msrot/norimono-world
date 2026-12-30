@@ -69,6 +69,15 @@ header{padding:13px 0}
   .btn small{font-size:12px}
 }
 
+.release{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:1px 8px;padding:0 4px;margin-top:9px;font-size:14px;line-height:1.45;color:#354f60;font-variant-numeric:tabular-nums}
+.release strong{font-size:15px;letter-spacing:.02em}
+#android-release strong{color:#066052}
+#windows-release strong{color:#154e8b}
+.release span{white-space:nowrap}
+.downloads+.note{margin-top:13px;padding-top:10px;border-top:1px solid #cedad5}
+@media(max-width:959px){.downloads+.note{max-width:460px;margin:16px auto 0}}
+@media(max-width:360px){.release{padding:0 1px;font-size:13px}.release strong{font-size:14px}}
+
 .park-visit{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#f2f8ef;border:1px solid #cee0d4;border-radius:18px;margin:18px 0;padding:16px 22px}
 .park-visit h2{font-size:20px;margin:0 0 3px;line-height:1.4;color:#17453c}
 .park-visit p{font-size:14px;line-height:1.6;margin:0}
@@ -84,10 +93,16 @@ header{padding:13px 0}
 <div class="intro">
 <p class="lead">旧国立駅舎から、街へ、空へ。<br>好きな乗り物を呼び出して、多摩を探検しよう。</p>
 <div class="downloads" aria-label="ダウンロード">
-<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-content-e48139d34c39be52e776/Norimono-Android-0.1.6.apk" aria-label="Android 版 0.1.6 をダウンロード、APK、37.5 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.5 MB</small></a>
-<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-0cd60eca1056dfff6d26/Norimono.zip" aria-label="Windows 64ビット版 0.1.6 をダウンロード、ZIP、34.9 MB"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.9 MB</small></a>
+<div class="download">
+<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-content-e48139d34c39be52e776/Norimono-Android-0.1.6.apk" aria-label="Android 版 0.1.6 をダウンロード、APK、37.5 MB" aria-describedby="android-release"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.5 MB</small></a>
+<p class="release" id="android-release"><strong>v0.1.6</strong><span>更新日 <time datetime="2026-12-30">2026年12月30日</time></span></p>
 </div>
-<p class="note"><strong>最新版 0.1.6</strong>　初回データの取得量<br>Android 約306 MB ／ Windows 約318 MB</p>
+<div class="download">
+<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-0cd60eca1056dfff6d26/Norimono.zip" aria-label="Windows 64ビット版 0.1.6 をダウンロード、ZIP、34.9 MB" aria-describedby="windows-release"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.9 MB</small></a>
+<p class="release" id="windows-release"><strong>v0.1.6</strong><span>更新日 <time datetime="2026-12-30">2026年12月30日</time></span></p>
+</div>
+</div>
+<p class="note"><strong>初回データの取得量</strong><br>Android 約306 MB ／ Windows 約318 MB</p>
 </div><img class="scene" src="kunitachi-departure.jpg" width="1774" height="887" alt="桜に囲まれた旧国立駅舎の前を走るトゥクトゥク。高架には中央線、青空には赤いプロペラ機。" fetchpriority="high"></section>
 <section class="park-visit" aria-labelledby="park-title">
 <div><h2 id="park-title">武蔵国分寺公園を歩こう</h2><p>Windows・Android 版 0.1.4 以降では、であい橋に着いたら右上の地図ボタンから「施設マップ」を開けます。iPad でもブラウザーで40地点を巡れます。</p></div>
