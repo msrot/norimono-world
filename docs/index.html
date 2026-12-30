@@ -135,11 +135,11 @@ header a,.updates a{padding:8px 0}
 <p class="lead">旧国立駅舎から、街へ、空へ。<br>好きな乗り物を呼び出して、多摩を探検しよう。</p>
 <div class="downloads" aria-label="ダウンロード">
 <div class="download" id="download-android">
-<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-v0.1.7/Norimono-Android-0.1.7.apk" aria-label="Android 版 0.1.7 をダウンロード、APK、37.5 MB" aria-describedby="android-release"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.5 MB</small></a>
+<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-v0.1.7/Norimono-Android-0.1.7.apk" aria-label="Android 版 0.1.7 をダウンロード、APK、37.5 MB" aria-describedby="android-release" data-goatcounter-click="download-android"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.5 MB</small></a>
 <p class="release" id="android-release"><strong>v0.1.7</strong><span>更新日 <time datetime="2026-12-30">2026年12月30日</time></span></p>
 </div>
 <div class="download" id="download-windows">
-<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-29cc938de0cdcc3a076d/Norimono.zip" aria-label="Windows 64ビット版 0.1.7 をダウンロード、ZIP、34.9 MB" aria-describedby="windows-release"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.9 MB</small></a>
+<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-29cc938de0cdcc3a076d/Norimono.zip" aria-label="Windows 64ビット版 0.1.7 をダウンロード、ZIP、34.9 MB" aria-describedby="windows-release" data-goatcounter-click="download-windows"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.9 MB</small></a>
 <p class="release" id="windows-release"><strong>v0.1.7</strong><span>更新日 <time datetime="2026-12-30">2026年12月30日</time></span></p>
 </div>
 </div>
@@ -190,5 +190,44 @@ header a,.updates a{padding:8px 0}
 <details><summary>Windows のポータブル版を更新するには？</summary><p>ゲームを終了し、新しい ZIP を展開します。これまでの NorimonoData フォルダーを残して、その隣の Norimono.exe を新しいファイルに置き換えてください。初回に約318 MBのゲームデータを再取得します。その後は、すでに取得したデータでオフラインでも遊べます。</p></details>
 <details><summary>Windows のデータの保存先と移動方法は？</summary><p>書き込み可能な専用フォルダーに展開してください。ゲーム本体、追加データ、セーブは Norimono.exe の隣の NorimonoData に保存されます。移動する場合はゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。</p></details>
 <details><summary>対応している端末は？</summary><p>Android の 64ビット ARM 端末と Windows 64ビットのパソコンに対応しています。武蔵国分寺公園の3Dフロアマップと散策は、iPad でもブラウザーから開けます。</p></details>
+<details id="analytics"><summary>このページでは何を集計していますか？</summary><p>配布ページの改善のため、GoatCounter で閲覧数、参照元のサイト、端末の種類、国・地域、Android 版と Windows 版の入手ボタンが押された回数を集計します。解析用の Cookie は使いません。ダウンロードの完了やゲーム内の操作は計測しません。詳しくは <a href="https://www.goatcounter.com/help/privacy" rel="noreferrer">GoatCounter のプライバシーポリシー</a> をご覧ください。</p></details>
 </section></main><footer><span>のりものコレクション</span><div><a href="https://github.com/msrot/norimono-world/releases">リリース一覧</a><a href="https://github.com/msrot/norimono-world/blob/main/CREDITS.md">出典・利用条件</a><a href="https://github.com/msrot/norimono-world">GitHub</a></div></footer>
+<script data-goatcounter="https://msrot.goatcounter.com/count">
+(() => {
+  // GoatCounter browser endpoint: https://www.goatcounter.com/help/pixel
+  if (location.origin !== 'https://msrot.github.io' || window.top !== window ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1' || !window.fetch) return;
+
+  const endpoint = document.currentScript.dataset.goatcounter;
+  function count(path, title, event = false) {
+    const params = new URLSearchParams({p: path, t: title});
+    if (event) params.set('e', '1');
+    if (navigator.webdriver) params.set('b', '153');
+    // Only the referring site is useful here. Omit paths, URL parameters and fragments.
+    if (!event && /^https?:/.test(document.referrer)) {
+      const source = new URL(document.referrer).origin;
+      if (source !== location.origin) params.set('r', source);
+    }
+    fetch(endpoint + '?' + params, {
+      mode: 'no-cors', credentials: 'omit', referrerPolicy: 'origin',
+      cache: 'no-store', keepalive: true
+    }).catch(() => {});
+  }
+
+  function view() {
+    if (document.visibilityState !== 'visible') return;
+    document.removeEventListener('visibilitychange', view);
+    count('/norimono-world/', 'のりものコレクション 配布ページ');
+  }
+  document.addEventListener('visibilitychange', view);
+  view();
+
+  for (const link of document.querySelectorAll('.downloads a[data-goatcounter-click]')) {
+    const hit = () => count(link.dataset.goatcounterClick,
+      link.classList.contains('android') ? 'Android 版を入手' : 'Windows 版を入手', true);
+    link.addEventListener('click', hit);
+    link.addEventListener('auxclick', e => { if (e.button === 1) hit(); });
+  }
+})();
+</script>
 </body></html>
