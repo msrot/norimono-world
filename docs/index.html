@@ -86,24 +86,70 @@ header{padding:13px 0}
 .park-visit a:last-child{color:white;background:#00695d;border-color:#00695d}
 .park-visit a:hover{text-decoration:underline}
 @media(max-width:780px){.park-visit{align-items:stretch;flex-direction:column;padding:17px;gap:12px}.park-visit a{padding:12px 5px;flex:1;text-align:center;font-size:clamp(12px,3.55vw,15px)}}
+header nav{display:flex;align-items:center;gap:clamp(12px,3vw,30px)}
+header a,.updates a{padding:8px 0}
+.download,.updates,.faq{scroll-margin-top:22px}
+.download:target{outline:3px solid #ea9609;outline-offset:6px;border-radius:14px}
+.downloads:has(.download:target){gap:24px}
+.updates{margin:26px 0;padding:24px clamp(18px,3vw,36px);border:1px solid #d8e5e4;background:#fff;border-radius:22px}
+.updates h2{display:flex;gap:11px;align-items:center;color:#143b5c;line-height:1.45}
+.updates h2 svg{color:#126c65;flex:none}
+.updates .entry{display:grid;grid-template-columns:clamp(154px,19%,216px) 1fr;gap:18px;align-items:start;padding:18px 0;border-top:1px solid #dbe6eb}
+.updates .current:first-of-type{border:0}
+.when h3{margin:0;color:#163c5b;line-height:1.32;font:700 20px/1.35 system-ui,sans-serif}
+.current .when h3{font-size:clamp(24px,3vw,30px)}
+.updates time{font-size:14px;font-variant-numeric:tabular-nums;color:#455e70;white-space:nowrap}
+.systems{display:flex;flex-wrap:wrap;gap:8px}
+.os{border-radius:6px;padding:2px 10px;font-size:13px;font-weight:700;line-height:1.65}
+.os.windows{background:#e4f0ff;color:#104e8e}
+.os.android{background:#dcf6ed;color:#075b50}
+.updates ul{list-style:disc;margin:9px 0 0;padding:0 0 0 1.25em;font-size:15px;line-height:1.75}
+.updates li+li{margin-top:3px}.updates li::marker{color:#14756d}
+.updates summary{color:#096459;font-size:15px;padding:15px 0 0}
+.updates details[open] summary{padding-bottom:14px}
+.updates .entry:last-child:not(.current){padding-bottom:0}
+@media(max-width:690px){
+ .updates{border-radius:18px;padding:18px;margin:20px 0}
+ .updates h2{font-size:20px;gap:8px}.updates h2 svg{width:22px;height:22px}
+ .updates .entry{grid-template-columns:1fr;gap:9px;padding:16px 0}
+ .when{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+ .os{padding:2px 8px;font-size:12px}.updates ul{font-size:14px}.updates time{font-size:13px}
+}
+@media(max-width:520px){header nav{gap:12px}header{flex-wrap:wrap}header .brand{font-size:13px}}
+@media(max-width:360px){header nav{gap:10px}.updates{padding:15px}.updates h2{font-size:18px}}
 </style></head><body>
-<header><span class="brand"><img src="norimono-icon.png" alt="" width="46" height="46">のりものコレクション</span><a href="#help">更新方法・ヘルプ</a></header>
+<header><span class="brand"><img src="norimono-icon.png" alt="" width="46" height="46">のりものコレクション</span><nav aria-label="ページ内メニュー"><a href="#updates">更新履歴</a><a href="#help">ヘルプ</a></nav></header>
 <main><section class="hero">
 <h1><img class="logo" src="norimono-logo.png" width="1836" height="857" alt="のりものコレクション" fetchpriority="high"></h1>
 <div class="intro">
 <p class="lead">旧国立駅舎から、街へ、空へ。<br>好きな乗り物を呼び出して、多摩を探検しよう。</p>
 <div class="downloads" aria-label="ダウンロード">
-<div class="download">
+<div class="download" id="download-android">
 <a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-content-e48139d34c39be52e776/Norimono-Android-0.1.6.apk" aria-label="Android 版 0.1.6 をダウンロード、APK、37.5 MB" aria-describedby="android-release"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・37.5 MB</small></a>
 <p class="release" id="android-release"><strong>v0.1.6</strong><span>更新日 <time datetime="2026-12-30">2026年12月30日</time></span></p>
 </div>
-<div class="download">
+<div class="download" id="download-windows">
 <a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-0cd60eca1056dfff6d26/Norimono.zip" aria-label="Windows 64ビット版 0.1.6 をダウンロード、ZIP、34.9 MB" aria-describedby="windows-release"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・34.9 MB</small></a>
 <p class="release" id="windows-release"><strong>v0.1.6</strong><span>更新日 <time datetime="2026-12-30">2026年12月30日</time></span></p>
 </div>
 </div>
 <p class="note"><strong>初回データの取得量</strong><br>Android 約306 MB ／ Windows 約318 MB</p>
 </div><img class="scene" src="kunitachi-departure.jpg" width="1774" height="887" alt="桜に囲まれた旧国立駅舎の前を走るトゥクトゥク。高架には中央線、青空には赤いプロペラ機。" fetchpriority="high"></section>
+<section class="updates" id="updates" aria-labelledby="updates-title">
+<h2 id="updates-title"><svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v5h5M3.6 8.8A9 9 0 1 1 3.3 15M12 7v5l3.5 2.3"/></svg>アプリ本体の更新履歴</h2>
+<!-- app-history -->
+<article class="entry current"><div class="when"><h3>v0.1.6</h3><time datetime="2026-12-30">2026年12月30日</time></div><div><div class="systems"><span class="os windows">Windows 最新版</span><span class="os android">Android 最新版</span></div><ul><li>富士見通りの7区間、121店舗で自動ドアから店内に入れるようになりました。</li><li>お店の種類に合わせて、棚やカウンターなどの家具を配置しました。</li></ul></div></article>
+<details><summary>これまでの更新を見る</summary>
+<article class="entry"><div class="when"><h3>v0.1.5</h3><time datetime="2026-12-30">2026年12月30日</time></div><div><div class="systems"><span class="os windows">Windows</span><span class="os android">Android</span></div><ul><li>国立音楽大学附属小学校でミニマップを表示し、校内の10地点に移動できるようにしました。</li><li>正門、守衛所、羊小屋の位置を見直しました。</li></ul></div></article>
+<article class="entry"><div class="when"><h3>v0.1.4</h3><time datetime="2026-12-30">2026年12月30日</time></div><div><div class="systems"><span class="os windows">Windows</span><span class="os android">Android</span></div><ul><li>初めて訪れる施設の読み込みが長引くと、移動が進まなくなる不具合を修正しました。</li><li>読み込み中も地図に行き先を表示し、移動を取り消せるようにしました。</li></ul></div></article>
+<article class="entry"><div class="when"><h3>v0.1.3</h3><time datetime="2026-12-30">2026年12月30日</time></div><div><div class="systems"><span class="os windows">Windows</span><span class="os android">Android</span></div><ul><li>施設の3Dマップと「場所一覧」から行き先を選べるようになりました。</li><li>武蔵国分寺公園では、であい橋をはじめ園内の40地点を巡れます。</li></ul></div></article>
+<article class="entry"><div class="when"><h3>v0.1.1</h3><time datetime="2026-12-29">2026年12月29日</time></div><div><div class="systems"><span class="os windows">Windows</span><span class="os android">Android</span></div><ul><li>街に入ると施設の更新を確認し、近づいたときに必要なデータを取得するようにしました。</li><li>多摩湖の2基の取水塔がこの仕組みに対応しました。</li></ul></div></article>
+<article class="entry"><div class="when"><h3>v0.1.0</h3><time datetime="2026-12-29">2026年12月29日</time></div><div><div class="systems"><span class="os android">Android</span></div><ul><li>Android版を公開しました。旧国立駅舎から出発して、コレクションの乗り物を呼び出せます。</li></ul></div></article>
+<article class="entry"><div class="when"><h3>v0.1.0</h3><time datetime="2026-12-29">2026年12月29日</time></div><div><div class="systems"><span class="os windows">Windows</span></div><ul><li>国立駅の券売機の表示ずれと、エスカレーターや階段のちらつきを修正しました。</li><li>駅や設備のデータを、変更があった分だけ取得できるようにしました。</li></ul></div></article>
+<article class="entry"><div class="when"><h3>v0.1.0</h3><time datetime="2026-12-28">2026年12月28日</time></div><div><div class="systems"><span class="os windows">Windows</span></div><ul><li>Windows版を公開しました。初回起動時にゲームデータを取得します。</li><li>ポータブル版では、実行ファイルの隣にゲームデータとセーブをまとめました。</li></ul></div></article>
+</details>
+<!-- /app-history -->
+</section>
 <section class="park-visit" aria-labelledby="park-title">
 <div><h2 id="park-title">武蔵国分寺公園を歩こう</h2><p>Windows・Android 版 0.1.4 以降では、であい橋に着いたら右上の地図ボタンから「施設マップ」を開けます。iPad でもブラウザーで40地点を巡れます。</p></div>
 <nav aria-label="武蔵国分寺公園"><a href="musashi-kokubunji/map.html">3Dフロアマップ</a><a href="musashi-kokubunji/">3Dで散策</a></nav>
