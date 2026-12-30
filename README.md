@@ -10,6 +10,12 @@
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
 
+## 谷保駅と駅前
+
+オンラインでアプリを起動し、街の地図で南武線の「谷保駅」を選ぶと、北口広場に着きます。橋上の改札から両ホームへ下りたり、自由通路を抜けて南口へ出たりできます。駅前のコンビニや菓子店など5店舗にも入れます。
+
+駅で地図ボタンを押すと、地上と橋上の2フロアを確認できます。「場所一覧」から改札やホームなど36地点を選べます。[施設データの内容と更新方法](v3/README.md#谷保駅と駅前)
+
 ## 国立温泉 湯楽の里
 
 [3Dフロアマップ](https://msrot.github.io/norimono-world/kunitachi-yuranosato/)　・　[館内を歩く](https://msrot.github.io/norimono-world/kunitachi-yuranosato/#walk)　・　[外観を見る](https://msrot.github.io/norimono-world/kunitachi-yuranosato/#model)　・　[ゲーム画面の一覧](https://msrot.github.io/norimono-world/kunitachi-yuranosato/preview.jpg)
