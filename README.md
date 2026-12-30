@@ -10,6 +10,16 @@
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
 
+## 国立温泉 湯楽の里
+
+[3Dフロアマップ](https://msrot.github.io/norimono-world/kunitachi-yuranosato/)　・　[館内を歩く](https://msrot.github.io/norimono-world/kunitachi-yuranosato/#walk)　・　[外観を見る](https://msrot.github.io/norimono-world/kunitachi-yuranosato/#model)　・　[ゲーム画面の一覧](https://msrot.github.io/norimono-world/kunitachi-yuranosato/preview.jpg)
+
+オンラインで街を開き、地図から「国立温泉 湯楽の里」を選んでください。到着後は右上の地図ボタンから「施設マップ」を開けます。1階の駐車場と2階の温泉にある44か所を選べます。
+
+ブラウザーでは「館内を歩く」から「入口から露天へ」を選ぶと、正面階段から露天風呂まで自動で進みます。室内の寸法や配置には推定を含みます。女湯は男湯を左右反転した間取りを基本にしています。
+
+風呂椅子やのれんなど、[新しい共通オブジェクト16種類](https://msrot.github.io/norimono-world/kunitachi-yuranosato/objects.jpg)を219点配置しました。露天風呂や固定手すりは建物の一部です。
+
 ## 国立駅から富士見通りへ
 
 Windows・Android 版 0.1.6 以降では、富士見通りの7区間にある121店舗に入れます。初めて訪れる際は通信が必要です。店先の自動ドアに近づくと扉が開きます。店内は業種を参考にしたゲーム用の内装です。
