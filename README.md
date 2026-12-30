@@ -2,6 +2,12 @@
 
 **[ダウンロードページを開く](https://msrot.github.io/norimono-world/)**
 
+## アプリ本体の更新情報
+
+[更新履歴](https://msrot.github.io/norimono-world/#updates)で各版の公開日と変更点を確認できます。Windows版とAndroid版は、それぞれのダウンロードボタンから入手できます。iPadテスト版は[Macからの更新](https://msrot.github.io/norimono-world/#download-ipad)に対応しています。
+
+アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
+
 ## 国立駅から富士見通りへ
 
 Windows・Android 版 0.1.6 では、富士見通りの7区間にある121店舗に入れます。初めて訪れる際は通信が必要です。店先の自動ドアに近づくと扉が開きます。店内は業種を参考にしたゲーム用の内装です。

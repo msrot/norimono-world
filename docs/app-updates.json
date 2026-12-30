@@ -4,9 +4,11 @@
     {
       "version": "0.1.6",
       "date": "2026-12-30",
+      "ipadBuild": 6,
       "platforms": [
         "windows",
-        "android"
+        "android",
+        "ipad"
       ],
       "changes": [
         "富士見通りの7区間、121店舗で自動ドアから店内に入れるようになりました。",
