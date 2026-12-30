@@ -2,6 +2,10 @@
 
 **[ダウンロードページを開く](https://msrot.github.io/norimono-world/)**
 
+## 国立音楽大学附属小学校
+
+Windows・Android 版 0.1.5 で、地図から「国立音楽大学附属小学校」を選ぶと南側の正門に着きます。守衛所は門のそば、羊小屋は北側の駐車場の東隣です。校内では画面左上にミニマップが表示されます。地図ボタンで施設マップを開くと、正門や羊小屋など10地点を選べます。
+
 ## 武蔵国分寺公園
 
 [3Dフロアマップを見る](https://msrot.github.io/norimono-world/musashi-kokubunji/map.html)　・　[公園を歩く](https://msrot.github.io/norimono-world/musashi-kokubunji/)　・　[であい橋から始める](https://msrot.github.io/norimono-world/musashi-kokubunji/#walk/deai)
@@ -22,15 +26,15 @@ Windows・Android 版 0.1.4 以降は、起動後に初めて街を読み込む�
 
 ## Android 版
 
-[Android 版 0.1.4 をダウンロード（APK・37.4 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.4/Norimono-Android-0.1.4.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.4)
+[Android 版 0.1.5 をダウンロード（APK・37.4 MB）](https://github.com/msrot/norimono-world/releases/download/android-content-427e26e4ffa4583bd6ed/Norimono-Android-0.1.5.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-content-427e26e4ffa4583bd6ed)
 
-Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.3 で初回データを取得済みなら、そのまま再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。今回の更新では初回データを再取得します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
 
 タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
 
 ## Windows 版
 
-[Windows 64ビット版 0.1.4 をダウンロード（ZIP・34.9 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-62fbeadbdc53397d2ed5/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-62fbeadbdc53397d2ed5)
+[Windows 64ビット版 0.1.5 をダウンロード（ZIP・34.9 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-710da3f234bde261ae25/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-710da3f234bde261ae25)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約318 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
@@ -40,7 +44,7 @@ Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は
 
 **ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-62fbeadbdc53397d2ed5/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-710da3f234bde261ae25/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
