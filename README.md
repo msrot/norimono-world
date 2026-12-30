@@ -4,9 +4,9 @@
 
 ## アプリ本体の更新情報
 
-**Android 版 0.1.9** では、駅マップのある場所を水色、施設マップのある場所をオレンジで表示します。国立駅などでは地図を拡大すると駅マップに入り、縮小すると広域地図に戻れます。3Dフロアマップは1本指で移動、2本指で回転できます。
+**Windows・Android 版 0.1.10** では、広域地図で水色の駅やオレンジ色の施設を拡大すると、駅マップや施設マップが開きます。一橋大学では東西のキャンパスを見渡せます。「場所一覧」から西正門などを選び、「ここへ移動」を押すとその場所に行けます。国立駅の駅マップでは、全体が見えるところからさらに縮小すると広域地図に戻ります。
 
-**Windows 版 0.1.8** では、国立駅の通行人が壁や売り場を通り抜ける不具合を修正しました。改札とホームの歩行経路、乗車を待つ位置も見直しました。
+**Windows 版** では、画面上部の四隅のマークを押すと、全画面とウィンドウ表示を切り替えられます。F11 キーでも切り替えられます。
 
 0.1.7 から、起動時に新しいバージョンと変更点をお知らせします。「あとで」を選んだ場合はタイトル画面の「更新あり」から開けます。0.1.6 以前の方は、まずこのページから手動で更新してください。
 
@@ -58,15 +58,15 @@ Windows・Android 版 0.1.4 以降は、起動後に初めて街を読み込む�
 
 ## Android 版
 
-[Android 版 0.1.9 をダウンロード（APK・37.5 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.9/Norimono-Android-0.1.9.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.9)
+[Android 版 0.1.10 をダウンロード（APK・37.5 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.10/Norimono-Android-0.1.10.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.10)
 
-Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.8 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.9 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
 
 タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
 
 ## Windows 版
 
-[Windows 64ビット版 0.1.8 をダウンロード（ZIP・34.9 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-4a69ddb424bb407cda9d/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-4a69ddb424bb407cda9d)
+[Windows 64ビット版 0.1.10 をダウンロード（ZIP・34.9 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-26b0c31f6971a0ba1590/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-26b0c31f6971a0ba1590)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約318 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
@@ -76,7 +76,7 @@ Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は
 
 **ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-4a69ddb424bb407cda9d/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-26b0c31f6971a0ba1590/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
