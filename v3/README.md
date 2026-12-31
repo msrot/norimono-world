@@ -8,12 +8,12 @@
 
 ## 沼津御用邸記念公園
 
-第25版で `park.numazu-goyotei` 1.0.0 を追加しました。施設全25件のうち、ミニチュアは18件です。既存の24施設の内容は変更していません。
+第27版で `park.numazu-goyotei` を 1.0.1 に更新しました。園内の木1,367本に武蔵国分寺公園と同じ共通樹木を使い、[根上がりの松](https://msrot.github.io/norimono-world/numazu-goyotei/#roots) には横に張る根と枝を加えました。施設マップでは園路に切り替えると木の下の道が見えます。
 
 - [ミニチュア](https://msrot.github.io/norimono-world/numazu-goyotei/) には、敷地全体、園路、東西附属邸の間取りと119か所の案内があります。歴史民俗資料館、翠松亭、松林や海岸のほか、周囲の道や住宅街も見渡せます。周囲の建物の形、外壁の配色、植栽は地域データに基づく簡略表現です。
-- 沼津港と同じ区画 `13_16` で、[地域データ第15版](../regions/v1/) と組み合わせて使用します。共通オブジェクトは50種類を再利用し、玉突台、和船、石灯籠など15種類を追加しました。配置は合計2,337点です。
+- 沼津港と同じ区画 `13_16` で、[地域データ第15版](../regions/v1/) と組み合わせて使用します。共通オブジェクトは樹木、玉突台、和船、石灯籠など62種類、配置は合計2,337点です。施設データに専用の描画データも収録しました。
 - Windows 版 0.1.25 と 0.1.26 で、広域地図から施設マップを開き、入口に移動して施設モデルを読み込めることを確認しました。アプリ内の仕上げはバージョンによって異なります。[ブラウザーの「夏の光」](https://msrot.github.io/norimono-world/numazu-goyotei/#summer) で28の視点を選べます。「ゲーム画面を見る」は専用の描画データを使った Windows 試遊版の画像です。
-- [モデル・案内図・共通部品・近景データのZIP](https://msrot.github.io/norimono-world/numazu-goyotei/NumazuVilla-Data-v1.0.0.zip) は制作用です。GLB はブラウザーの「資料と操作方法」から保存できます。[再現の範囲と出典](../docs/numazu-goyotei/CREDITS.md)
+- [モデル・案内図・共通部品・近景データのZIP](https://msrot.github.io/norimono-world/numazu-goyotei/NumazuVilla-Data-v1.0.1.zip) は制作用です。GLB はブラウザーの「資料と操作方法」から保存できます。[再現の範囲と出典](../docs/numazu-goyotei/CREDITS.md)
 
 ## 沼津駅と駅前
 
