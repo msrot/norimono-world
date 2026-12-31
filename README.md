@@ -4,6 +4,8 @@
 
 ## アプリ本体の更新情報
 
+**Windows・Android 版 0.1.28** では、[富士山頂](#富士山頂)でお鉢巡りを楽しめます。剣ヶ峰から火口を見下ろし、施設マップで浅間大社奥宮や富士山頂郵便局など32地点に移動できます。
+
 **Android 版 0.1.27** では、沼津の狩野川・御成橋を夏の光の中で歩けます。施設マップの「場所一覧」から「河川敷の草むら」を選ぶと、足元で緑色や茶色のバッタが跳びます。
 
 **Windows・Android 版 0.1.26** では、徒歩中にミニチュアを開き、エレベーターの中や吹き抜けを直接タップして「ここへ移動」を押せます。足場がなければそのまま落下します。文字と重なったときは「案内を隠す」を使ってみてください。一橋大学や多摩動物公園など13施設の周囲に街並みも加わりました。
@@ -33,6 +35,14 @@
 [更新履歴](https://msrot.github.io/norimono-world/#updates)で各版の公開日と変更点を確認できます。Windows版とAndroid版は、それぞれのダウンロードボタンから入手できます。iPadテスト版は[Macからの更新](https://msrot.github.io/norimono-world/#download-ipad)に対応しています。
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
+
+## 富士山頂
+
+[火口のミニチュア](https://msrot.github.io/norimono-world/fuji-summit/)　・　[剣ヶ峰の石碑から見渡す](https://msrot.github.io/norimono-world/fuji-summit/#mode=day&view=summit)　・　[ゲーム用データを保存](https://msrot.github.io/norimono-world/fuji-summit/FujiSummit-Data-v1.0.0.zip)
+
+剣ヶ峰から火口底まで、モデル上の高低差は約240 mです。山頂の施設マップで火口を一周する道をたどれます。ブラウザーでは「夏の光」に切り替えると、旧測候所や山小屋通りを歩く高さから眺められます。
+
+アプリでは徒歩中に地図を開き、国立の南西にある富士山を拡大して、オレンジ色の「富士山頂」を選びます。到着後は地図を開き直すと、施設マップの「場所一覧」から32地点に移動できます。初回はオンラインでお試しください。施設と地形はゲーム用です。実際の登山には使えません。[対応データ](v3/README.md#富士山頂)　[制作資料](docs/fuji-summit/CREDITS.md)
 
 ## あわしまマリンパーク
 
@@ -118,15 +128,15 @@ Windows・Android 版 0.1.4 以降は、起動後に初めて街を読み込む�
 
 ## Android 版
 
-[Android 版 0.1.27 をダウンロード（APK・46.2 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.27/Norimono-Android-0.1.27.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.27)
+[Android 版 0.1.28 をダウンロード（APK・46.3 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.28/Norimono-Android-0.1.28.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.28)
 
-Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.26 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.27 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
 
 タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
 
 ## Windows 版
 
-[Windows 64ビット版 0.1.26 をダウンロード（ZIP・35.0 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-ac1573228458c141db98/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-ac1573228458c141db98)
+[Windows 64ビット版 0.1.28 をダウンロード（ZIP・35.0 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-55428e5259a003697407/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-55428e5259a003697407)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約324 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
@@ -136,7 +146,7 @@ Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は
 
 **ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-ac1573228458c141db98/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-55428e5259a003697407/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 

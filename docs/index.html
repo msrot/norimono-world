@@ -147,6 +147,17 @@ header a,.updates a{padding:8px 0}
 .island-visit a:last-child{background:#005d70;border-color:#005d70}
 @media(max-width:390px){.island-visit nav{gap:5px}.island-visit a{font-size:12px;padding:12px 2px}}
 @media(max-width:345px){.island-visit nav{flex-wrap:wrap}.island-visit a:last-child{flex-basis:100%}}
+.fuji-visit{background:#fff4e9;border-color:#eed2bc}
+.fuji-visit h2{color:#63331f}
+.fuji-visit p{text-wrap:balance}
+.fuji-visit a{color:#843614;border-color:#dcb49c;white-space:nowrap}
+.fuji-visit a:last-child{color:#fff;background:#943e20;border-color:#943e20}
+.fuji-place{display:flex;align-items:center;gap:18px}
+.fuji-art{overflow:hidden;position:relative;flex:none;border-radius:10px;width:160px;aspect-ratio:1.7}
+.fuji-art img{position:absolute;width:175%;max-width:none;height:auto;right:0;top:0}
+@media(min-width:781px) and (max-width:1020px){.fuji-visit{flex-direction:column;align-items:stretch}.fuji-visit a{flex:1;text-align:center}}
+@media(max-width:550px){.fuji-place{flex-direction:column;align-items:stretch;gap:12px}.fuji-art{width:100%;aspect-ratio:2.4}.fuji-art img{top:-16%}.fuji-visit nav{gap:6px}}
+@media(max-width:360px){.fuji-visit a{padding:12px 3px}}
 </style></head><body>
 <header><span class="brand"><img src="norimono-icon.png" alt="" width="46" height="46">のりものコレクション</span><nav aria-label="ページ内メニュー"><a href="#updates">更新履歴</a><a href="#help">ヘルプ</a></nav></header>
 <main><section class="hero">
@@ -155,12 +166,12 @@ header a,.updates a{padding:8px 0}
 <p class="lead">旧国立駅舎から、街へ、空へ。<br>好きな乗り物を呼び出して、多摩を探検しよう。</p>
 <div class="downloads" aria-label="ダウンロード">
 <div class="download" id="download-android">
-<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-v0.1.27/Norimono-Android-0.1.27.apk" aria-label="Android 版 0.1.27 をダウンロード、APK、46.2 MB" aria-describedby="android-release" data-goatcounter-click="download-android"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・46.2 MB</small></a>
-<p class="release" id="android-release"><strong>v0.1.27</strong><span>更新日 <time datetime="2026-12-31">2026年12月31日</time></span></p>
+<a class="btn android" href="https://github.com/msrot/norimono-world/releases/download/android-v0.1.28/Norimono-Android-0.1.28.apk" aria-label="Android 版 0.1.28 をダウンロード、APK、46.3 MB" aria-describedby="android-release" data-goatcounter-click="download-android"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Android 版を入手<small>APK・46.3 MB</small></a>
+<p class="release" id="android-release"><strong>v0.1.28</strong><span>更新日 <time datetime="2027-01-01">2027年1月1日</time></span></p>
 </div>
 <div class="download" id="download-windows">
-<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-ac1573228458c141db98/Norimono.zip" aria-label="Windows 64ビット版 0.1.26 をダウンロード、ZIP、35.0 MB" aria-describedby="windows-release" data-goatcounter-click="download-windows"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・35.0 MB</small></a>
-<p class="release" id="windows-release"><strong>v0.1.26</strong><span>更新日 <time datetime="2026-12-31">2026年12月31日</time></span></p>
+<a class="btn windows" href="https://github.com/msrot/norimono-world/releases/download/win-content-55428e5259a003697407/Norimono.zip" aria-label="Windows 64ビット版 0.1.28 をダウンロード、ZIP、35.0 MB" aria-describedby="windows-release" data-goatcounter-click="download-windows"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Windows 版を入手<small>ZIP・35.0 MB</small></a>
+<p class="release" id="windows-release"><strong>v0.1.28</strong><span>更新日 <time datetime="2027-01-01">2027年1月1日</time></span></p>
 </div>
 </div>
 <p class="note"><strong>初回データの取得量</strong><br>Android 約306 MB ／ Windows 約324 MB</p>
@@ -169,10 +180,11 @@ header a,.updates a{padding:8px 0}
 <h2 id="updates-title"><svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v5h5M3.6 8.8A9 9 0 1 1 3.3 15M12 7v5l3.5 2.3"/></svg>アプリ本体の更新履歴</h2>
 <p class="upgrade-note">0.1.6 以前をお使いの方は、<a href="#download-android">Android 版</a> または <a href="#download-windows">Windows 版</a> を手動で入手してください。0.1.7 からは、新版が出ると起動時にお知らせします。</p>
 <!-- app-history -->
-<article class="entry current"><div class="when"><h3>v0.1.27</h3><time datetime="2026-12-31">2026年12月31日</time></div><div><div class="systems"><span class="os android">Android 最新版</span></div><ul><li>沼津の「狩野川・御成橋」を追加しました。両岸の遊歩道やホテルなど32地点を巡れます。</li><li>河川敷の草むらを歩くと、緑色や茶色のバッタが足元から跳びます。</li><li>沼津駅と川の間を歩くと、現在地に合わせて夏空や建物の影が切り替わります。</li></ul></div></article>
-<article class="entry current"><div class="when"><h3>v0.1.26</h3><time datetime="2026-12-31">2026年12月31日</time></div><div><div class="systems"><span class="os windows">Windows 最新版</span><span class="os android">Android</span></div><ul><li>ミニチュアでエレベーターの中や吹き抜けも移動先に選べます。</li><li>直接タップした地点に移動し、足場がなければそこから落下します。</li><li>一橋大学など13施設に周囲の街並みを加え、多摩動物公園の全景で地面が途切れる問題を直しました。</li></ul></div></article>
+<article class="entry current"><div class="when"><h3>v0.1.28</h3><time datetime="2027-01-01">2027年1月1日</time></div><div><div class="systems"><span class="os windows">Windows 最新版</span><span class="os android">Android 最新版</span></div><ul><li>富士山頂を追加しました。剣ヶ峰、浅間大社奥宮、富士山頂郵便局など32地点を巡れます。</li><li>施設マップで火口の深さや、お鉢巡りの道を見渡せます。</li><li>火口壁の岩肌と、季節によって変わる山頂の雪を再現しました。</li></ul></div></article>
 <article class="entry current"><div class="when"><h3>v0.1.6</h3><time datetime="2026-12-30">2026年12月30日</time></div><div><div class="systems"><span class="os windows">Windows</span><span class="os android">Android</span><span class="os ipad">iPad テスト版 · ビルド6</span></div><ul><li>富士見通りの7区間、121店舗で自動ドアから店内に入れるようになりました。</li><li>お店の種類に合わせて、棚やカウンターなどの家具を配置しました。</li></ul></div></article>
 <details><summary>これまでの更新を見る</summary>
+<article class="entry"><div class="when"><h3>v0.1.27</h3><time datetime="2026-12-31">2026年12月31日</time></div><div><div class="systems"><span class="os android">Android</span></div><ul><li>沼津の「狩野川・御成橋」を追加しました。両岸の遊歩道やホテルなど32地点を巡れます。</li><li>河川敷の草むらを歩くと、緑色や茶色のバッタが足元から跳びます。</li><li>沼津駅と川の間を歩くと、現在地に合わせて夏空や建物の影が切り替わります。</li></ul></div></article>
+<article class="entry"><div class="when"><h3>v0.1.26</h3><time datetime="2026-12-31">2026年12月31日</time></div><div><div class="systems"><span class="os windows">Windows</span><span class="os android">Android</span></div><ul><li>ミニチュアでエレベーターの中や吹き抜けも移動先に選べます。</li><li>直接タップした地点に移動し、足場がなければそこから落下します。</li><li>一橋大学など13施設に周囲の街並みを加え、多摩動物公園の全景で地面が途切れる問題を直しました。</li></ul></div></article>
 <article class="entry"><div class="when"><h3>v0.1.25</h3><time datetime="2026-12-31">2026年12月31日</time></div><div><div class="systems"><span class="os windows">Windows</span><span class="os android">Android</span></div><ul><li>沼津駅、沼津港、一橋大学など、配信中の16施設のマップをミニチュアに統一しました。</li><li>今後、同じ形式のミニチュアは施設の3Dモデルと一緒にアプリ更新なしで追加できます。</li><li>多摩動物公園の正門広場と多摩動物公園駅を、それぞれ移動先に選べるようになりました。</li></ul></div></article>
 <article class="entry"><div class="when"><h3>v0.1.24</h3><time datetime="2026-12-31">2026年12月31日</time></div><div><div class="systems"><span class="os android">Android</span></div><ul><li>沼津駅のミニチュアに、周辺の道路や建物、線路を追加しました。</li><li>沼津港の施設マップを立体表示にしました。魚市場や遊覧船のりば、水門「びゅうお」を見渡せます。</li></ul></div></article>
 <article class="entry"><div class="when"><h3>v0.1.23</h3><time datetime="2026-12-31">2026年12月31日</time></div><div><div class="systems"><span class="os android">Android</span></div><ul><li>沼津駅の地下・地上・2階を切り替えて見られる立体駅マップを追加しました。</li><li>沼津駅前のバスやタクシー、駅舎の光と影の表現を整えました。</li><li>広域地図で航空写真を少し縮小したとき、画面の端がぼやける現象を抑えました。</li></ul></div></article>
@@ -195,6 +207,11 @@ header a,.updates a{padding:8px 0}
 </details>
 <!-- /app-history -->
 <p id="download-ipad"><strong>iPadテスト版の更新方法</strong><br>iPad版はテスト用で、アプリ本体は一般配布していません。これまでのアプリを削除せず、インストールに使ったMacにiPadをつなぎ、ロックを解除して、同じアプリに上書きしてください。</p>
+</section>
+<section id="fuji-summit" class="park-visit fuji-visit" aria-labelledby="fuji-title">
+<div class="fuji-place"><div class="fuji-art"><img src="fuji-summit/preview.jpg" alt="赤褐色の岩壁に囲まれた富士山頂の火口" width="1842" height="1028" loading="lazy"></div>
+<div><h2 id="fuji-title">富士山頂でお鉢巡り</h2><p>剣ヶ峰から約240 m下にある火口の底を見渡せます。火口の縁をたどって、浅間大社奥宮や山小屋通りを巡りましょう。</p></div></div>
+<nav aria-label="富士山頂"><a href="fuji-summit/">ミニチュア</a><a href="fuji-summit/#mode=day&amp;view=summit">夏の光</a><a href="fuji-summit/FujiSummit-Data-v1.0.0.zip" download aria-label="富士山頂の施設データをダウンロード（ZIP・18.7 MB）">施設データ</a></nav>
 </section>
 <section id="awashima" class="park-visit island-visit" aria-labelledby="island-title">
 <div><h2 id="island-title">船で行く、あわしまマリンパーク</h2><p>本土の桟橋から淡島へ。ミニチュアで水族館の屋根を外し、「夏の光」で大水槽やイルカプールを見てみましょう。海沿いのトンネルや山頂の淡島神社まで、54か所を探せます。</p></div>
@@ -235,13 +252,14 @@ header a,.updates a{padding:8px 0}
 <details><summary>小学校のミニマップはどこで開けますか？</summary><p>Windows・Android 版 0.1.5 以降で、地図から「国立音楽大学附属小学校」を選ぶと南側の正門に着きます。守衛所は門のそば、羊小屋は北側の駐車場の東隣です。校内では画面左上にミニマップが表示されます。地図ボタンで施設マップを開くと、正門や羊小屋など10地点を選べます。</p></details>
 <details><summary>公園の3Dフロアマップはどこで開けますか？</summary><p>Windows・Android 版を 0.1.4 以降に更新し、オンラインで街を開きます。地図で「武蔵国分寺公園（であい橋）」を選び、到着後に徒歩画面の右上の地図ボタンを押してください。「施設マップ」で全景・泉地区・西元地区・池と橋を切り替えられます。「場所一覧」から行き先を選び、「ここへ移動」を押すと園内を移動できます。橋の下の道路では街の地図が開きます。</p></details>
 <details><summary>ミニチュアでエレベーターの中や空中に移動するには？</summary><p>Windows・Android 版 0.1.26 以降で、徒歩中に駅や施設のミニチュアを開きます。行きたい階を選び、好きな位置をタップして、赤いピンの上の「ここへ移動」を押してください。案内の文字が重なる場合は、左下の「案内を隠す」を押すと狙いやすくなります。</p><p>足場のない場所に移動すると、そこから落下します。改札やお店の前に着きたいときは「場所一覧」から行き先を選べます。</p></details>
-<details><summary>狩野川のバッタはどこで見られますか？</summary><p>Android 版 0.1.27 以降でオンラインで街に出て、沼津駅の南にある「狩野川・御成橋」を地図で拡大します。施設マップの「場所一覧」から「河川敷の草むら」を選んで移動し、少し下を向いて歩いてみてください。</p><p><a href="kanogawa/#bugs">ブラウザーでバッタを観察する</a>こともできます。「仲間を見る」を押すと、御成橋を背景に草むらのバッタたちが見えます。</p></details>
+<details><summary>富士山頂へ行くには？</summary><p>Windows・Android 版を 0.1.28 以降に更新します。徒歩中に地図を開き、国立の南西にある富士山を拡大してください。オレンジ色の「富士山頂」を選ぶと剣ヶ峰の近くに着きます。到着後にもう一度地図を開き、施設マップの「場所一覧」から行き先を選んで「ここへ移動」を押してください。初めて訪れるときは通信が必要です。</p><p>ブラウザーで<a href="fuji-summit/">火口のミニチュア</a>や<a href="fuji-summit/#mode=day&amp;view=summit">剣ヶ峰からの眺め</a>も楽しめます。地形はゲーム向けに調整しています。実際の登山には使えません。</p></details>
+<details><summary>狩野川のバッタはどこで見られますか？</summary><p>Android 版 0.1.27 以降または Windows 版 0.1.28 以降でオンラインで街に出て、沼津駅の南にある「狩野川・御成橋」を地図で拡大します。施設マップの「場所一覧」から「河川敷の草むら」を選んで移動し、少し下を向いて歩いてみてください。</p><p><a href="kanogawa/#bugs">ブラウザーでバッタを観察する</a>こともできます。「仲間を見る」を押すと、御成橋を背景に草むらのバッタたちが見えます。</p></details>
 <details><summary>沼津へ行くには？</summary><p>Windows 版 0.1.25 以降、または Android 版 0.1.21 以降で、インターネットにつないで街に出ます。広域地図を縮小し、国立の南西にある富士山と駿河湾を探してみてください。山中湖を目印に飛ぶと、その先に沼津の街と港があります。</p><p>徒歩で沼津駅へ行くには、Windows 版 0.1.25 以降、または Android 版 0.1.23 以降で「地図」から「駅を探す」を選びます。地図を縮小して国立の南西、駿河湾の北側にある「沼津駅」を押すと南口広場に着きます。駅マップの「場所一覧」からホームや改札など73地点を選べます。</p><p>Windows 版 0.1.25 以降と Android 版 0.1.24 以降では、沼津駅のミニチュアで周辺の街並みも見渡せます。駅の南にある沼津港を地図で拡大すると、魚市場や水門「びゅうお」のある立体マップが開きます。</p><p>新しい地域は、ワールドを開くたびに確認します。地図で見た場所や移動先のデータを順に取得するので、手動での追加ダウンロードは不要です。初めて訪れる場所では通信が必要です。</p></details>
 <details><summary>施設やオブジェクトが追加されたら、どうすればいいですか？</summary><p>対応版ではアプリの起動後、最初に街に入るときに<a href="https://github.com/msrot/norimono-world/tree/main/v3">施設と共通オブジェクトの追加・更新</a>を自動で確認します。新しい施設は、地図で周辺を見ると名前が表示されます。Windows・Android 版は一度 0.1.25 以降に更新すると、同じ形式の施設とミニチュアが増えてもアプリの更新は不要です。広域地図で色のついた範囲を拡大すると、遠くからでもミニチュアを開けます。施設の3Dモデルは近づいたときや移動先に選んだときに取得します。プレイ中に公開された変更は次の起動時に確認します。新しい動作にはアプリの更新が必要な場合があります。</p></details>
-<details><summary>Android 版の対応機種とインストール方法は？</summary><p>Android 8.0 以降の 64ビット ARM 端末向けの試作版です。Google Play を経由せず、このページから APK を直接配布しています。上の「Android 版を入手」からダウンロードした APK を開いてください。インストール時に確認画面が出る場合があります。入手元を確かめ、不明な警告が出た場合は中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/android-v0.1.27" data-release-for="android">配布元で SHA-256 を確認する</a></p></details>
-<details><summary>Android 版の更新でセーブは残りますか？</summary><p>「のりものコレクション」は旧「Shoma Space Program」と別のアプリです。以前のセーブは自動で移行されません。旧版から更新する場合は「のりものコレクション」を削除せずに、新しい APK を開いてください。0.1.6～0.1.11、0.1.19～0.1.26 からの更新では、取得済みの初回データを再利用します。アプリを削除するとセーブや取得したデータも消えます。</p></details>
+<details><summary>Android 版の対応機種とインストール方法は？</summary><p>Android 8.0 以降の 64ビット ARM 端末向けの試作版です。Google Play を経由せず、このページから APK を直接配布しています。上の「Android 版を入手」からダウンロードした APK を開いてください。インストール時に確認画面が出る場合があります。入手元を確かめ、不明な警告が出た場合は中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/android-v0.1.28" data-release-for="android">配布元で SHA-256 を確認する</a></p></details>
+<details><summary>Android 版の更新でセーブは残りますか？</summary><p>「のりものコレクション」は旧「Shoma Space Program」と別のアプリです。以前のセーブは自動で移行されません。旧版から更新する場合は「のりものコレクション」を削除せずに、新しい APK を開いてください。0.1.6～0.1.11、0.1.19～0.1.27 からの更新では、取得済みの初回データを再利用します。アプリを削除するとセーブや取得したデータも消えます。</p></details>
 <details><summary>Windows でボタンを押してもゲームが始まりません</summary><p>ボタンを押すとファイルが保存されます。Windows キーと E キーを同時に押して「ダウンロード」を開き、「Norimono.zip」を探してください。右クリックで「すべて展開」を選び、展開したフォルダーの中にある「Norimono.exe」を開きます。拡張子が非表示の場合は、種類が「アプリケーション」の「Norimono」を選んでください。</p></details>
-<details><summary>Windows やブラウザーに警告が出ます</summary><p>ZIP の中の実行ファイルは未署名です。保存時や起動時に警告が出る場合があります。警告が出たら保護機能は有効のままにして、表示された文面をご確認ください。入手元やファイルに不安がある場合は実行を中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/win-content-ac1573228458c141db98" data-release-for="windows">配布元で SHA-256 を確認する</a></p></details>
+<details><summary>Windows やブラウザーに警告が出ます</summary><p>ZIP の中の実行ファイルは未署名です。保存時や起動時に警告が出る場合があります。警告が出たら保護機能は有効のままにして、表示された文面をご確認ください。入手元やファイルに不安がある場合は実行を中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/win-content-55428e5259a003697407" data-release-for="windows">配布元で SHA-256 を確認する</a></p></details>
 <details><summary>初回データの取得が途中で止まりました</summary><p>通信と空き容量を確認して、Android は画面をタップ、Windows は「再試行」を押します。取得と確認が済んだ分は再利用します。</p></details>
 <details><summary>Windows のポータブル版を更新するには？</summary><p>ゲームを終了し、新しい ZIP を展開します。これまでの NorimonoData フォルダーを残して、その隣の Norimono.exe を新しいファイルに置き換えてください。初回に約324 MBのゲームデータを再取得します。その後は、すでに取得したデータでオフラインでも遊べます。</p></details>
 <details><summary>Windows のデータの保存先と移動方法は？</summary><p>書き込み可能な専用フォルダーに展開してください。ゲーム本体、追加データ、セーブは Norimono.exe の隣の NorimonoData に保存されます。移動する場合はゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。</p></details>
