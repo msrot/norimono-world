@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "0.1.11",
+      "date": "2026-12-31",
+      "platforms": [
+        "windows",
+        "android"
+      ],
+      "changes": [
+        "遠くから国立駅の駅マップを開いても、改札やお店、ホーム、駅前広場が見えるようになりました。"
+      ]
+    },
+    {
       "version": "0.1.10",
       "date": "2026-12-31",
       "platforms": [
