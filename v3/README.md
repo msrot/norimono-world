@@ -18,6 +18,14 @@
 
 [立体マップ](https://msrot.github.io/norimono-world/numazu/)　[夏の光のゲーム画面](https://msrot.github.io/norimono-world/numazu/#summer)　[駅データをダウンロード（ZIP・9.9 MB）](https://msrot.github.io/norimono-world/numazu/Numazu-Station-Data-v1.0.0-Android-0.1.24.zip)　[ファイル照合用 SHA-256](https://msrot.github.io/norimono-world/numazu/SHA256SUMS)
 
+## 狩野川・御成橋
+
+施設 `river.kanogawa` v1.0.0 を沼津駅と同じ区画 `13_15` に追加しました。[ミニチュア](https://msrot.github.io/norimono-world/kanogawa/)で水辺と橋の高さを見比べたり、[河川敷のバッタ](https://msrot.github.io/norimono-world/kanogawa/#bugs)を間近で観察したりできます。
+
+- 両岸の遊歩道、御成橋、あゆみ橋、沼津中央公園、ホテルのフロントやラウンジなど32地点へ移動できます。
+- 既存44種類と新規5種類の共通部品を1,400か所で使いました。案内先と配置を含む[ゲーム用データ](https://msrot.github.io/norimono-world/kanogawa/Kanogawa-Data-v1.0.0.zip)を保存できます。
+- アプリは[地域データ](../regions/v1)と施設のミニチュアをオンラインで取得します。「夏の光」と草むらのバッタの動作には対応するアプリが必要です。
+
 ## 沼津港とその周辺
 
 施設 \`port.numazu\` v1.0.0 は沼津みなと新鮮館、遊覧船乗り場、沼津魚市場INO、大型展望水門びゅうお、港口公園、港八十三番地、深海水族館と周辺の街並みを収録しています。2フロアの案内図から40地点を選べます。建物内や船の配置には推定を含みます。

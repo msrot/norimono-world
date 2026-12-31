@@ -22,6 +22,10 @@
 
 写真・映像・構内図の原本は収録していません。駅と周囲の建物、案内表示や商品はゲーム用に作成しました。店舗内の配置、建物の高さ、案内の時刻などは推定や演出を含みます。実際の移動や乗り換えには鉄道会社などの案内をご利用ください。
 
+## 狩野川・御成橋
+
+[国土交通省の3D都市モデル 沼津市 2021年度](https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2021)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）と [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) のデータを加工し、国土地理院の空中写真を参照しました。OpenStreetMapに由来する[加工済みの地理データ](docs/kanogawa/survey.json.gz)は [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供します。[出典と加工内容](docs/kanogawa/CREDITS.md)もご参照ください。
+
 ## 沼津港とその周辺
 
 国土交通省の[3D都市モデル（Project PLATEAU）沼津市（2021年度）](https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2021)を加工し、建物の外形、高さ、屋根をゲームの座標系に変換しました。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) が適用されます。国土地理院の[地理院地図・空中写真](https://maps.gsi.go.jp/#18/35.083/138.856/)で岸壁、屋根、植栽、船などの配置を確認しました。
