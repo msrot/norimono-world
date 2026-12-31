@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="../norimono-icon.png">
+<meta property="og:title" content="沼津港を巡る ｜ くにたちワールド">
+<meta property="og:image" content="https://msrot.github.io/norimono-world/numazu-port/frames/coast.jpg">
+<meta property="og:description" content="港を見渡すミニチュアと、夏の光の中を巡る3Dモデル。水門の展望回廊、みなと新鮮館、魚市場、深海水族館へ。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>沼津港 ｜ くにたちワールド</title>
+<meta name="description" content="沼津港をミニチュアと夏の光の2つの3Dモデルで巡れます。大型展望水門びゅうお、沼津みなと新鮮館、港八十三番地、魚市場INOなど40地点を収録。">
+<style>#about .save{font:inherit;display:block;width:100%;text-align:left;padding:10px 14px;border:1px solid #b4d9dd;border-radius:12px;background:white;color:#04696f;cursor:pointer;margin:6px 0}#about .save:hover{background:#e0f2ef}#about .save:disabled{opacity:.5}</style>
+<style>
+:root{font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN","Noto Sans JP","Meiryo",sans-serif;color:#123342;--ink:#102f3c;--sun:#f7b348;--sea:#006975;--matte:#f6f9f4;--trans:#fdfef9f2;--shadow:0 3px 9px #0a36431c,0 10px 31px #173b4b0d;--m:clamp(18px,2.4vw,42px)}
+*{box-sizing:border-box}body{position:fixed;inset:0;margin:0;overflow:hidden;background:radial-gradient(ellipse at 49% 44%,#faf4dc,#e5f0e9 47%,#bbd7dc 100%);isolation:isolate;-webkit-tap-highlight-color:transparent}button,a,select{color:inherit;font:inherit}button,input{touch-action:manipulation}button{margin:0;border:none;background:transparent;cursor:pointer;padding:0;font-weight:600;transition:background .2s,color .2s,transform .2s}button:hover{background-color:#569ba526}button:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}button:active{transform:translateY(1px)}[hidden],.day .maponly,body:not(.day) .dayonly{display:none!important}
+svg{stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.72;fill:none;height:21px;width:21px;flex:none}
+#view,#view canvas,#tags,#still{position:absolute;inset:0;width:100%;height:100%;display:block}#view{z-index:-1;background:radial-gradient(ellipse at 45% 38%,#faf6e5 8%,#e1eee9 61%,#b5d4db)}#view canvas{touch-action:none;outline:none;cursor:grab}#view canvas:active{cursor:grabbing}#tags{pointer-events:none}
+header{display:flex;position:absolute;top:max(var(--m),env(safe-area-inset-top));left:var(--m);right:var(--m);align-items:center;justify-content:space-between;pointer-events:none;z-index:3}header>*{pointer-events:auto}
+.word{display:flex;align-items:center;gap:12px;pointer-events:none}.word b{display:block;font-family:"Yu Mincho","Hiragino Mincho ProN","Times New Roman",serif;font-size:clamp(27px,3vw,41px);line-height:1.2;letter-spacing:4px;font-weight:bold}.word small{font-size:10px;letter-spacing:.227em;display:block;font-weight:800;margin:3px 0 0 2px}.word svg{height:55px;width:55px;stroke:none}
+.panel{background:var(--trans);border:1px solid #fff9;box-shadow:var(--shadow);backdrop-filter:blur(8px);border-radius:15px}
+.tabs,.seg{display:flex;gap:3px;align-items:stretch;padding:5px;border-radius:50px}.tabs{position:absolute;left:50%;transform:translateX(-50%)}.tabs button,.seg button{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;min-width:114px;height:41px;white-space:nowrap;padding:0 20px;border-radius:40px}.tabs button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--ink);color:#fff}.tabs button[aria-pressed=true] svg{stroke:#8cddd7}#summer[aria-pressed=true] svg{stroke:#ffca68}
+.actions{display:flex;gap:9px;align-items:center}.icon,.actions button{height:46px;border-radius:50px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;min-width:46px}.actions .textbtn{padding:0 17px}.actions button:hover,.nav:hover{background:#fff}
+aside{position:absolute;top:48%;right:var(--m);transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;align-items:center}.rail{display:grid;border-radius:36px;overflow:hidden}.rail .icon{border-radius:0;width:46px;height:45px}.rail button+button{border-top:1px solid #203a401c}
+#north{width:50px;height:57px;display:grid;place-items:center;align-content:center;font-weight:700;font-size:11px;gap:2px;text-shadow:0 0 8px white}
+#north svg{width:31px;height:31px;stroke:none}
+#north:hover{background:transparent;transform:scale(1.08)}
+.tag{display:inline-flex;align-items:center;position:absolute;left:0;top:0;transform:translate(-50%,-100%);white-space:nowrap;line-height:1.2;font-size:clamp(11px,1.1vw,14px);background:#102f3cf2;color:white;border-radius:8px;padding:9px 12px;box-shadow:0 3px 10px #102f3c30;letter-spacing:.025em;pointer-events:auto;gap:8px}.tag:after,.tag:before{position:absolute;content:"";left:50%;top:100%;background:white;pointer-events:none}.tag:after{transform-origin:top;transform:rotate(var(--slant,0deg));width:1.6px;height:var(--length,var(--leader));box-shadow:0 0 4px #031a29}.tag:before{transform:translateX(var(--tip,0px));box-sizing:border-box;width:9px;height:9px;margin-left:-4px;margin-top:calc(var(--leader) - 3px);border-radius:50%;background:#ee9737;box-shadow:0 0 3px 1px #3335;border:2px solid white;z-index:2}.tag:hover,.tag.active{background:#e59835;color:#10272e}.tag span{font:600 11px/1 "Segoe UI",sans-serif;color:#ffc276}.tag:hover span,.tag.active span{color:#fff}.zoomed .word{color:#fff;text-shadow:0 1px 7px #062638}.zoomed .wave{fill:#fff}.zoomed header:before{content:'';position:absolute;inset:calc(-1 * var(--m)) calc(-1 * var(--m)) -29px;background:radial-gradient(ellipse at 0 23%,#153753be,transparent 54%);pointer-events:none;z-index:-1}
+footer{position:absolute;bottom:max(var(--m),env(safe-area-inset-bottom));left:var(--m);right:var(--m);pointer-events:none;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}footer>*{pointer-events:auto}
+.seg{position:absolute;left:50%;bottom:0;transform:translateX(-50%)}.seg button{min-width:68px;padding:0 16px}.seg .active{background:var(--sea);color:#fff}
+.hint{max-width:27%;background:#f7f8f1b8;border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.6;font-weight:600;pointer-events:none}.credits{position:absolute;bottom:4px;right:var(--m);font-size:10px;text-shadow:0 0 6px #fff;letter-spacing:.01em}.credits button{text-decoration:underline;text-underline-offset:2px;font-size:inherit}
+#badge{display:flex;align-items:center;gap:7px;padding:0 16px;border-radius:30px;height:46px;font-size:13px}#badge.off{opacity:.85}
+#angles{display:flex;flex-direction:column;align-items:flex-start;gap:13px;max-width:80%;color:white;text-shadow:0 1px 6px #0b2e45}
+#angles>div:first-child{display:flex;align-items:flex-start;gap:8px;flex-flow:column}#angles small{font-size:11px;letter-spacing:.172em;font-weight:700;color:#ffdf98}#vname{font:700 clamp(22px,2.4vw,32px)/1.34 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.066em}
+#angles .panel{display:flex;color:var(--ink);border-radius:40px}.nav{width:47px;height:44px;display:grid;place-items:center;border-radius:40px}.chooser{font-size:14px;position:relative;display:flex;align-items:center;gap:12px;padding:0 10px;font-weight:700}.chooser select{position:absolute;opacity:0;inset:0;cursor:pointer;max-width:100%}.chooser svg{width:16px}
+#nativePhoto{display:inline-flex;align-items:center;gap:8px;border-radius:36px;padding:0 19px;height:46px;font-size:13px}
+.day:before,.photos:before{content:"";pointer-events:none;position:absolute;inset:0;background:linear-gradient(180deg,#06263a66,transparent 17%,transparent 68%,#061e30cc);z-index:0}.day .word,.day #north,.day .credits{color:white;text-shadow:0 1px 7px #133a52}.day .word svg{filter:drop-shadow(0 2px 9px #05213538)}
+.day .word .wave{fill:#fff}.photos #view,.photos aside,.photos #tags{visibility:hidden}.photos #still{display:block!important;z-index:-1;background:#0c2432;object-fit:contain}.photos #nativePhoto{color:white;background:var(--sea)}
+#sheet{position:absolute;inset:0;background:#062f4238;backdrop-filter:blur(3px);display:flex;justify-content:flex-end;z-index:5}
+#drawer{width:min(410px,100%);background:#f9faf5;height:100%;display:flex;flex-direction:column;padding:18px 22px 0;box-shadow:0 0 42px #0a263733}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #c8d8d7;padding-bottom:10px}.drawer-top h2{margin:0;font-size:21px;letter-spacing:.07em}.drawer-top .icon{background:#e1ebe8}
+#list,#about{overflow:auto;overscroll-behavior:contain;padding:4px 1px 27px;scrollbar-width:thin}
+#list .label{color:#367580;font-size:12px;font-weight:bold;padding:18px 6px 8px}.place{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:13px 5px;border-bottom:1px solid #d7e3e1;font-size:15px}.place small{font-size:11px;font-weight:bold;color:#52818c}.place svg{margin-left:auto;width:15px}#about{font-size:14px;line-height:1.83}#about h3{font-size:16px;color:#0e6672}#about a{color:#026977}
+#wait{display:grid;place-items:center;position:absolute;inset:0;background:#e5f1ede3;z-index:10;backdrop-filter:blur(12px)}#wait div{text-align:center}#wait p{font-size:14px;letter-spacing:.095em;font-weight:600}.loader{width:64px;height:5px;margin:auto;border-radius:5px;background:#d3e5dc;overflow:hidden}.loader:after{content:"";display:block;background:#11868a;width:42px;height:5px;animation:sea 1.2s ease-in-out infinite alternate}
+@keyframes sea{from{transform:translateX(-20%)}to{transform:translateX(79%)}}
+@media(max-width:920px){.hint{visibility:hidden}.actions .textbtn{padding:0;width:46px}.textbtn span{display:none}.tabs button{font-size:13px;min-width:92px;padding:0 15px}.word svg{width:43px;height:43px}.word b{font-size:27px}.word small{font-size:8px}#angles{max-width:68%}.credits{font-size:9px}}
+@media(max-width:700px){:root{--m:14px}.word{gap:7px}.word svg{height:43px;width:43px}.word b{font-size:25px;letter-spacing:3px}.tabs{top:60px;padding:4px}.tabs button{height:36px;min-width:107px}.seg{bottom:10px;padding:4px}.seg button{font-size:13px;min-width:53px;padding:0 13px;height:37px}.actions{gap:7px}.actions button,.actions .textbtn{min-width:41px;width:41px;height:41px}.rail .icon{width:40px;height:41px;min-width:40px}#badge{position:absolute;right:0;bottom:68px;font-size:12px;padding:0 10px;height:37px}aside{right:10px;top:47%;gap:5px}#angles{max-width:100%;padding-bottom:10px}#nativePhoto{height:44px;padding:0 13px;position:absolute;right:0;bottom:11px}#nativePhoto span{display:none}.credits{right:50%;bottom:5px;transform:translateX(50%);white-space:nowrap;font-size:9px}.tag{padding:7px 9px;gap:4px}.tag span{display:none}#vname{font-size:23px}}
+@media(max-height:500px){:root{--m:10px}.tabs{top:0}.tabs button,.seg button{min-width:64px;font-size:12px;height:30px;padding:0 11px}.tabs,.seg{padding:3px}.word svg{width:36px}.word b{font-size:22px}.word small,.credits,#north,.hint{display:none}footer{justify-content:flex-end}#angles{margin-right:auto;gap:2px}#angles small{display:none}#badge{position:static}.tag{padding:5px;font-size:10px}.tag span{display:none}.rail .icon{width:36px;height:36px;min-width:36px}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:fixed;width:0;height:0;overflow:hidden"><defs>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.5 4.5l1.6 1.6m11.8 11.8 1.6 1.6m0-15-1.6 1.6M6.1 17.9l-1.6 1.6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="M7 5h14M7 12h14M7 19h14M3 5h.1M3 12h.1M3 19h.1"/></symbol>
+<symbol id="i-screen" viewBox="0 0 24 24"><path d="M9 4H4v5M4 15v5h5M15 20h5v-5m0-6V4h-5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11v9h6v-6h4v6h6v-9M2 11l10-8 10 8"/></symbol>
+<symbol id="i-tags" viewBox="0 0 24 24"><path d="M19.5 10c0 5.8-7.5 11.3-7.5 11.3S4.5 15.8 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="i-pic" viewBox="0 0 24 24"><path d="M3 20q-1 0-1-2V9q0-2 2-2h3l1.4-2.8h7.2L17 7h3q2 0 2 2v9q0 2-2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+</defs></svg>
+<div id="view"></div><img id="still" alt="Windows試遊版のゲーム画面" hidden>
+<div id="tags" aria-label="マップ上の主な施設"></div>
+<header>
+ <div class="word">
+ <svg aria-hidden="true" viewBox="0 0 56 56">
+ <circle cx="30" cy="20" r="15.5" fill="#f5a449"/>
+ <path d="M5 23q9-9 18-1t16 2q5-4 11-4v5q-7 0-10 4-9 7-18-1t-17 1zM5 34q9-9 18-1t16 2q5-4 11-4v5q-7 0-10 4-9 7-18-1T5 40zM10 44q6-5 13 0 9 7 18 1l5-3Q32 60 10 44" class="wave" fill="#096070"/>
+ <path d="M3 10q7-1 10 4 1-6 7-8" stroke="#133a4a" stroke-width="2.1"/>
+ </svg>
+ <div><b>沼津港</b><small>NUMAZU PORT</small></div>
+ </div>
+ <div class="tabs panel" role="group" aria-label="表示スタイル">
+ <button id="map" aria-pressed="true"><svg><use href="#i-layers"/></svg>ミニチュア</button>
+ <button id="summer" aria-pressed="false"><svg><use href="#i-sun"/></svg>夏の光</button>
+ </div>
+ <div class="actions">
+ <button class="panel textbtn" id="directory" title="場所一覧" aria-label="場所一覧"><svg><use href="#i-search"/></svg><span>場所一覧</span></button>
+ <button class="icon panel" id="full" title="全画面" aria-label="全画面"><svg><use href="#i-screen"/></svg></button>
+ </div>
+</header>
+<aside aria-label="視点の操作">
+ <button id="north" title="北を上にする" aria-label="北を上にする">N<svg viewBox="0 0 36 36" id="needle"><path d="M18 0 8 21l10-3 10 3z" fill="#db6e41"/><path d="m18 36 10-15-10-3L8 21z" fill="#163f51"/></svg></button>
+ <div class="rail panel">
+ <button class="icon" id="plus" aria-label="拡大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+ <button class="icon" id="minus" aria-label="縮小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+ <button class="icon" id="home" title="視点を戻す" aria-label="視点を戻す"><svg><use href="#i-home"/></svg></button>
+ </div>
+</aside>
+<footer>
+ <div class="hint maponly">ドラッグで回転　右ドラッグで移動<br>ホイールまたはピンチで拡大</div>
+ <div class="seg panel maponly" aria-label="フロア表示">
+ <button id="all" aria-pressed="true">全景</button><button id="ground" aria-pressed="false">1階</button><button id="upper" aria-pressed="false">上階</button><button id="tower" aria-pressed="false">びゅうお</button>
+ </div>
+ <button class="panel maponly" id="badge" aria-pressed="true"><svg><use href="#i-tags"/></svg><span>案内を隠す</span></button>
+ <div class="dayonly" id="angles">
+ <div><small id="position"></small><div id="vname" aria-live="polite"></div></div>
+ <div class="panel">
+ <button class="nav" id="prev" aria-label="前の眺め"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <div class="chooser"><span>視点を選ぶ</span><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg><select id="choice" aria-label="視点を選ぶ"></select></div>
+ <button class="nav" id="next" aria-label="次の眺め"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+ </div>
+ </div>
+ <button class="panel dayonly" id="nativePhoto" aria-label="ゲーム画面と立体表示を切り替える"><svg><use href="#i-pic"/></svg><span>ゲーム画面を見る</span></button>
+</footer>
+<div class="credits"><button id="source">資料と操作方法</button>　PLATEAU ・ 国土地理院 ・ © OpenStreetMap contributors</div>
+<div id="sheet" hidden><section id="drawer" role="dialog" aria-modal="true" aria-labelledby="heading">
+<div class="drawer-top"><h2 id="heading">場所一覧</h2><button class="icon" id="close" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div id="list"></div>
+<div id="about" hidden>
+<h3>港の歩き方</h3>
+<p>ミニチュアは指やマウスで回転できます。2本指か右ドラッグで移動し、ピンチやホイールで拡大します。案内名を押すとその場所に寄ります。家のマークで最初の視点に戻ります。</p>
+<p>「1階」で屋根と上階を外し、「上階」で建物の2階と水門の回廊を見渡せます。「びゅうお」は展望回廊の拡大表示です。</p>
+<p>「夏の光」で地上から眺められます。矢印で次の視点に切り替わります。ドラッグで周囲を見回せます。カメラのボタンで同じ場所のWindows試遊版の画面を表示できます。</p>
+<h3>制作データ</h3>
+<p>くにたちワールド　沼津港 1.0.0</p>
+<p>駅マップ用データとゲーム用データから立体を読み出して表示しています。ブラウザーでは光や水面を簡略化しています。「ゲーム画面を見る」でWindows試遊版の同じ視点と比較できます。</p>
+<p>建物の形と配置は公開地理データを基にしています。内装、係留中の船、店の並びや樹木には推定や演出を含みます。現地の案内や航行にはお使いいただけません。</p>
+<h3>3Dモデルを保存</h3>
+<p>どちらも1単位が1メートルのGLBファイルです。ゲームの光や波の動きは含みません。</p>
+<button class="save" id="save-mPacket">ミニチュア　12.9 MB</button>
+<button class="save" id="save-sPacket">夏の光　20.3 MB</button>
+<p><a href="NumazuPort-Data-v1.0.0.zip" download>ゲーム用モデルと共通部品をまとめて保存（ZIP）</a></p><h3>地理データと資料</h3>
+<p>国土交通省 <a href="https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2021" target="_blank" rel="noopener">3D都市モデル 沼津市（2021年度）</a>を加工しました。<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+<p><a href="https://maps.gsi.go.jp/#18/35.083/138.856/" target="_blank" rel="noopener">国土地理院の空中写真</a>を参照しました。海岸線、道路、公園などは <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> のデータを加工しました。<a href="survey.json.gz" download>加工した地理データ</a>を<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>で提供します。</p>
+<p><a href="https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/034/452/byuuo.pdf" target="_blank" rel="noopener">静岡県の水門資料</a>、<a href="https://www.numaichi.co.jp/ino.html" target="_blank" rel="noopener">沼津魚市場INO</a>、<a href="https://www.minato83.com/" target="_blank" rel="noopener">港八十三番地</a>ほかの案内も参照しました。</p>
+<p>Three.js r176　MIT License<br>© 2010–2025 three.js authors</p>
+</div></section></div>
+<div id="wait"><div><p id="status" role="status">沼津港をひらいています</p><div class="loader"></div><button id="fallback" hidden>ゲーム画面を開く</button><noscript>JavaScriptを有効にしてください。<a href="frames/coast.jpg">港のゲーム画面</a>を開けます。</noscript></div></div>
+<script type="application/json" id="index">{"bounds":[-500.6,-72.5,173.4,505.5],"cover":{"0":"ground","1":"upper floor","2":"roof","3":"context"},"gameOrigin":[55932.4,-78.5,66094.5],"labels":[{"label":"沼津港","level":1,"position":[-0.0,0.0,0.0],"weight":5},{"label":"港口公園","level":1,"position":[-247.6,0.044,174.5],"weight":9},{"label":"千本港神社","level":1,"position":[-253.6,0.041,84.5],"weight":3},{"label":"沼津港 バス停","level":1,"position":[21.5376,0.02,191.625],"weight":4},{"label":"港大橋","level":1,"position":[-140.6,0.05,14.5],"weight":3},{"label":"遊覧船のりば","level":1,"position":[-2.9085,0.12,59.3712],"weight":9},{"label":"内港・漁船だまり","level":1,"position":[-9.0944,0.02,141.1748],"weight":6},{"label":"係留桟橋","level":1,"position":[-118.8664,0.0,101.5503],"weight":3},{"label":"魚市場前の岸壁","level":1,"position":[-92.1155,0.02,279.3901],"weight":6},{"label":"外港","level":1,"position":[-371.6,0.0,379.5],"weight":4},{"label":"大型展望水門 びゅうお","level":1,"position":[-253.3575,0.0,259.8885],"weight":10},{"label":"びゅうお 北口","level":1,"position":[-244.5378,0.03,255.0478],"weight":8},{"label":"富士山 展望室","level":2,"position":[-252.0672,30.0,265.3172],"weight":6},{"label":"びゅうお 南口","level":1,"position":[-249.4221,0.03,318.3941],"weight":8},{"label":"駿河湾 展望室","level":2,"position":[-241.8927,30.0,308.1247],"weight":6},{"label":"びゅうお 展望回廊","level":2,"position":[-246.98,30.0,286.721],"weight":8},{"label":"沼津魚市場 INO","level":1,"position":[-135.1439,0.113,327.2191],"weight":10},{"label":"卸売場","level":1,"position":[-83.17,0.113,297.8107],"weight":4},{"label":"東玄関","level":1,"position":[-29.6025,0.113,303.3355],"weight":4},{"label":"西玄関","level":1,"position":[-153.8132,0.113,324.523],"weight":6},{"label":"大物売場","level":1,"position":[-138.4527,0.113,306.7448],"weight":3},{"label":"市場見学通路","level":2,"position":[-77.5397,5.313,307.5776],"weight":8},{"label":"展望デッキ","level":2,"position":[-150.5581,5.313,294.5194],"weight":6},{"label":"INO 魚食館","level":2,"position":[-134.0275,5.313,311.1046],"weight":6},{"label":"西側エレベーター","level":2,"position":[-150.4954,5.313,328.1289],"weight":4},{"label":"荷さばき場","level":1,"position":[-3.9805,0.103,165.2124],"weight":4},{"label":"沼津みなと新鮮館","level":1,"position":[23.3242,0.104,12.0052],"weight":10},{"label":"おみやげ・鮮魚","level":1,"position":[17.2215,0.104,70.7591],"weight":4},{"label":"海側テラス","level":1,"position":[2.9966,0.097,51.5828],"weight":6},{"label":"港八十三番地","level":1,"position":[52.7779,0.049,8.5036],"weight":9},{"label":"浜焼き しんちゃん","level":1,"position":[53.1569,0.1,-1.4554],"weight":3},{"label":"一富士丸","level":1,"position":[53.0249,0.1,19.0874],"weight":3},{"label":"海鮮丼 佐政","level":1,"position":[79.6165,0.1,21.8913],"weight":3},{"label":"沼津深海プリン工房","level":1,"position":[44.9015,0.023,55.2053],"weight":4},{"label":"沼津港 食堂街","level":1,"position":[40.8373,0.023,94.4138],"weight":4},{"label":"かもめ丸","level":1,"position":[35.2718,0.023,130.8982],"weight":4},{"label":"海鮮食堂","level":1,"position":[26.3335,0.023,236.387],"weight":4},{"label":"沼津港深海水族館","level":1,"position":[77.1415,0.031,1.1711],"weight":9},{"label":"駿河湾大水槽","level":1,"position":[94.1411,0.132,3.0309],"weight":4},{"label":"シーラカンス展示","level":2,"position":[88.3757,5.325,1.8423],"weight":4}],"name":"沼津港","north":[0,0,-1],"scale":"metres","venue":"port.numazu","version":"1.0.0","views":[{"eye":[-14.4326,1.62,187.8723],"fov":61,"frame":"frames/quay.jpg","id":"quay","look":[-18.9449,0.453,156.2204],"title":"係船柱と漁船の並ぶ岸壁"},{"eye":[-150.02,28.6,198.777],"fov":46,"frame":"frames/coast.jpg","id":"coast","look":[-244.6,16.81,282.5],"title":"回廊と港口公園"},{"eye":[-61.38,3.163,122.325],"fov":44,"frame":"frames/bay.jpg","id":"bay","look":[-125.6,7.483,257.5],"title":"水門と遊覧船"},{"eye":[-158.0902,3.46,267.1765],"fov":39,"frame":"frames/gate.jpg","id":"gate","look":[-246.98,19.25,286.721],"title":"びゅうおの両塔"},{"eye":[-248.4339,31.621,275.7601],"fov":62,"frame":"frames/gate-sky.jpg","id":"gate-sky","look":[-244.9864,31.263,295.4978],"title":"駿河湾を見渡す回廊"},{"eye":[-244.7614,31.513,288.5649],"fov":58,"frame":"frames/byuo-harbour.jpg","id":"byuo-harbour","look":[-71.6,4.0,136.5],"title":"展望回廊から見た内港"},{"eye":[-243.54,1.701,189.672],"fov":56,"frame":"frames/pines.jpg","id":"pines","look":[-260.437,4.09,249.5],"title":"潮風の散歩道"},{"eye":[-245.832,1.671,83.822],"fov":52,"frame":"frames/shrine.jpg","id":"shrine","look":[-257.2,1.893,83.9],"title":"千本港神社"},{"eye":[0.5389,2.01,51.7118],"fov":58,"frame":"frames/ferry.jpg","id":"ferry","look":[-14.2995,1.31,60.4869],"title":"千鳥の遊覧船乗り場"},{"eye":[-1.8939,2.693,74.5627],"fov":52,"frame":"frames/passenger.jpg","id":"passenger","look":[-20.0267,0.68,54.5401],"title":"遊覧船の桟橋"},{"eye":[-117.3956,2.64,95.675],"fov":58,"frame":"frames/fleet.jpg","id":"fleet","look":[-109.6392,0.5,122.6736],"title":"舳先の列と新鮮館"},{"eye":[-56.6,0.193,199.5],"fov":46,"frame":"frames/reflections.jpg","id":"reflections","look":[-17.6,0.897,179.5],"title":"漁港の水面から"},{"eye":[-85.6,1.53,191.5],"fov":54,"frame":"frames/boat.jpg","id":"boat","look":[20.4,3.26,84.5],"title":"航路から内港へ"},{"eye":[27.81,1.728,-11.8229],"fov":55,"frame":"frames/shinsen.jpg","id":"shinsen","look":[23.7735,3.655,7.6794],"title":"みなと新鮮館"},{"eye":[24.5521,1.62,8.9919],"fov":65,"frame":"frames/aisle.jpg","id":"aisle","look":[20.7758,1.927,29.4744],"title":"新鮮館の買い物通り"},{"eye":[21.1235,1.48,31.1603],"fov":58,"frame":"frames/souvenir.jpg","id":"souvenir","look":[26.3589,1.098,35.9669],"title":"新鮮館の手土産"},{"eye":[18.0998,1.55,58.1121],"fov":55,"frame":"frames/produce.jpg","id":"produce","look":[23.2132,1.117,63.087],"title":"鮮魚店の店先"},{"eye":[-0.1824,1.72,76.4193],"fov":63,"frame":"frames/boardwalk.jpg","id":"boardwalk","look":[0.7416,1.134,51.5236],"title":"海風が通るテラス"},{"eye":[38.2046,1.664,55.7963],"fov":56,"frame":"frames/street.jpg","id":"street","look":[42.7136,2.446,70.1724],"title":"海鮮丼と干物の通り"},{"eye":[37.0661,1.645,6.7215],"fov":53,"frame":"frames/arcade.jpg","id":"arcade","look":[54.7771,2.814,8.7972],"title":"港八十三番地の提灯門"},{"eye":[55.0771,1.638,10.0283],"fov":61,"frame":"frames/lanterns.jpg","id":"lanterns","look":[67.9393,1.736,9.6668],"title":"深海水族館へ抜ける小路"},{"eye":[74.2252,1.658,1.9879],"fov":84,"frame":"frames/aqua.jpg","id":"aqua","look":[78.5333,3.562,1.1744],"title":"水族館の入口"},{"eye":[90.454,1.634,3.5729],"fov":53,"frame":"frames/crab.jpg","id":"crab","look":[97.3999,1.593,3.8567],"title":"駿河湾の大水槽"},{"eye":[91.3922,6.985,6.8624],"fov":44,"frame":"frames/deep.jpg","id":"deep","look":[96.9691,7.207,5.711],"title":"シーラカンスの展示室"},{"eye":[-10.2265,1.85,310.4049],"fov":54,"frame":"frames/market.jpg","id":"market","look":[-36.8716,4.42,302.2321],"title":"沼津魚市場 ＩＮＯ"},{"eye":[-113.5061,2.62,309.2337],"fov":61,"frame":"frames/auction.jpg","id":"auction","look":[-83.9523,0.218,299.2378],"title":"早朝のせり場"},{"eye":[-143.8382,2.03,315.8678],"fov":62,"frame":"frames/tuna.jpg","id":"tuna","look":[-140.9689,0.523,308.8512],"title":"大物売場のマグロ"},{"eye":[-63.8024,6.97,304.3263],"fov":65,"frame":"frames/ino.jpg","id":"ino","look":[-70.7761,0.197,296.5766],"title":"水揚げと見学通路"},{"eye":[-152.3712,6.843,312.1343],"fov":57,"frame":"frames/restaurant.jpg","id":"restaurant","look":[-142.9366,6.358,299.8346],"title":"駿河湾を眺める食事席"},{"eye":[-153.73,6.973,293.6969],"fov":55,"frame":"frames/ino-deck.jpg","id":"ino-deck","look":[-84.7141,1.81,144.0882],"title":"展望デッキから内港へ"},{"eye":[-125.0492,23.0,272.1304],"fov":39,"frame":"frames/byuo.jpg","id":"byuo","look":[-246.98,15.0,286.721],"title":"びゅうおと沼津港"},{"eye":[-3.6,84.0,33.5],"fov":56,"frame":"frames/skyline.jpg","id":"skyline","look":[-125.6,3.0,253.5],"title":"内港を一望"},{"eye":[-1.74,1.732,-0.773],"fov":54,"frame":"frames/arrive.jpg","id":"arrive","look":[-24.03,1.84,19.019],"title":"沼津港の玄関口"},{"eye":[-245.713,1.713,216.848],"fov":58,"frame":"frames/park.jpg","id":"park","look":[-241.841,13.3,263.101],"title":"松林から水門へ"},{"eye":[-333.7426,9.0,280.6184],"fov":41,"frame":"frames/gate-sea.jpg","id":"gate-sea","look":[-246.98,18.33,286.721],"title":"海から望むびゅうお"},{"eye":[-249.6142,31.567,283.8328],"fov":65,"frame":"frames/byuo-pacific.jpg","id":"byuo-pacific","look":[-429.6,1.99,360.5],"title":"展望回廊から見た駿河湾"}],"water":-2.5}</script>
+<script type="application/octet-stream" id="mPacket" data-url="NumazuPort-Miniature.glb.gz"></script>
+<script type="application/octet-stream" id="sPacket" data-url="NumazuPort-Summer.glb.gz"></script>
+
+<script src="view-e3f64159dd59.js"></script>
+<!-- Three.js
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-->
+</body></html>

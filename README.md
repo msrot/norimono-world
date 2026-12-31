@@ -24,6 +24,14 @@
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
 
+## 沼津港とその周辺
+
+[港のミニチュアを見る](https://msrot.github.io/norimono-world/numazu-port/)　・　[夏の光で巡る](https://msrot.github.io/norimono-world/numazu-port/#summer)　・　[ゲーム画面を見る](https://msrot.github.io/norimono-world/numazu-port/#photos)　・　[モデルデータを保存する](https://msrot.github.io/norimono-world/numazu-port/NumazuPort-Data-v1.0.0.zip)
+
+「びゅうお」で水門の展望回廊を拡大できます。1階に切り替えると、みなと新鮮館の通路や魚市場の売場が見えます。「場所一覧」には港口公園や深海水族館を含めて40地点を収録しました。
+
+ブラウザーの「夏の光」では、岸壁や船を地上の視点から見渡せます。「ゲーム画面を見る」で、同じ場所をWindows試遊版で撮影した画面と比較できます。モデルを保存するには「資料と操作方法」を開いてください。[施設データとアプリでの表示について](v3/README.md#沼津港とその周辺)
+
 ## 谷保駅と駅前
 
 オンラインでアプリを起動し、街の地図で南武線の「谷保駅」を選ぶと、北口広場に着きます。橋上の改札から両ホームへ下りたり、自由通路を抜けて南口へ出たりできます。駅前のコンビニや菓子店など5店舗にも入れます。
