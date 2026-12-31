@@ -30,6 +30,10 @@
 
 沼津駅の南口広場から改札へ入り、地下連絡通路や跨線橋を抜けて1〜6番線のホーム、北口、駅ビル「アントレ」へ歩いて行けます。南口の保存動輪やバスのりば、北口のモニュメントも設置しました。
 
+[立体マップ](https://msrot.github.io/norimono-world/numazu/)　[夏の光のゲーム画面](https://msrot.github.io/norimono-world/numazu/#summer)　[駅データをダウンロード（ZIP・9.7 MB）](https://msrot.github.io/norimono-world/numazu/Numazu-Station-Data-v1.0.0.zip)
+
+徒歩で沼津駅へ行くには、Android 版 0.1.23 以降で「地図」から「駅を探す」を選びます。地図を縮小して国立の南西、駿河湾の北側にある「沼津駅」を押すと南口広場に着きます。駅マップの「場所一覧」からホームや改札など73地点を選べます。
+
 [駅と共通部品の配信データ](v3/README.md#沼津駅と駅前)　[参考資料](CREDITS.md#沼津駅と駅前)
 
 ## 沼津港とその周辺

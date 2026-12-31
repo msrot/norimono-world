@@ -85,6 +85,10 @@ header{padding:13px 0}
 .park-visit a{background:#fff;border:1px solid #b4d0bc;color:#00584e;border-radius:12px;padding:12px 14px;font-weight:700;font-size:14px;text-decoration:none}
 .park-visit a:last-child{color:white;background:#00695d;border-color:#00695d}
 .park-visit a:hover{text-decoration:underline}
+.numazu-visit{background:#fff6ec;border-color:#edd6bd}
+.numazu-visit h2{color:#6c3816}
+.numazu-visit a{color:#88410e;border-color:#dbaf83}
+.numazu-visit a:last-child{background:#9b4a0e;border-color:#9b4a0e}
 .port-visit{background:#ecf7fc;border-color:#bddde8}
 .port-visit h2{color:#103d57}
 .port-visit a{color:#00537b;border-color:#93c7d5}
@@ -176,6 +180,10 @@ header a,.updates a{padding:8px 0}
 <!-- /app-history -->
 <p id="download-ipad"><strong>iPadテスト版の更新方法</strong><br>iPad版はテスト用で、アプリ本体は一般配布していません。これまでのアプリを削除せず、インストールに使ったMacにiPadをつなぎ、ロックを解除して、同じアプリに上書きしてください。</p>
 </section>
+<section class="park-visit numazu-visit" aria-labelledby="numazu-title">
+<div><h2 id="numazu-title">沼津駅を歩こう</h2><p>南口のロータリーから改札へ。ミニチュアで階を切り替えると、地下連絡通路や跨線橋からホームまでの道順が見えます。「夏の光」では、駅前やアントレをゲーム内の目線でご覧いただけます。</p></div>
+<nav aria-label="沼津駅"><a href="numazu/">ミニチュア</a><a href="numazu/#summer">夏の光</a></nav>
+</section>
 <section class="park-visit port-visit" aria-labelledby="port-title">
 <div><h2 id="port-title">沼津港を巡ろう</h2><p>港を見渡すミニチュアから、びゅうおの展望回廊、市場、深海水族館など40地点へ。「夏の光」では、岸壁や船を地上の視点から眺められます。ブラウザーで開けます。</p></div>
 <nav aria-label="沼津港"><a href="numazu-port/">ミニチュア</a><a href="numazu-port/#summer">夏の光</a></nav>
@@ -198,7 +206,7 @@ header a,.updates a{padding:8px 0}
 <details><summary>富士見通りのお店に入るには？</summary><p>国立駅から富士見通りに進み、店先の自動ドアに近づいてください。7区間で121店舗に入れます。初めて訪れる際は通信が必要です。</p></details>
 <details><summary>小学校のミニマップはどこで開けますか？</summary><p>Windows・Android 版 0.1.5 以降で、地図から「国立音楽大学附属小学校」を選ぶと南側の正門に着きます。守衛所は門のそば、羊小屋は北側の駐車場の東隣です。校内では画面左上にミニマップが表示されます。地図ボタンで施設マップを開くと、正門や羊小屋など10地点を選べます。</p></details>
 <details><summary>公園の3Dフロアマップはどこで開けますか？</summary><p>Windows・Android 版を 0.1.4 以降に更新し、オンラインで街を開きます。地図で「武蔵国分寺公園（であい橋）」を選び、到着後に徒歩画面の右上の地図ボタンを押してください。「施設マップ」で全景・泉地区・西元地区・池と橋を切り替えられます。「場所一覧」から行き先を選び、「ここへ移動」を押すと園内を移動できます。橋の下の道路では街の地図が開きます。</p></details>
-<details><summary>Android 版で沼津へ行くには？</summary><p>0.1.21 以降で、インターネットにつないで街に出ます。広域地図を縮小し、国立の南西にある富士山と駿河湾を探してみてください。山中湖を目印に飛ぶと、その先に沼津の街と港があります。0.1.23 では、沼津駅の駅マップで地下連絡通路、ホーム、跨線橋を階ごとに見られます。</p><p>新しい地域は、ワールドを開くたびに確認します。地図で見た場所や移動先のデータを順に取得するので、手動での追加ダウンロードは不要です。初めて訪れる場所では通信が必要です。</p></details>
+<details><summary>Android 版で沼津へ行くには？</summary><p>0.1.21 以降で、インターネットにつないで街に出ます。広域地図を縮小し、国立の南西にある富士山と駿河湾を探してみてください。山中湖を目印に飛ぶと、その先に沼津の街と港があります。</p><p>徒歩で沼津駅へ行くには、Android 版 0.1.23 以降で「地図」から「駅を探す」を選びます。地図を縮小して国立の南西、駿河湾の北側にある「沼津駅」を押すと南口広場に着きます。駅マップの「場所一覧」からホームや改札など73地点を選べます。</p><p>新しい地域は、ワールドを開くたびに確認します。地図で見た場所や移動先のデータを順に取得するので、手動での追加ダウンロードは不要です。初めて訪れる場所では通信が必要です。</p></details>
 <details><summary>施設やオブジェクトが追加されたら、どうすればいいですか？</summary><p>対応版ではアプリの起動後、最初に街に入るときに<a href="https://github.com/msrot/norimono-world/tree/main/v3">施設と共通オブジェクトの追加・更新</a>を自動で確認します。新しい施設は、地図で周辺を見ると名前が表示されます。施設に近づくか移動先に選ぶと、必要なモデルと案内図を取得します。0.1.4 以降は、案内図付きの施設が追加されるたびにアプリを更新する必要はありません。プレイ中に公開された変更は次の起動時に確認します。新しい動作にはアプリの更新が必要な場合があります。</p></details>
 <details><summary>Android 版の対応機種とインストール方法は？</summary><p>Android 8.0 以降の 64ビット ARM 端末向けの試作版です。Google Play を経由せず、このページから APK を直接配布しています。上の「Android 版を入手」からダウンロードした APK を開いてください。インストール時に確認画面が出る場合があります。入手元を確かめ、不明な警告が出た場合は中止してください。<a href="https://github.com/msrot/norimono-world/releases/tag/android-v0.1.23" data-release-for="android">配布元で SHA-256 を確認する</a></p></details>
 <details><summary>Android 版の更新でセーブは残りますか？</summary><p>「のりものコレクション」は旧「Shoma Space Program」と別のアプリです。以前のセーブは自動で移行されません。旧版から更新する場合は「のりものコレクション」を削除せずに、新しい APK を開いてください。0.1.6～0.1.11、0.1.19～0.1.22 からの更新では、取得済みの初回データを再利用します。アプリを削除するとセーブや取得したデータも消えます。</p></details>

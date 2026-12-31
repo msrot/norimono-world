@@ -15,6 +15,8 @@
 - 4,039か所に104種類の部品を使いました。93種類は既存の共通部品です。ホーム鉄骨、トラス、2種類のアーケード、保存動輪、ヤシ、AED、シャッター、バス、タクシーを共通登録し、駅固有の印刷面225柄を1種類にまとめました。
 - ミニチュアと「夏の光」はアプリ側に対応する描画データが必要です。建物の高さや商品の並びなどは推定を含みます。[参考資料と出典](../CREDITS.md#沼津駅と駅前)
 
+[立体マップ](https://msrot.github.io/norimono-world/numazu/)　[夏の光のゲーム画面](https://msrot.github.io/norimono-world/numazu/#summer)　[駅データをダウンロード（ZIP・9.7 MB）](https://msrot.github.io/norimono-world/numazu/Numazu-Station-Data-v1.0.0.zip)　[ファイル照合用 SHA-256](https://msrot.github.io/norimono-world/numazu/SHA256SUMS)
+
 ## 沼津港とその周辺
 
 施設 \`port.numazu\` v1.0.0 は沼津みなと新鮮館、遊覧船乗り場、沼津魚市場INO、大型展望水門びゅうお、港口公園、港八十三番地、深海水族館と周辺の街並みを収録しています。2フロアの案内図から40地点を選べます。建物内や船の配置には推定を含みます。
