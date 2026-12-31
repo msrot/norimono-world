@@ -1,6 +1,6 @@
 # のりものコレクション 配布データの出典
 
-道路・鉄道・水面・土地利用・施設・信号・建物等は [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) のデータを抽出し、ゲーム用に簡略化・統合しています。加工した地理データベースは [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供します。[各リリース](https://github.com/msrot/norimono-world/releases) の geodata.zip に対応するデータを収録しています。ゲームのコードや独自モデルにはこのライセンスは適用されません。
+道路・鉄道・水面・土地利用・施設・信号・建物等は [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) のデータを抽出し、ゲーム用に簡略化・統合しています。加工した地理データベースは [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供します。初回データの配布用コピーは[データのリリース](https://github.com/msrot/norimono-world/releases) の geodata.zip、追加地域のデータと出典は[国立から沼津方面へ広がる地域データ](regions/v1/)に収録しています。ゲームのコードや独自モデルにはこのライセンスは適用されません。
 
 ## 地図・地形・建物
 
