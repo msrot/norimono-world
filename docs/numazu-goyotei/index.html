@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="../norimono-icon.png">
+<link rel="canonical" href="https://msrot.github.io/norimono-world/numazu-goyotei/">
+<meta property="og:title" content="沼津御用邸記念公園 ｜ くにたちワールド">
+<meta property="og:description" content="駿河湾から松林、住宅街までを見渡せるミニチュアです。西附属邸と東附属邸の屋根を外し、御座所や学問所をのぞいてみましょう。">
+<meta property="og:image" content="https://msrot.github.io/norimono-world/numazu-goyotei/frames/porch.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>沼津御用邸記念公園 ｜ くにたちワールド</title>
+<meta name="description" content="松林と駿河湾に囲まれた旧御用邸。屋根を外せるミニチュアと、御車寄や和室を28の視点で見渡す夏の3Dモデルです。">
+<style>#about .save{font:inherit;display:block;width:100%;text-align:left;padding:10px 14px;border:1px solid #b4d9dd;border-radius:12px;background:white;color:#04696f;cursor:pointer;margin:6px 0}#about .save:hover{background:#e0f2ef}#about .save:disabled{opacity:.5}body:not(.day):not(.photos) .word{background:rgba(255,255,248,.94);backdrop-filter:blur(9px);padding:10px 16px 10px 12px;border-radius:17px;box-shadow:0 2px 12px #102a251d;max-width:44vw}
+body:not(.day):not(.photos) .credits{background:rgba(255,255,248,.82);padding:3px 7px;border-radius:5px}
+@media(max-width:1040px){body:not(.day):not(.photos) .word{max-width:34vw;padding:8px 10px}.word b{white-space:nowrap;font-size:clamp(17px,2.4vw,26px);letter-spacing:.07em}.word small{font-size:8px;letter-spacing:.145em}}
+@media(max-width:700px){body:not(.day):not(.photos) .word{max-width:calc(100vw - 132px);padding:6px 10px;border-radius:14px}.word b{font-size:clamp(16px,4.63vw,23px)}.word small{font-size:7px}.word svg{width:34px;height:34px}}
+</style>
+<style>
+:root{font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN","Noto Sans JP","Meiryo",sans-serif;color:#1d4238;--ink:#173f35;--sun:#dba251;--sea:#286652;--matte:#f6f9f4;--trans:#fffef8f4;--shadow:0 3px 9px #0a36431c,0 10px 31px #173b4b0d;--m:clamp(18px,2.4vw,42px)}
+*{box-sizing:border-box}body{position:fixed;inset:0;margin:0;overflow:hidden;background:radial-gradient(ellipse at 49% 44%,#faf4dc,#e5f0e9 47%,#c1d4c6 100%);isolation:isolate;-webkit-tap-highlight-color:transparent}button,a,select{color:inherit;font:inherit}button,input{touch-action:manipulation}button{margin:0;border:none;background:transparent;cursor:pointer;padding:0;font-weight:600;transition:background .2s,color .2s,transform .2s}button:hover{background-color:#569ba526}button:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}button:active{transform:translateY(1px)}[hidden],.day .maponly,body:not(.day) .dayonly{display:none!important}
+svg{stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.72;fill:none;height:21px;width:21px;flex:none}
+#view,#view canvas,#tags,#still{position:absolute;inset:0;width:100%;height:100%;display:block}#view{z-index:-1;background:radial-gradient(ellipse at 45% 38%,#faf6e5 8%,#e1eee9 61%,#b5d4db)}#view canvas{touch-action:none;outline:none;cursor:grab}#view canvas:active{cursor:grabbing}#tags{pointer-events:none}
+header{display:flex;position:absolute;top:max(var(--m),env(safe-area-inset-top));left:var(--m);right:var(--m);align-items:center;justify-content:space-between;pointer-events:none;z-index:3}header>*{pointer-events:auto}
+.word{display:flex;align-items:center;gap:12px;pointer-events:none}.word b{display:block;font-family:"Yu Mincho","Hiragino Mincho ProN","Times New Roman",serif;font-size:clamp(27px,3vw,41px);line-height:1.2;letter-spacing:4px;font-weight:bold}.word small{font-size:10px;letter-spacing:.227em;display:block;font-weight:800;margin:3px 0 0 2px}.word svg{height:55px;width:55px;stroke:none}
+.panel{background:var(--trans);border:1px solid #fff9;box-shadow:var(--shadow);backdrop-filter:blur(8px);border-radius:15px}
+.tabs,.seg{display:flex;gap:3px;align-items:stretch;padding:5px;border-radius:50px}.tabs{position:absolute;left:50%;transform:translateX(-50%)}.tabs button,.seg button{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;min-width:114px;height:41px;white-space:nowrap;padding:0 20px;border-radius:40px}.tabs button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--ink);color:#fff}.tabs button[aria-pressed=true] svg{stroke:#abdcbb}#summer[aria-pressed=true] svg{stroke:#ffca68}
+.actions{display:flex;gap:9px;align-items:center}.icon,.actions button{height:46px;border-radius:50px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;min-width:46px}.actions .textbtn{padding:0 17px}.actions button:hover,.nav:hover{background:#fff}
+aside{position:absolute;top:48%;right:var(--m);transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;align-items:center}.rail{display:grid;border-radius:36px;overflow:hidden}.rail .icon{border-radius:0;width:46px;height:45px}.rail button+button{border-top:1px solid #203a401c}
+#north{width:50px;height:57px;display:grid;place-items:center;align-content:center;font-weight:700;font-size:11px;gap:2px;text-shadow:0 0 8px white}
+#north svg{width:31px;height:31px;stroke:none}
+#north:hover{background:transparent;transform:scale(1.08)}
+.tag{display:inline-flex;align-items:center;position:absolute;left:0;top:0;transform:translate(-50%,-100%);white-space:nowrap;line-height:1.2;font-size:clamp(11px,1.1vw,14px);background:#173f35f2;color:white;border-radius:8px;padding:9px 12px;box-shadow:0 3px 10px #173f3530;letter-spacing:.025em;pointer-events:auto;gap:8px}.tag:after,.tag:before{position:absolute;content:"";left:50%;top:100%;background:white;pointer-events:none}.tag:after{transform-origin:top;transform:rotate(var(--slant,0deg));width:1.6px;height:var(--length,var(--leader));box-shadow:0 0 4px #031a29}.tag:before{transform:translateX(var(--tip,0px));box-sizing:border-box;width:9px;height:9px;margin-left:-4px;margin-top:calc(var(--leader) - 3px);border-radius:50%;background:#ee9737;box-shadow:0 0 3px 1px #3335;border:2px solid white;z-index:2}.tag:hover,.tag.active{background:#e59835;color:#10272e}.tag span{font:600 11px/1 "Segoe UI",sans-serif;color:#ffc276}.tag:hover span,.tag.active span{color:#fff}.zoomed .word{color:#fff;text-shadow:0 1px 7px #062638}.zoomed .wave{fill:#fff}.zoomed header:before{content:'';position:absolute;inset:calc(-1 * var(--m)) calc(-1 * var(--m)) -29px;background:radial-gradient(ellipse at 0 23%,#153753be,transparent 54%);pointer-events:none;z-index:-1}
+footer{position:absolute;bottom:max(var(--m),env(safe-area-inset-bottom));left:var(--m);right:var(--m);pointer-events:none;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}footer>*{pointer-events:auto}
+.seg{position:absolute;left:50%;bottom:0;transform:translateX(-50%)}.seg button{min-width:68px;padding:0 16px}.seg .active{background:var(--sea);color:#fff}
+.hint{max-width:27%;background:#f7f8f1b8;border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.6;font-weight:600;pointer-events:none}.credits{position:absolute;bottom:4px;right:var(--m);font-size:10px;text-shadow:0 0 6px #fff;letter-spacing:.01em}.credits button{text-decoration:underline;text-underline-offset:2px;font-size:inherit}
+#badge{display:flex;align-items:center;gap:7px;padding:0 16px;border-radius:30px;height:46px;font-size:13px}#badge.off{opacity:.85}
+#angles{display:flex;flex-direction:column;align-items:flex-start;gap:13px;max-width:80%;color:white;text-shadow:0 1px 6px #0b2e45}
+#angles>div:first-child{display:flex;align-items:flex-start;gap:8px;flex-flow:column}#angles small{font-size:11px;letter-spacing:.172em;font-weight:700;color:#ffdf98}#vname{font:700 clamp(22px,2.4vw,32px)/1.34 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.066em}
+#angles .panel{display:flex;color:var(--ink);border-radius:40px}.nav{width:47px;height:44px;display:grid;place-items:center;border-radius:40px}.chooser{font-size:14px;position:relative;display:flex;align-items:center;gap:12px;padding:0 10px;font-weight:700}.chooser select{position:absolute;opacity:0;inset:0;cursor:pointer;max-width:100%}.chooser svg{width:16px}
+#nativePhoto{display:inline-flex;align-items:center;gap:8px;border-radius:36px;padding:0 19px;height:46px;font-size:13px}
+.day:before,.photos:before{content:"";pointer-events:none;position:absolute;inset:0;background:linear-gradient(180deg,#06263a66,transparent 17%,transparent 68%,#061e30cc);z-index:0}.day .word,.day #north,.day .credits{color:white;text-shadow:0 1px 7px #133a52}.day .word svg{filter:drop-shadow(0 2px 9px #05213538)}
+.day .word .wave{fill:#fff}.photos #view,.photos aside,.photos #tags{visibility:hidden}.photos #still{display:block!important;z-index:-1;background:#0c2432;object-fit:contain}.photos #nativePhoto{color:white;background:var(--sea)}
+#sheet{position:absolute;inset:0;background:#062f4238;backdrop-filter:blur(3px);display:flex;justify-content:flex-end;z-index:5}
+#drawer{width:min(410px,100%);background:#f9faf5;height:100%;display:flex;flex-direction:column;padding:18px 22px 0;box-shadow:0 0 42px #0a263733}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #c8d8d7;padding-bottom:10px}.drawer-top h2{margin:0;font-size:21px;letter-spacing:.07em}.drawer-top .icon{background:#e1ebe8}
+#list,#about{overflow:auto;overscroll-behavior:contain;padding:4px 1px 27px;scrollbar-width:thin}
+#list .field{position:sticky;top:0;background:#f9faf5;padding:12px 0 7px;z-index:1}
+.field input{box-sizing:border-box;width:100%;font:inherit;font-size:16px;color:#214039;padding:11px 14px;border-radius:9px;border:1px solid #acbfb7;outline-color:#337763}
+#list .label{color:#367580;font-size:12px;font-weight:bold;padding:18px 6px 8px}.place{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:13px 5px;border-bottom:1px solid #d7e3e1;font-size:15px}.place small{font-size:11px;font-weight:bold;color:#52818c}.place svg{margin-left:auto;width:15px}#about{font-size:14px;line-height:1.83}#about h3{font-size:16px;color:#0e6672}#about a{color:#026977}
+#wait{display:grid;place-items:center;position:absolute;inset:0;background:#e5f1ede3;z-index:10;backdrop-filter:blur(12px)}#wait div{text-align:center}#wait p{font-size:14px;letter-spacing:.095em;font-weight:600}.loader{width:64px;height:5px;margin:auto;border-radius:5px;background:#d3e5dc;overflow:hidden}.loader:after{content:"";display:block;background:#11868a;width:42px;height:5px;animation:sea 1.2s ease-in-out infinite alternate}
+@keyframes sea{from{transform:translateX(-20%)}to{transform:translateX(79%)}}
+@media(max-width:920px){.hint{visibility:hidden}.actions .textbtn{padding:0;width:46px}.textbtn span{display:none}.tabs button{font-size:13px;min-width:92px;padding:0 15px}.word svg{width:43px;height:43px}.word b{font-size:27px}.word small{font-size:8px}#angles{max-width:68%}.credits{font-size:9px}}
+@media(max-width:700px){:root{--m:14px}.word{gap:7px}.word svg{height:43px;width:43px}.word b{font-size:25px;letter-spacing:3px}.tabs{top:60px;padding:4px}.tabs button{height:36px;min-width:107px}.seg{bottom:10px;padding:4px}.seg button{font-size:13px;min-width:53px;padding:0 13px;height:37px}.actions{gap:7px}.actions button,.actions .textbtn{min-width:41px;width:41px;height:41px}.rail .icon{width:40px;height:41px;min-width:40px}#badge{position:absolute;right:0;bottom:68px;font-size:12px;padding:0 10px;height:37px}aside{right:10px;top:47%;gap:5px}#angles{max-width:100%;padding-bottom:10px}#nativePhoto{height:44px;padding:0 13px;position:absolute;right:0;bottom:11px}#nativePhoto span{display:none}.credits{right:50%;bottom:5px;transform:translateX(50%);white-space:nowrap;font-size:9px}.tag{padding:7px 9px;gap:4px}.tag span{display:none}#vname{font-size:23px}}
+@media(max-height:500px){:root{--m:10px}.tabs{top:0}.tabs button,.seg button{min-width:64px;font-size:12px;height:30px;padding:0 11px}.tabs,.seg{padding:3px}.word svg{width:36px}.word b{font-size:22px}.word small,.credits,#north,.hint{display:none}footer{justify-content:flex-end}#angles{margin-right:auto;gap:2px}#angles small{display:none}#badge{position:static}.tag{padding:5px;font-size:10px}.tag span{display:none}.rail .icon{width:36px;height:36px;min-width:36px}}
+body:not(.day):not(.photos) .word{background:rgba(255,255,248,.94);backdrop-filter:blur(9px);padding:10px 16px 10px 12px;border-radius:17px;box-shadow:0 2px 12px #102a251d;max-width:44vw}
+body:not(.day):not(.photos) .credits{background:rgba(255,255,248,.82);padding:3px 7px;border-radius:5px}
+@media(max-width:1040px){body:not(.day):not(.photos) .word{max-width:34vw;padding:8px 10px}.word b{white-space:nowrap;font-size:clamp(17px,2.4vw,26px);letter-spacing:.07em}.word small{font-size:8px;letter-spacing:.145em}}
+@media(max-width:700px){body:not(.day):not(.photos) .word{max-width:calc(100vw - 132px);padding:6px 10px;border-radius:14px}.word b{font-size:clamp(16px,4.63vw,23px)}.word small{font-size:7px}.word svg{width:34px;height:34px}}
+</style>
+<style>
+.word b{font-family:"Yu Mincho",YuMincho,"Hiragino Mincho ProN",serif;font-weight:700;letter-spacing:.07em;font-size:clamp(19px,1.84vw,31px)}
+.word small{font-size:10px;letter-spacing:.28em;margin-top:4px}
+.seg button{font-weight:700}.day .word svg path{stroke:#fff}
+@media screen and (min-width:701px) and (max-width:990px){.word svg{display:none}.word b{font-size:17px}.tabs button{padding:0 12px;min-width:88px}}
+@media screen and (max-width:700px){.word b{font-size:17px;letter-spacing:.02em}.word small{letter-spacing:.13em;font-size:8px}.seg button{padding:0 11px;min-width:47px}}
+@media screen and (max-height:450px){.word b{font-size:15px;letter-spacing:.04em}.word small{display:none}.seg button{padding:0 12px;min-width:56px}}body:not(.day):not(.photos) .word{background:rgba(255,255,248,.94);backdrop-filter:blur(9px);padding:10px 16px 10px 12px;border-radius:17px;box-shadow:0 2px 12px #102a251d;max-width:44vw}
+body:not(.day):not(.photos) .credits{background:rgba(255,255,248,.82);padding:3px 7px;border-radius:5px}
+@media(max-width:1040px){body:not(.day):not(.photos) .word{max-width:34vw;padding:8px 10px}.word b{white-space:nowrap;font-size:clamp(17px,2.4vw,26px);letter-spacing:.07em}.word small{font-size:8px;letter-spacing:.145em}}
+@media(max-width:700px){body:not(.day):not(.photos) .word{max-width:calc(100vw - 132px);padding:6px 10px;border-radius:14px}.word b{font-size:clamp(16px,4.63vw,23px)}.word small{font-size:7px}.word svg{width:34px;height:34px}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:fixed;width:0;height:0;overflow:hidden"><defs>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.5 4.5l1.6 1.6m11.8 11.8 1.6 1.6m0-15-1.6 1.6M6.1 17.9l-1.6 1.6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="M7 5h14M7 12h14M7 19h14M3 5h.1M3 12h.1M3 19h.1"/></symbol>
+<symbol id="i-screen" viewBox="0 0 24 24"><path d="M9 4H4v5M4 15v5h5M15 20h5v-5m0-6V4h-5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11v9h6v-6h4v6h6v-9M2 11l10-8 10 8"/></symbol>
+<symbol id="i-tags" viewBox="0 0 24 24"><path d="M19.5 10c0 5.8-7.5 11.3-7.5 11.3S4.5 15.8 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="i-pic" viewBox="0 0 24 24"><path d="M3 20q-1 0-1-2V9q0-2 2-2h3l1.4-2.8h7.2L17 7h3q2 0 2 2v9q0 2-2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+</defs></svg>
+<div id="view"></div><img id="still" alt="Windows試遊版のゲーム画面" hidden>
+<div id="tags" aria-label="マップ上の主な施設"></div>
+<header>
+ <div class="word">
+ <svg aria-hidden="true" viewBox="0 0 56 56">
+ <circle cx="38" cy="15" r="11.5" fill="#d59844"/>
+ <path d="M4 44h48m-42-4V28l17-8 18 9v11m-26 0V28h16v12M15 33h23M27 28v12" stroke="#29574c" stroke-width="2.7"/>
+ <path d="M2 27C13 25 22 16 26 13q13 12 26 14l-9 2-17-6-16 6ZM5 47q6-3 12 0t12 0 12 0 11 0v4q-5 3-11 0t-12 0-12 0-12 0Z" class="wave" fill="#236254"/>
+ </svg>
+ <div><b>沼津御用邸記念公園</b><small>NUMAZU IMPERIAL VILLA</small></div>
+ </div>
+ <div class="tabs panel" role="group" aria-label="表示スタイル">
+ <button id="map" aria-pressed="true"><svg><use href="#i-layers"/></svg>ミニチュア</button>
+ <button id="summer" aria-pressed="false"><svg><use href="#i-sun"/></svg>夏の光</button>
+ </div>
+ <div class="actions">
+ <button class="panel textbtn" id="directory" title="場所一覧" aria-label="場所一覧"><svg><use href="#i-search"/></svg><span>場所一覧</span></button>
+ <button class="icon panel" id="full" title="全画面" aria-label="全画面"><svg><use href="#i-screen"/></svg></button>
+ </div>
+</header>
+<aside aria-label="視点の操作">
+ <button id="north" title="北を上にする" aria-label="北を上にする">N<svg viewBox="0 0 36 36" id="needle"><path d="M18 0 8 21l10-3 10 3z" fill="#db6e41"/><path d="m18 36 10-15-10-3L8 21z" fill="#163f51"/></svg></button>
+ <div class="rail panel">
+ <button class="icon" id="plus" aria-label="拡大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+ <button class="icon" id="minus" aria-label="縮小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+ <button class="icon" id="home" title="視点を戻す" aria-label="視点を戻す"><svg><use href="#i-home"/></svg></button>
+ </div>
+</aside>
+<footer>
+ <div class="hint maponly">ドラッグで回転　右ドラッグで移動<br>ホイールまたはピンチで拡大</div>
+ <div class="seg panel maponly" aria-label="フロア表示">
+ <button id="all" aria-pressed="true">全景</button><button id="upper" aria-pressed="false">園路</button><button id="ground" aria-pressed="false">西附属邸</button><button id="tower" aria-pressed="false">東附属邸</button>
+ </div>
+ <button class="panel maponly" id="badge" aria-pressed="true"><svg><use href="#i-tags"/></svg><span>案内を隠す</span></button>
+ <div class="dayonly" id="angles">
+ <div><small id="position"></small><div id="vname" aria-live="polite"></div></div>
+ <div class="panel">
+ <button class="nav" id="prev" aria-label="前の眺め"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+ <div class="chooser"><span>視点を選ぶ</span><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg><select id="choice" aria-label="視点を選ぶ"></select></div>
+ <button class="nav" id="next" aria-label="次の眺め"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+ </div>
+ </div>
+ <button class="panel dayonly" id="nativePhoto" aria-label="ゲーム画面と立体表示を切り替える"><svg><use href="#i-pic"/></svg><span>ゲーム画面を見る</span></button>
+</footer>
+<div class="credits"><button id="source">資料と操作方法</button>　PLATEAU ・ 国土地理院 ・ © OpenStreetMap contributors</div>
+<div id="sheet" hidden><section id="drawer" role="dialog" aria-modal="true" aria-labelledby="heading">
+<div class="drawer-top"><h2 id="heading">場所一覧</h2><button class="icon" id="close" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div id="list"></div>
+<div id="about" hidden>
+<h3>御用邸の歩き方</h3>
+<p>ミニチュアは指やマウスで回転できます。2本指か右ドラッグで移動し、ピンチやホイールで拡大します。案内名を押すとその場所に寄ります。家のマークで最初の視点に戻ります。</p>
+<p>「全景」で松林と浜辺を、「園路」で樹冠を外した庭園を眺められます。「西附属邸」「東附属邸」を押すと、屋根が外れて中庭や各部屋が見えます。場所一覧からも移動できます。</p>
+<p>「夏の光」では庭園や邸内に視点が移ります。左右の矢印か下の一覧で場面を選び、ドラッグで周囲を見回せます。「ゲーム画面を見る」で、同じ場所をWindows試遊版の専用描画で撮影した画像と見比べられます。</p>
+<h3>制作データ</h3>
+<p>くにたちワールド　沼津御用邸記念公園 1.0.0</p>
+<p>ゲームと同じ構造、配置、ミニチュアを使用しています。ブラウザー版の光、影、水面は簡略表示です。アプリ版の仕上げはバージョンにより異なります。</p>
+<p>現存する東西の附属邸を市の平面図に合わせて製作しました。庭木、建具、調度品、漁具の配置や一部の動線は推定です。実際の開放範囲やバリアフリー経路は公園の案内でご確認ください。</p>
+<h3>3Dモデルを保存</h3>
+<p>どちらも1単位が1メートルのGLBファイルです。ゲームの光や波の動きは含みません。</p>
+<button class="save" id="save-mPacket">ミニチュア　20.1 MB</button>
+<button class="save" id="save-sPacket">夏の光　42.3 MB</button>
+<p><a href="NumazuVilla-Data-v1.0.0.zip" download>ゲーム用モデルと共通部品をまとめて保存（ZIP　12.3 MB）</a></p><h3>地理データと資料</h3>
+<p>国土交通省 <a href="https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2021" target="_blank" rel="noopener">3D都市モデル 沼津市（2021年度）</a>を加工しました。<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+<p><a href="https://maps.gsi.go.jp/#18/35.07104/138.87333/" target="_blank" rel="noopener">国土地理院の空中写真</a>を参照しました。海岸線、道路、公園などは <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> のデータを加工しました。<a href="survey.json.gz" download>加工した地理データ</a>を<a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>で提供しています。</p>
+<p>沼津市 <a rel="noopener" target="_blank" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/goyotei/kinenshi/kinenshi.pdf#page=48">記念誌の平面図</a>、<a rel="noopener" target="_blank" href="https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/goyotei/higashi/riyou.htm">東附属邸の利用案内</a>、<a rel="noopener" target="_blank" href="https://www.city.numazu.shizuoka.jp/shisei/keikaku/various/kyugoyoutei_seibi/pdf/1-3.pdf#page=27">全体配置図</a>と<a rel="noopener" target="_blank" href="https://www.city.numazu.shizuoka.jp/shisei/keikaku/various/kyugoyoutei_seibi/pdf/kanmatsu.pdf#page=9">樹木分布図</a>をもとに作成しました。<a rel="noopener" target="_blank" href="https://numazu-goyotei.com/facilities/">公園公式の施設案内</a>も参照しています。</p>
+<p>Three.js r176　MIT License<br>© 2010–2025 three.js authors</p>
+</div></section></div>
+<div id="wait"><div><p id="status" role="status">御用邸をひらいています</p><div class="loader"></div><button id="fallback" hidden>ゲーム画面を開く</button><noscript>JavaScriptを有効にしてください。<a href="frames/porch.jpg">御車寄のゲーム画面</a>もご覧いただけます。</noscript></div></div>
+<script type="application/json" id="index">{"bounds":[-506.0229769959137,-428.80981702911015,226.11485156110678,362.1718104503234],"cover":{"0":"ground","1":"roofs and loft","2":"canopy and loft roof","3":"context"},"east":[[126.945,185.867],[176.548,210.763],[194.043,175.907],[144.44,151.011]],"gameOrigin":[54527,-78.28,67586],"labels":[{"label":"第１駐車場","level":2,"position":[-123.4087,0.12,-304.3756],"weight":6},{"label":"第２駐車場","level":2,"position":[-112.1026,0.12,-274.7582],"weight":3},{"label":"第３駐車場","level":2,"position":[-355.8312,0.12,-320.2908],"weight":3},{"label":"東駐車場","level":2,"position":[181.9273,0.12,153.6009],"weight":3},{"label":"牛臥海岸","level":2,"position":[-282.6255,0.12,-175.301],"weight":8},{"label":"島郷海岸","level":2,"position":[79.7785,0.12,226.4882],"weight":6},{"label":"海辺の芝生広場","level":2,"position":[-131.5553,0.12,-51.0059],"weight":8},{"label":"富士見ポイント","level":2,"position":[-306.7718,0.12,-239.0809],"weight":6},{"label":"馬場跡広場","level":2,"position":[49.6668,0.12,92.7919],"weight":8},{"label":"沼津御用邸記念公園","level":2,"position":[-118.2469,0.07,-211.7534],"weight":10},{"label":"折曲り入側縁","level":1,"position":[-177.5667,0.804,-161.3658],"weight":4},{"label":"縁座敷","level":1,"position":[-176.0757,0.804,-162.115],"weight":4},{"label":"御座所","level":1,"position":[-170.4086,0.804,-160.4011],"weight":8},{"label":"御寝室","level":1,"position":[-174.0734,0.804,-163.9177],"weight":6},{"label":"御着替所","level":1,"position":[-177.431,0.804,-167.1395],"weight":4},{"label":"洗面所","level":1,"position":[-181.5193,0.804,-169.8362],"weight":4},{"label":"廊下１","level":1,"position":[-175.5175,0.804,-168.7549],"weight":4},{"label":"渡り廊下","level":1,"position":[-163.5435,0.804,-163.5325],"weight":4},{"label":"脱衣室","level":1,"position":[-178.6042,0.804,-174.578],"weight":4},{"label":"御料浴室","level":1,"position":[-176.7438,0.804,-176.5168],"weight":6},{"label":"女官長室","level":1,"position":[-189.4642,0.804,-175.2346],"weight":4},{"label":"女官室１","level":1,"position":[-186.1322,0.804,-179.9849],"weight":4},{"label":"女官室２","level":1,"position":[-182.8424,0.804,-183.4134],"weight":4},{"label":"応接室","level":1,"position":[-161.2705,0.804,-172.4327],"weight":6},{"label":"玄関","level":1,"position":[-163.8516,0.804,-175.091],"weight":8},{"label":"殿邸仕人詰所","level":1,"position":[-166.8071,0.804,-177.9271],"weight":4},{"label":"女嬬室１","level":1,"position":[-172.1236,0.804,-183.9822],"weight":4},{"label":"女嬬室２","level":1,"position":[-174.819,0.804,-186.5687],"weight":4},{"label":"御服御手入所","level":1,"position":[-177.4909,0.804,-189.1324],"weight":4},{"label":"御玉突所","level":1,"position":[-197.6755,0.804,-166.5826],"weight":8},{"label":"御日拝室","level":1,"position":[-147.205,0.804,-126.2669],"weight":4},{"label":"次室","level":1,"position":[-147.8719,0.804,-130.4365],"weight":4},{"label":"広縁","level":1,"position":[-148.3205,0.804,-138.4863],"weight":4},{"label":"広縁２","level":1,"position":[-142.2369,0.804,-137.7512],"weight":4},{"label":"常侍官候所１","level":1,"position":[-145.7218,0.804,-140.7585],"weight":4},{"label":"常侍官候所２","level":1,"position":[-142.0552,0.804,-142.1794],"weight":4},{"label":"中廊下","level":1,"position":[-147.4432,0.804,-144.2032],"weight":4},{"label":"主務官室","level":1,"position":[-133.4484,0.804,-134.4796],"weight":4},{"label":"事務室","level":1,"position":[-132.9879,0.804,-142.1788],"weight":4},{"label":"需品課","level":1,"position":[-136.2215,0.804,-145.3538],"weight":4},{"label":"仕人詰所","level":1,"position":[-138.4883,0.804,-149.5711],"weight":4},{"label":"調理室","level":1,"position":[-143.5848,0.804,-160.0019],"weight":6},{"label":"主膳室１","level":1,"position":[-147.9807,0.804,-147.4039],"weight":4},{"label":"主膳室２","level":1,"position":[-144.4363,0.804,-148.7774],"weight":4},{"label":"物置","level":1,"position":[-153.5858,0.804,-152.4362],"weight":4},{"label":"警衛内舎人","level":1,"position":[-155.6873,0.804,-157.3151],"weight":4},{"label":"女官応接","level":1,"position":[-157.12,0.804,-161.0123],"weight":4},{"label":"１階倉庫","level":1,"position":[-153.9576,0.804,-166.455],"weight":4},{"label":"御食堂","level":1,"position":[-159.9296,0.804,-142.5977],"weight":6},{"label":"謁見所","level":1,"position":[-164.1047,0.804,-145.935],"weight":6},{"label":"二ノ間","level":1,"position":[-160.377,0.804,-147.3796],"weight":4},{"label":"２階倉庫","level":2,"position":[-153.0022,4.035,-167.2542],"weight":4},{"label":"西附属邸","level":2,"position":[-165.5238,0.773,-173.017],"weight":9},{"label":"主玄関","level":1,"position":[183.0119,0.804,182.5221],"weight":6},{"label":"応接室","level":1,"position":[181.7693,0.804,185.6213],"weight":4},{"label":"東廊下","level":1,"position":[180.4682,0.804,194.1974],"weight":4},{"label":"中庭の渡り廊下","level":1,"position":[173.5247,0.804,188.3347],"weight":4},{"label":"広廊下","level":1,"position":[172.8273,0.804,194.6484],"weight":4},{"label":"お手洗い","level":1,"position":[183.7229,0.804,200.117],"weight":4},{"label":"ロッカー室","level":1,"position":[163.6764,0.804,193.1214],"weight":4},{"label":"第三学問所","level":1,"position":[166.9251,0.804,194.7519],"weight":4},{"label":"第二学問所","level":1,"position":[169.5078,0.804,198.4572],"weight":8},{"label":"第一学問所","level":1,"position":[173.881,0.804,200.6522],"weight":6},{"label":"海側の縁側","level":1,"position":[169.925,0.804,203.6722],"weight":4},{"label":"内玄関","level":1,"position":[164.5639,0.804,185.1199],"weight":6},{"label":"管理事務所","level":1,"position":[161.6155,0.804,183.3898],"weight":4},{"label":"ロビー","level":1,"position":[159.8595,0.804,186.8884],"weight":4},{"label":"厨房","level":1,"position":[157.1402,0.804,182.5202],"weight":4},{"label":"第四学問所","level":1,"position":[150.9206,0.804,177.5214],"weight":4},{"label":"お手洗い","level":1,"position":[144.9963,0.804,175.6742],"weight":4},{"label":"水屋","level":1,"position":[149.3235,0.804,183.4461],"weight":4},{"label":"第五学問所","level":1,"position":[151.8326,0.804,186.2384],"weight":6},{"label":"立礼席","level":1,"position":[155.0064,0.804,187.8313],"weight":4},{"label":"第六学問所","level":1,"position":[146.0401,0.804,188.1803],"weight":4},{"label":"次の間","level":1,"position":[149.9385,0.804,190.1369],"weight":4},{"label":"南廊下","level":1,"position":[159.5242,0.804,193.6027],"weight":4},{"label":"東附属邸","level":2,"position":[171.503,0.77,193.8586],"weight":9},{"label":"東附属邸学問所","level":1,"position":[170.5728,0.76,197.0833],"weight":8},{"label":"新主馬","level":2,"position":[-67.7528,0.216,-164.3041],"weight":6},{"label":"喫茶 主馬","level":2,"position":[-84.9285,0.216,-150.0069],"weight":6},{"label":"旧車庫","level":2,"position":[-181.4142,0.216,-307.5092],"weight":6},{"label":"御文庫","level":2,"position":[-107.4282,0.216,-102.028],"weight":6},{"label":"お手洗い","level":2,"position":[-69.5443,0.216,-91.1211],"weight":6},{"label":"お手洗い","level":2,"position":[-134.2552,0.216,-250.8],"weight":6},{"label":"お手洗い","level":2,"position":[72.5125,0.216,156.3083],"weight":6},{"label":"湯沸所","level":2,"position":[-120.8981,0.216,-203.4596],"weight":6},{"label":"貯水槽","level":2,"position":[120.2647,0.12,114.9668],"weight":3},{"label":"油庫","level":2,"position":[-201.6181,0.216,-297.2839],"weight":6},{"label":"売店・管理棟","level":2,"position":[-149.1681,0.216,-199.9645],"weight":6},{"label":"歴史民俗資料館","level":2,"position":[-9.4474,0.188,-34.7968],"weight":9},{"label":"茶室の寄付","level":1,"position":[116.2888,0.628,209.8567],"weight":4},{"label":"水屋","level":1,"position":[111.91,0.628,213.9679],"weight":4},{"label":"八畳の広間","level":1,"position":[115.3662,0.628,214.6438],"weight":6},{"label":"四畳半の小間","level":1,"position":[119.2169,0.628,215.09],"weight":4},{"label":"縁側","level":1,"position":[115.2429,0.628,218.8828],"weight":4},{"label":"駿河待庵","level":1,"position":[124.5695,0.628,214.1605],"weight":6},{"label":"茶室玄関","level":1,"position":[117.8499,0.628,207.4881],"weight":4},{"label":"茶室 翠松亭","level":2,"position":[118.0819,0.12,206.3543],"weight":9},{"label":"本邸正門","level":2,"position":[-35.4894,0.054,-173.4098],"weight":9},{"label":"西附属邸正門","level":2,"position":[-148.7791,0.054,-189.4366],"weight":8},{"label":"東附属邸正門","level":2,"position":[156.4171,0.054,148.4783],"weight":8},{"label":"沼津垣広場","level":2,"position":[-125.4237,0.12,-186.722],"weight":8},{"label":"旧本邸跡","level":2,"position":[-29.5776,0.12,-72.1576],"weight":8},{"label":"藤棚の道","level":2,"position":[61.0945,0.12,-25.6818],"weight":6},{"label":"東附属邸連絡口","level":2,"position":[104.7929,0.12,104.3015],"weight":4},{"label":"根上がりの松","level":2,"position":[-202.8193,0.12,-263.6926],"weight":6},{"label":"天皇陛下御成婚記念梅園","level":2,"position":[-220.0084,0.12,-202.6339],"weight":6},{"label":"本邸連絡橋","level":2,"position":[-112.106,0.19,-136.9205],"weight":6},{"label":"海辺の連絡橋","level":2,"position":[-170.757,0.19,-84.389],"weight":6},{"label":"防空壕跡","level":2,"position":[-1.86,0.103,77.5524],"weight":8},{"label":"大膳事務所","level":1,"position":[-153.4401,0.807,-145.0774],"weight":4},{"label":"前室","level":1,"position":[-152.373,0.807,-149.2161],"weight":4},{"label":"主厨","level":1,"position":[-140.6384,0.807,-155.0287],"weight":4},{"label":"内玄関","level":1,"position":[-133.7947,0.807,-148.6137],"weight":4},{"label":"浴室","level":1,"position":[-148.0267,0.807,-157.2262],"weight":4},{"label":"洗面所","level":1,"position":[-147.0183,0.807,-154.8055],"weight":4},{"label":"御車寄","level":2,"position":[-160.5381,0.16,-178.4968],"weight":8},{"label":"流水池","level":2,"position":[150.4865,0.12,222.3506],"weight":8},{"label":"腰掛け待合","level":2,"position":[112.1336,0.12,205.9651],"weight":4}],"name":"沼津御用邸記念公園","north":[0,0,-1],"plate":[[40.639,362.172],[-18.596,287.539],[-164.256,210.826],[-295.183,4.223],[-393.893,-106.93],[-506.023,-225.514],[-428.88,-294.607],[-431.458,-297.951],[-432.658,-303.185],[-431.561,-308.442],[-428.367,-312.759],[-389.472,-346.75],[-385.252,-349.183],[-380.424,-349.826],[-375.715,-348.582],[-343.403,-332.833],[-306.516,-320.247],[-287.666,-318.277],[-265.136,-346.271],[-262.808,-348.503],[-243.897,-362.451],[-216.593,-418.33],[-216.149,-419.158],[-206.794,-435.148],[-203.725,-438.67],[-199.582,-440.826],[-194.936,-441.318],[-190.433,-440.076],[-161.766,-426.008],[-159.282,-424.401],[-113.209,-386.179],[-112.346,-385.392],[-80.09,-353.12],[-53.17,-329.596],[-50.45,-326.226],[-49.037,-322.133],[-44.225,-292.14],[-26.085,-239.144],[-23.132,-233.712],[-6.617,-251.291],[-19.874,-272.19],[-21.533,-276.213],[-21.717,-280.561],[-19.429,-297.832],[-17.992,-302.216],[-15.07,-305.784],[-11.055,-308.056],[-6.49,-308.724],[-1.993,-307.697],[1.829,-305.115],[31.022,-276.297],[31.624,-275.66],[81.165,-219.404],[84.09,-213.38],[91.299,-174.174],[91.141,-168.897],[88.826,-164.152],[84.764,-160.779],[79.675,-159.375],[74.458,-160.188],[70.038,-163.075],[34.541,-198.93],[33.796,-199.752],[31.888,-202.054],[-0.734,-171.207],[16.674,-149.804],[58.506,-105.909],[59.15,-105.178],[101.771,-52.872],[102.546,-51.812],[123.118,-20.346],[125.164,-13.526],[125.234,5.202],[147.331,35.845],[147.495,36.078],[180.948,84.757],[181.283,85.271],[203.683,121.547],[236.532,170.446],[238.216,174.118],[238.646,178.134],[237.667,195.924],[236.473,200.615],[233.593,204.506],[130.739,298.32],[126.305,300.935],[121.195,301.551],[116.268,300.064],[112.671,296.995]],"scale":"metres","venue":"park.numazu-goyotei","version":"1.0.0","views":[{"eye":[-156.833,1.537,-190.2917],"fov":49,"frame":"frames/porch.jpg","id":"porch","look":[-160.756,2.35,-178.2553],"title":"西附属邸の御車寄"},{"eye":[-167.9434,2.105,-159.9884],"fov":71,"frame":"frames/west.jpg","id":"west","look":[-171.1508,1.732,-160.4321],"title":"御座所の丸卓と椅子"},{"eye":[-184.0916,2.127,-167.5814],"fov":72,"frame":"frames/engawa.jpg","id":"engawa","look":[-173.83,2.06,-157.7347],"title":"松林を望む入側縁"},{"eye":[-169.527,1.714,-171.5902],"fov":71,"frame":"frames/court.jpg","id":"court","look":[-173.5087,2.162,-166.8728],"title":"白砂の中庭"},{"eye":[-194.5513,2.221,-166.8093],"fov":74,"frame":"frames/billiards.jpg","id":"billiards","look":[-198.6133,1.583,-165.9838],"title":"御玉突所"},{"eye":[-161.4487,2.109,-145.0665],"fov":72,"frame":"frames/audience.jpg","id":"audience","look":[-164.1857,1.704,-146.3254],"title":"謁見所"},{"eye":[-187.11,2.119,-167.8436],"fov":66,"frame":"frames/gallery.jpg","id":"gallery","look":[-194.1864,2.106,-167.095],"title":"赤い敷物の渡り廊下"},{"eye":[-142.3551,1.59,-196.5464],"fov":57,"frame":"frames/westgate.jpg","id":"westgate","look":[-155.1204,1.147,-182.6646],"title":"西附属邸正門"},{"eye":[-121.2163,1.661,-141.2453],"fov":66,"frame":"frames/bridge.jpg","id":"bridge","look":[-109.3251,1.37,-135.5651],"title":"本邸連絡橋"},{"eye":[-28.0171,1.521,-181.8302],"fov":60,"frame":"frames/entrance.jpg","id":"entrance","look":[-37.5318,1.634,-170.7334],"title":"本邸正門から園内へ"},{"eye":[-128.5592,1.421,-175.5713],"fov":65,"frame":"frames/approach.jpg","id":"approach","look":[-127.0119,1.454,-187.1236],"title":"沼津垣広場"},{"eye":[-84.7576,1.578,-152.0098],"fov":68,"frame":"frames/cafe.jpg","id":"cafe","look":[-84.3731,1.351,-156.7881],"title":"旧厩舎の喫茶室"},{"eye":[-155.3259,1.607,-200.9727],"fov":71,"frame":"frames/store.jpg","id":"store","look":[-160.7496,1.536,-203.1844],"title":"御用邸の売店"},{"eye":[-37.6664,1.655,-27.5141],"fov":59,"frame":"frames/museum.jpg","id":"museum","look":[-11.1057,3.46,-36.642],"title":"歴史民俗資料館"},{"eye":[-12.5007,1.828,-34.1605],"fov":68,"frame":"frames/wasen.jpg","id":"wasen","look":[-4.7712,1.167,-36.7444],"title":"和船と漁撈用具"},{"eye":[9.0608,1.478,-99.2327],"fov":74,"frame":"frames/wisteria.jpg","id":"wisteria","look":[17.6984,1.918,-94.2155],"title":"藤棚の道"},{"eye":[-3.789,1.62,84.2186],"fov":57,"frame":"frames/shelter.jpg","id":"shelter","look":[-1.1843,1.867,76.1131],"title":"防空壕跡"},{"eye":[-198.7244,1.465,-260.3393],"fov":67,"frame":"frames/roots.jpg","id":"roots","look":[-198.0695,2.519,-266.8864],"title":"根上がりの松"},{"eye":[172.5556,1.738,176.0539],"fov":58,"frame":"frames/east.jpg","id":"east","look":[181.5489,2.498,182.5699],"title":"東附属邸の主玄関"},{"eye":[179.3558,1.798,193.9206],"fov":72,"frame":"frames/eastcourt.jpg","id":"eastcourt","look":[167.9847,1.886,188.6514],"title":"東附属邸の中庭"},{"eye":[170.0257,2.046,195.0568],"fov":74,"frame":"frames/school.jpg","id":"school","look":[169.9688,1.725,199.5333],"title":"東附属邸の第二学問所"},{"eye":[176.4719,1.95,199.043],"fov":71,"frame":"frames/first.jpg","id":"first","look":[171.691,1.801,201.8367],"title":"第一学問所から縁側へ"},{"eye":[160.5292,1.342,221.9536],"fov":65,"frame":"frames/pond.jpg","id":"pond","look":[148.5044,0.21,221.1034],"title":"流水池の石組みと松林"},{"eye":[115.4064,1.738,196.3699],"fov":65,"frame":"frames/tearoom.jpg","id":"tearoom","look":[116.8421,1.878,211.4937],"title":"松林の中の翠松亭"},{"eye":[113.7108,1.645,215.9026],"fov":68,"frame":"frames/tea.jpg","id":"tea","look":[115.7854,1.226,214.2706],"title":"翠松亭の八畳の広間"},{"eye":[-102.4233,1.538,-52.1946],"fov":72,"frame":"frames/lawn.jpg","id":"lawn","look":[-131.778,1.341,-28.4561],"title":"芝生広場と駿河湾"},{"eye":[-130.9994,1.658,-31.0007],"fov":68,"frame":"frames/beach.jpg","id":"beach","look":[-151.5918,1.342,-47.1737],"title":"海岸の散歩道"},{"eye":[-250.0325,0.319,-111.411],"fov":67,"frame":"frames/shore.jpg","id":"shore","look":[-217.784,4.681,-132.0668],"title":"浜辺から松林へ"}],"water":-2.719999999999999,"west":[[-112.807,-146.056],[-172.695,-203.522],[-208.006,-166.723],[-148.118,-109.257]]}</script>
+<script type="application/octet-stream" id="mPacket" data-url="NumazuVilla-Miniature.glb.gz"></script>
+<script type="application/octet-stream" id="sPacket" data-url="NumazuVilla-Summer.glb.gz"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="view-feccc097b78a.js"></script>
+<!-- Three.js
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-->
+</body></html>

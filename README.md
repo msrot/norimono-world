@@ -32,6 +32,14 @@
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
 
+## 沼津御用邸記念公園
+
+[ミニチュアを見る](https://msrot.github.io/norimono-world/numazu-goyotei/)　・　[夏の光で巡る](https://msrot.github.io/norimono-world/numazu-goyotei/#summer)　・　[試遊版の画面を見る](https://msrot.github.io/norimono-world/numazu-goyotei/#photos)　・　[モデルデータを保存する](https://msrot.github.io/norimono-world/numazu-goyotei/NumazuVilla-Data-v1.0.0.zip)
+
+駿河湾に沿う松林と庭園、周囲の道路や住宅街を上空から見渡せます。[西附属邸](https://msrot.github.io/norimono-world/numazu-goyotei/#westmap) と [東附属邸](https://msrot.github.io/norimono-world/numazu-goyotei/#eastmap) を選ぶと屋根が外れます。「場所一覧」から御座所、御玉突所、第一学問所など119か所を検索できます。「夏の光」には御車寄から海岸まで28の視点を収録しています。
+
+オンラインで街に入り、広域地図で沼津港の南東にある海岸を拡大すると、御用邸の施設マップを開けます。施設マップ対応版（0.1.25 以降）ではデータを自動で受け取れます。プレイ中の方は一度アプリを再起動してください。[アプリとモデルの対応](v3/README.md#沼津御用邸記念公園)　[資料と出典](docs/numazu-goyotei/CREDITS.md)
+
 ## 沼津駅と駅前
 
 沼津駅の南口広場から改札へ入り、地下連絡通路や跨線橋を抜けて1〜6番線のホーム、北口、駅ビル「アントレ」へ歩いて行けます。南口の保存動輪やバスのりば、北口のモニュメントも設置しました。
