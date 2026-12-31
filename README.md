@@ -42,6 +42,12 @@
 
 [駅と共通部品の配信データ](v3/README.md#沼津駅と駅前)　[参考資料](CREDITS.md#沼津駅と駅前)
 
+## 狩野川・御成橋
+
+[ミニチュアを見る](https://msrot.github.io/norimono-world/kanogawa/)　・　[夏の光で歩く](https://msrot.github.io/norimono-world/kanogawa/#summer)　・　[草むらのバッタを見る](https://msrot.github.io/norimono-world/kanogawa/#bugs)　・　[ゲーム用データを保存する](https://msrot.github.io/norimono-world/kanogawa/Kanogawa-Data-v1.0.0.zip)
+
+沼津駅の南にある御成橋とあゆみ橋を中心に、川の両岸や沼津リバーサイドホテルのフロント、ラウンジなど32地点を巡れます。ブラウザーでは「資料と操作方法」からミニチュアと「夏の光」の3DモデルをGLB形式で保存できます。[地理データと出典](docs/kanogawa/CREDITS.md)もご覧ください。
+
 ## 沼津港とその周辺
 
 [港のミニチュアを見る](https://msrot.github.io/norimono-world/numazu-port/)　・　[夏の光で巡る](https://msrot.github.io/norimono-world/numazu-port/#summer)　・　[ゲーム画面を見る](https://msrot.github.io/norimono-world/numazu-port/#photos)　・　[モデルデータを保存する](https://msrot.github.io/norimono-world/numazu-port/NumazuPort-Data-v1.0.0.zip)
