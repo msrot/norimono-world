@@ -84,17 +84,17 @@ dialog{border:0;border-radius:20px;padding:26px;width:min(92vw,495px);max-height
 <dialog id="about">
  <button class="dismiss" aria-label="閉じる"><svg><use href="#cross"/></svg></button>
  <h2>沼津駅と駅前</h2>
- <p>「のりものコレクション」の駅マップと同じ立体データを、ブラウザー向けの光と影で表示しています。階を選んで、ホームや地下連絡通路をのぞいてみてください。</p>
+ <p>「のりものコレクション」Android 0.1.24 の駅マップと同じ立体データを、ブラウザー向けの光と影で表示しています。階を選んで、ホームや地下連絡通路をのぞいてみてください。</p>
  <p>「夏の光」はゲーム内で撮影した画像です。画像を押すと大きく表示できます。アプリでは南口や北口、駅ビル「アントレ」を自由に歩けます。</p>
  <p>高架化前の駅を題材にしています。建物の高さや店舗の配置などには推定を含みます。実際の乗り換えには鉄道会社の案内をご利用ください。</p>
- <a class="primary" id="archive" href="Numazu-Station-Data-v1.0.0.zip" download><svg><use href="#dl"/></svg>駅データを保存（ZIP・9.7 MB）</a>
- <small>station.numazu　v1.0.0　2026年12月31日<br>駅本体・共通部品・案内図・追加描画データを収録</small>
+ <a class="primary" id="archive" href="Numazu-Station-Data-v1.0.0-Android-0.1.24.zip" download><svg><use href="#dl"/></svg>駅データを保存（ZIP・9.9 MB）</a>
+ <small>station.numazu　v1.0.0　2026年12月31日<br>周辺の建物・道路・線路を含む駅マップを収録</small>
  <p><small>© OpenStreetMap contributors（ODbL）・国土地理院<br>地図データを加工して使用しています。</small></p>
  <nav><a href="https://github.com/msrot/norimono-world/blob/main/CREDITS.md#沼津駅と駅前">資料と出典</a><a href="https://msrot.github.io/norimono-world/numazu-port/">沼津港を見る</a><a href="https://msrot.github.io/norimono-world/">配布ページ</a></nav>
 </dialog>
 <script src="three-9ecebf89689f.js"></script>
 <script>
-const dataset={"id":"station.numazu","version":"1.0.0","guide":null,"captures":[["南口・駅前","駅正面","south-front","views/south-front.jpg"],["南口・駅前","ロータリー","rotary","views/rotary.jpg"],["南口・駅前","南口広場","south","views/south.jpg"],["南口・駅前","保存動輪","wheel","views/wheel.jpg"],["南口・駅前","バスのりば","terminal","views/terminal.jpg"],["南口・駅前","路線バス","coach","views/coach.jpg"],["南口・駅前","駅ビル沿い","facade","views/facade.jpg"],["南口・駅前","駅前の通り","south-commerce","views/south-commerce.jpg"],["南口・駅前","駅側から","south-street","views/south-street.jpg"],["駅構内","南口改札","main-gates","views/main-gates.jpg"],["駅構内","発車標","under-clock","views/under-clock.jpg"],["駅構内","きっぷうりば","machines","views/machines.jpg"],["駅構内","南口出口","exit","views/exit.jpg"],["駅構内","改札内通路","corridor","views/corridor.jpg"],["駅構内","跨線橋","bridge","views/bridge.jpg"],["駅構内","ホーム階段","platform-stair","views/platform-stair.jpg"],["駅構内","階段の踊り場","high-windows","views/high-windows.jpg"],["駅構内","地下連絡通路","underground","views/underground.jpg"],["駅構内","地下への階段","substairs","views/substairs.jpg"],["駅構内","トイレ前","toilets","views/toilets.jpg"],["ホーム","駅名標","nosign1","views/nosign1.jpg"],["ホーム","1番線","track1","views/track1.jpg"],["ホーム","3番線","track3","views/track3.jpg"],["ホーム","5番線","track5","views/track5.jpg"],["ホーム","御殿場線側","railway","views/railway.jpg"],["ホーム","5・6番線の案内","nosign5","views/nosign5.jpg"],["アントレ","食品売場","market","views/market.jpg"],["アントレ","青果","fruit","views/fruit.jpg"],["アントレ","お茶と惣菜","market-close","views/market-close.jpg"],["アントレ","2F通路","antre","views/antre.jpg"],["アントレ","書店","bookstore","views/bookstore.jpg"],["アントレ","アントレ改札","antre-gate","views/antre-gate.jpg"],["北口・駅前","北口","north","views/north.jpg"],["北口・駅前","駅名看板","north-sign","views/north-sign.jpg"],["北口・駅前","北口改札","north-gates","views/north-gates.jpg"],["北口・駅前","連絡階段","north-stairs","views/north-stairs.jpg"],["北口・駅前","北口広場","north-plaza","views/north-plaza.jpg"],["北口・駅前","バスのりば","north-bus","views/north-bus.jpg"],["北口・駅前","一歩","monument","views/monument.jpg"],["北口・駅前","BiVi側","bivi","views/bivi.jpg"],["ゲーム内マップ","南口広場","mini-plaza","views/mini-plaza.jpg"],["ゲーム内マップ","駅舎とホーム","mini-south","views/mini-south.jpg"],["ゲーム内マップ","北口広場","mini-north","views/mini-north.jpg"],["ゲーム内マップ","現在階","map-home","views/map-home.jpg"],["ゲーム内マップ","全景","map-all","views/map-all.jpg"],["ゲーム内マップ","跨線橋","map-2f","views/map-2f.jpg"],["ゲーム内マップ","改札とホーム","map-1f","views/map-1f.jpg"],["ゲーム内マップ","地下階","map-b1","views/map-b1.jpg"],["ゲーム内マップ","南口改札","map-gates","views/map-gates.jpg"]],"levels":[[2,-38.3,1.91,24.5,1,1,"1・2番線"],[2,-93.03,1.91,24.5,1,5,"東海道線"],[2,-38.3,1.91,10.05,1,1,"3・4番線"],[2,-93.03,1.91,10.05,1,5,"東海道線"],[2,-38.3,1.91,-7.45,1,1,"5・6番線"],[2,-93.03,1.91,-7.45,1,5,"御殿場線"],[3,3.025,7.64,-30.4,1,3,"跨線橋"],[3,0.45,7.64,-59.92,1,5,"北口 階段"],[2,6.9399999999999995,0.79,-59.92,2,7,"エレベーター"],[3,6.9399999999999995,7.64,-59.92,2,7,"エレベーター"],[3,0.45,7.64,-7.45,1,5,"5・6番線へ"],[2,6.9399999999999995,1.91,-7.45,2,7,"エレベーター"],[3,6.9399999999999995,7.64,-7.45,2,7,"エレベーター"],[3,0.45,7.64,10.05,1,5,"3・4番線へ"],[2,6.9399999999999995,1.91,10.05,2,7,"エレベーター"],[3,6.9399999999999995,7.64,10.05,2,7,"エレベーター"],[3,0.45,7.64,24.5,1,5,"1・2番線へ"],[2,6.9399999999999995,1.91,24.5,2,7,"エレベーター"],[3,6.9399999999999995,7.64,24.5,2,7,"エレベーター"],[3,0.45,7.64,40.36,1,5,"南口 階段"],[2,6.9399999999999995,0.79,40.36,2,7,"エレベーター"],[3,6.9399999999999995,7.64,40.36,2,7,"エレベーター"],[1,-102.9,-3.56,1,1,3,"地下連絡通路"],[1,-101.07000000000001,-3.56,-7.45,1,4,"5・6 番線"],[1,-101.07000000000001,-3.56,10.05,1,4,"3・4 番線"],[1,-101.07000000000001,-3.56,24.5,1,4,"1・2 番線"],[1,-101.07000000000001,-3.56,40.36,1,4,"南口 改札口"],[2,-25.664,0.79,-56.806,3,8,"きっぷうりば"],[2,-28.722,0.79,-63.742999999999995,4,3,"AED"],[2,-21.419999999999998,0.79,-60.64,0,11,"北口改札"],[2,-25.24,0.79,-65.32,0,12,"北口"],[2,-10.421,0.79,-55.048,4,9,"トイレ"],[2,-66.59,0.79,44.765,4,9,"トイレ"],[2,-17.65,0.79,44.046,3,5,"自動精算機"],[2,-30.935,0.79,44.189,4,3,"AED"],[2,-23.6,0.79,45.7,0,12,"南口改札"],[2,-23.6,0.79,64.61,0,12,"南口"],[2,-23.6,0.79,70.285,0,9,"南口広場"],[2,-10.949,0.79,47.233,3,8,"きっぷうりば"],[2,-35.18,0.79,54.284,6,6,"サンマルクカフェ"],[2,-48.83,0.79,54.284,6,6,"水口園茶店"],[2,-80.725,0.79,54.284,6,6,"フレッシュストア タカハシ"],[2,-37.7885,0.79,59.388999999999996,6,6,"成城石井"],[2,-50.91,0.79,56.681,0,8,"アントレ 1F"],[2,-3.882,0.79,61.84,1,6,"2Fへ"],[3,-3.882,7.64,48.053000000000004,1,6,"1Fへ"],[2,-90.109,0.79,61.885,1,6,"2Fへ"],[3,-90.109,7.64,48.098,1,6,"1Fへ"],[3,3.025,7.64,46.696,0,11,"アントレ改札"],[3,-10.084999999999999,7.64,58.436,6,6,"沼津観光案内所"],[3,-27.944499999999998,7.64,50.552,6,6,"キャンドゥ"],[3,-80.285,7.64,50.857,6,6,"くまざわ書店"],[3,-99.98349999999999,7.64,51.585,6,6,"文庫・雑誌"],[3,-39.4365,7.64,58.4,6,6,"ウエルシア"],[3,-80.4555,7.64,58.434,6,6,"新刊・コミック"],[3,-32.45,7.64,54.729,0,9,"アントレ 2F"],[2,-31.258999999999997,0.79,101.389,6,4,"1番のりば"],[2,-31.258999999999997,0.79,117.66799999999999,6,4,"5番のりば"],[2,-46.459,0.79,101.303,6,4,"2番のりば"],[2,-46.459,0.79,117.54799999999999,6,4,"6番のりば"],[2,-61.559000000000005,0.79,101.217,6,4,"3番のりば"],[2,-61.559000000000005,0.79,117.428,6,4,"7番のりば"],[2,-76.619,0.79,101.131,6,4,"4番のりば"],[2,-76.619,0.79,117.30799999999999,6,4,"8番のりば"],[2,-92.101,0.79,88.622,6,4,"9番のりば"],[2,-81.104,0.79,122.279,6,4,"10番のりば"],[2,-81.131,0.79,136.4,6,4,"11番のりば"],[2,-26.081,0.79,84.326,6,7,"動輪記念碑"],[2,-57.318,0.79,-92.178,6,4,"北1番のりば"],[2,-65.466,0.79,-72.371,6,4,"北2番のりば"],[2,-88.518,0.79,-72.386,6,4,"北3番のりば"],[2,-72.246,0.79,-115.37,6,4,"高速バス"],[2,-48.305,0.79,-105.683,0,10,"北口広場"]],"path":"map-bd6ce928204e.bytes"};
+const dataset={"id":"station.numazu","version":"1.0.0","guide":null,"captures":[["南口・駅前","駅正面","south-front","views/south-front.jpg"],["南口・駅前","ロータリー","rotary","views/rotary.jpg"],["南口・駅前","南口広場","south","views/south.jpg"],["南口・駅前","保存動輪","wheel","views/wheel.jpg"],["南口・駅前","バスのりば","terminal","views/terminal.jpg"],["南口・駅前","路線バス","coach","views/coach.jpg"],["南口・駅前","駅ビル沿い","facade","views/facade.jpg"],["南口・駅前","駅前の通り","south-commerce","views/south-commerce.jpg"],["南口・駅前","駅側から","south-street","views/south-street.jpg"],["駅構内","南口改札","main-gates","views/main-gates.jpg"],["駅構内","発車標","under-clock","views/under-clock.jpg"],["駅構内","きっぷうりば","machines","views/machines.jpg"],["駅構内","南口出口","exit","views/exit.jpg"],["駅構内","改札内通路","corridor","views/corridor.jpg"],["駅構内","跨線橋","bridge","views/bridge.jpg"],["駅構内","ホーム階段","platform-stair","views/platform-stair.jpg"],["駅構内","階段の踊り場","high-windows","views/high-windows.jpg"],["駅構内","地下連絡通路","underground","views/underground.jpg"],["駅構内","地下への階段","substairs","views/substairs.jpg"],["駅構内","トイレ前","toilets","views/toilets.jpg"],["ホーム","駅名標","nosign1","views/nosign1.jpg"],["ホーム","1番線","track1","views/track1.jpg"],["ホーム","3番線","track3","views/track3.jpg"],["ホーム","5番線","track5","views/track5.jpg"],["ホーム","御殿場線側","railway","views/railway.jpg"],["ホーム","5・6番線の案内","nosign5","views/nosign5.jpg"],["アントレ","食品売場","market","views/market.jpg"],["アントレ","青果","fruit","views/fruit.jpg"],["アントレ","お茶と惣菜","market-close","views/market-close.jpg"],["アントレ","2F通路","antre","views/antre.jpg"],["アントレ","書店","bookstore","views/bookstore.jpg"],["アントレ","アントレ改札","antre-gate","views/antre-gate.jpg"],["北口・駅前","北口","north","views/north.jpg"],["北口・駅前","駅名看板","north-sign","views/north-sign.jpg"],["北口・駅前","北口改札","north-gates","views/north-gates.jpg"],["北口・駅前","連絡階段","north-stairs","views/north-stairs.jpg"],["北口・駅前","北口広場","north-plaza","views/north-plaza.jpg"],["北口・駅前","バスのりば","north-bus","views/north-bus.jpg"],["北口・駅前","一歩","monument","views/monument.jpg"],["北口・駅前","BiVi側","bivi","views/bivi.jpg"],["ゲーム内マップ","駅前の街並み","mini-plaza","views/mini-plaza.jpg"],["ゲーム内マップ","駅舎とホーム","mini-south","views/mini-south.jpg"],["ゲーム内マップ","ホーム拡大","mini-north","views/mini-north.jpg"],["ゲーム内マップ","現在階","map-home","views/map-home.jpg"],["ゲーム内マップ","全景","map-all","views/map-all.jpg"],["ゲーム内マップ","跨線橋","map-2f","views/map-2f.jpg"],["ゲーム内マップ","改札とホーム","map-1f","views/map-1f.jpg"],["ゲーム内マップ","地下階","map-b1","views/map-b1.jpg"],["ゲーム内マップ","南口改札","map-gates","views/map-gates.jpg"]],"levels":[[2,-38.3,1.91,24.5,1,1,"1・2番線"],[2,-93.03,1.91,24.5,1,5,"東海道線"],[2,-38.3,1.91,10.05,1,1,"3・4番線"],[2,-93.03,1.91,10.05,1,5,"東海道線"],[2,-38.3,1.91,-7.45,1,1,"5・6番線"],[2,-93.03,1.91,-7.45,1,5,"御殿場線"],[3,3.025,7.64,-30.4,1,3,"跨線橋"],[3,0.45,7.64,-59.92,1,5,"北口 階段"],[2,6.9399999999999995,0.79,-59.92,2,7,"エレベーター"],[3,6.9399999999999995,7.64,-59.92,2,7,"エレベーター"],[3,0.45,7.64,-7.45,1,5,"5・6番線へ"],[2,6.9399999999999995,1.91,-7.45,2,7,"エレベーター"],[3,6.9399999999999995,7.64,-7.45,2,7,"エレベーター"],[3,0.45,7.64,10.05,1,5,"3・4番線へ"],[2,6.9399999999999995,1.91,10.05,2,7,"エレベーター"],[3,6.9399999999999995,7.64,10.05,2,7,"エレベーター"],[3,0.45,7.64,24.5,1,5,"1・2番線へ"],[2,6.9399999999999995,1.91,24.5,2,7,"エレベーター"],[3,6.9399999999999995,7.64,24.5,2,7,"エレベーター"],[3,0.45,7.64,40.36,1,5,"南口 階段"],[2,6.9399999999999995,0.79,40.36,2,7,"エレベーター"],[3,6.9399999999999995,7.64,40.36,2,7,"エレベーター"],[1,-102.9,-3.56,1,1,3,"地下連絡通路"],[1,-101.07000000000001,-3.56,-7.45,1,4,"5・6 番線"],[1,-101.07000000000001,-3.56,10.05,1,4,"3・4 番線"],[1,-101.07000000000001,-3.56,24.5,1,4,"1・2 番線"],[1,-101.07000000000001,-3.56,40.36,1,4,"南口 改札口"],[2,-25.664,0.79,-56.806,3,8,"きっぷうりば"],[2,-28.722,0.79,-63.742999999999995,4,3,"AED"],[2,-21.419999999999998,0.79,-60.64,0,11,"北口改札"],[2,-25.24,0.79,-65.32,0,12,"北口"],[2,-10.421,0.79,-55.048,4,9,"トイレ"],[2,-66.59,0.79,44.765,4,9,"トイレ"],[2,-17.65,0.79,44.046,3,5,"自動精算機"],[2,-30.935,0.79,44.189,4,3,"AED"],[2,-23.6,0.79,45.7,0,12,"南口改札"],[2,-23.6,0.79,64.61,0,12,"南口"],[2,-23.6,0.79,70.285,0,9,"南口広場"],[2,-10.949,0.79,47.233,3,8,"きっぷうりば"],[2,-35.18,0.79,54.284,6,6,"サンマルクカフェ"],[2,-48.83,0.79,54.284,6,6,"水口園茶店"],[2,-80.725,0.79,54.284,6,6,"フレッシュストア タカハシ"],[2,-37.7885,0.79,59.388999999999996,6,6,"成城石井"],[2,-50.91,0.79,56.681,0,8,"アントレ 1F"],[2,-3.882,0.79,61.84,1,6,"2Fへ"],[3,-3.882,7.64,48.053000000000004,1,6,"1Fへ"],[2,-90.109,0.79,61.885,1,6,"2Fへ"],[3,-90.109,7.64,48.098,1,6,"1Fへ"],[3,3.025,7.64,46.696,0,11,"アントレ改札"],[3,-10.084999999999999,7.64,58.436,6,6,"沼津観光案内所"],[3,-27.944499999999998,7.64,50.552,6,6,"キャンドゥ"],[3,-80.285,7.64,50.857,6,6,"くまざわ書店"],[3,-99.98349999999999,7.64,51.585,6,6,"文庫・雑誌"],[3,-39.4365,7.64,58.4,6,6,"ウエルシア"],[3,-80.4555,7.64,58.434,6,6,"新刊・コミック"],[3,-32.45,7.64,54.729,0,9,"アントレ 2F"],[2,-31.258999999999997,0.79,101.389,6,4,"1番のりば"],[2,-31.258999999999997,0.79,117.66799999999999,6,4,"5番のりば"],[2,-46.459,0.79,101.303,6,4,"2番のりば"],[2,-46.459,0.79,117.54799999999999,6,4,"6番のりば"],[2,-61.559000000000005,0.79,101.217,6,4,"3番のりば"],[2,-61.559000000000005,0.79,117.428,6,4,"7番のりば"],[2,-76.619,0.79,101.131,6,4,"4番のりば"],[2,-76.619,0.79,117.30799999999999,6,4,"8番のりば"],[2,-92.101,0.79,88.622,6,4,"9番のりば"],[2,-81.104,0.79,122.279,6,4,"10番のりば"],[2,-81.131,0.79,136.4,6,4,"11番のりば"],[2,-26.081,0.79,84.326,6,7,"動輪記念碑"],[2,-57.318,0.79,-92.178,6,4,"北1番のりば"],[2,-65.466,0.79,-72.371,6,4,"北2番のりば"],[2,-88.518,0.79,-72.386,6,4,"北3番のりば"],[2,-72.246,0.79,-115.37,6,4,"高速バス"],[2,-48.305,0.79,-105.683,0,10,"北口広場"]],"path":"map-988acd553074.bytes","district":true};
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const setOn=(node,state)=>node.setAttribute('aria-pressed',String(state));
@@ -257,7 +257,7 @@ void main(){
   bool track=abs(p.z+4.12)<38.92;
   float limit=group==1.?9.59:indoors?2.84:track?3.98:68.;
   if(uv.y< -2.5)limit=-5.;else if(uv.y<-.5)limit=min(limit,uv.x);
-  cut=mix(70.,limit,smoothstep(.07,.815,group==1.?r:up))-p.y;
+  if(mod(mode,64.)<32.)cut=mix(70.,limit,smoothstep(.07,.815,group==1.?r:up))-p.y;
   if(group==1.){p.y+=12.8*up;alpha=1.-smoothstep(.25,.98,up);}
   else {p.y+=12.4*below;alpha=1.-smoothstep(.39,.97,below);}
  }
@@ -316,6 +316,7 @@ void main(){
  vec2 st=abs(n.y)>.63?q:vec2(abs(n.x)>.69?p.z:p.x,p.y);
  vec3 c=colorMode.rgb;
  float mode=floor(colorMode.a+.5),g=floor(mode/64.),style=mode-g*64.;
+ bool district=style>=32.;style=mod(style,32.);
  float rough=grain(st*4.43)-.5;
  float light=lightAt(p,n),warm=max(0.,dot(n,normalize(vec3(-.673,1.,-.402))));
  float emission=0.,metal=0.;
@@ -354,7 +355,10 @@ void main(){
    warm=.46+.52*warm;emission=.087;
   }
  }else if(style==9.)c*=.9+.136*rough+.141*grain(q*30.);
- else if(style==11.||style==20.){c=mix(c,vec3(.418,.621,.19),.419)*(.884+.171*rough+.205*grain(q*12.));}
+ else if(style==11.||style==20.){
+  c=district&&style==11.?mix(vec3(.635,.613,.527),vec3(.47,.615,.263),smoothstep(.44,.813,grain(q*.33)+.078*rough)):mix(c,vec3(.418,.621,.19),.419);
+  c*=.884+.171*rough+.205*grain(q*12.);
+ }
  else if(style==12.){c=mix(c*(.93+.092*rough+.076*(grain(q*.413)-.5)),vec3(.34,.351,.362),.25);}
  else if(style==14.){c=vec3(1.,.987,.881);emission=.89;}
  else if(style==2.){metal=.24;c*=.97+.08*rough;}
@@ -368,6 +372,10 @@ void main(){
  vec3 result=c*white;
  result+=vec3(.92,.93,.87)*metal*light*pow(max(0.,dot(n,normalize(facing+normalize(vec3(-.673,1.,-.402))))),28.);
  result=mix(result,vec3(dot(result,vec3(.24,.69,.07))),-.075);
+ if(district){
+  vec2 edge=abs(q-vec2(44.,10.))/vec2(426.,315.);
+  result=mix(result,vec3(.712,.778,.806),smoothstep(.65,.995,max(edge.x,edge.y)));
+ }
  result=min(result,vec3(.88))+.12*(1.-exp(-8.*max(vec3(0.),result-.88)));
  gl_FragColor=vec4(result,1.);
 }`;
@@ -375,10 +383,11 @@ const pShader=`
 varying vec2 v;
 uniform sampler2D target;
 uniform vec2 stepPx;
-uniform float strength,center;
+uniform float strength,center,haze;
 void main(){
  vec2 t=v-.5;
  vec3 bg=mix(vec3(.355,.474,.534),vec3(.225,.308,.371),smoothstep(.04,.73,length(t*vec2(.81,1.))));
+ bg=mix(bg,vec3(.712,.778,.806),haze);
  float sep=abs(v.y-center)*2.;
  float radius=strength*pow(smoothstep(.20,1.08,sep),1.14);
  vec4 col=texture2D(target,v);
@@ -407,7 +416,7 @@ async function boot(){
  const mat=new THREE.ShaderMaterial({vertexShader:vShader,fragmentShader:fShader,side:THREE.DoubleSide,uniforms});
  const mesh=new THREE.Mesh(geo,mat);mesh.frustumCulled=false;map.add(mesh);
  const post=new THREE.Scene(),view=new THREE.OrthographicCamera(-1,1,1,-1,0,2);
- const finish={target:{value:paint.texture},stepPx:{value:new THREE.Vector2()},strength:{value:0},center:{value:.5}};
+ const finish={target:{value:paint.texture},stepPx:{value:new THREE.Vector2()},strength:{value:0},center:{value:.5},haze:{value:0}};
  const screen=new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({
   uniforms:finish,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:pShader,depthWrite:false,depthTest:false
  }));
@@ -506,6 +515,7 @@ async function boot(){
   renderer.setRenderTarget(paint);renderer.render(map,camera);
   finish.strength.value=Math.min(13.,dh*.016)*clamp(width/95,.50,1.);
   finish.center.value=center;
+  finish.haze.value=dataset.district?1-clamp((b-1.15)/.84,0,1):0;
   renderer.setRenderTarget(null);renderer.render(post,view);
   $('#north svg').style.transform='rotate('+Math.atan2(Math.sin(yaw),Math.cos(yaw))+ 'rad)';
   annotate();
@@ -517,11 +527,11 @@ async function boot(){
  }
  function relocate(dx,dy){
   const a=now[3],s=now[5]/w,fx=-dx*s,fy=-dy*s/Math.max(.23,Math.sin(now[4]));
-  now[0]=clamp(now[0]+fx*Math.cos(a)+fy*Math.sin(a),-230,310);
-  now[2]=clamp(now[2]-fx*Math.sin(a)+fy*Math.cos(a),-187,209);
+  now[0]=clamp(now[0]+fx*Math.cos(a)+fy*Math.sin(a),dataset.district?-382:-230,dataset.district?470:310);
+  now[2]=clamp(now[2]-fx*Math.sin(a)+fy*Math.cos(a),dataset.district?-305:-187,dataset.district?325:209);
  }
  function zoom(f,x=w*.5,y=h*.5){
-  cancel();const factor=clamp(now[5]*f,12,780)/now[5];
+  cancel();const factor=clamp(now[5]*f,12,dataset.district?1140:780)/now[5];
   relocate((x-w*.5)*(factor-1),(y-h*.5)*(factor-1));
   now[5]*=factor;draw();
  }

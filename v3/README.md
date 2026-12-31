@@ -13,9 +13,10 @@
 - 南北の駅前広場、両改札、3面6線のホーム、跨線橋、地下連絡通路と駅ビル「アントレ」の1・2階を収録しました。5基のエレベーターと階段を使って上下階を移動できます。
 - 駅のモデルと案内図は合計2.79 MBです。共通部品を初めてすべて取得する場合は合計5.85 MBです。一覧と周辺地形の通信量は別途かかります。
 - 4,039か所に104種類の部品を使いました。93種類は既存の共通部品です。ホーム鉄骨、トラス、2種類のアーケード、保存動輪、ヤシ、AED、シャッター、バス、タクシーを共通登録し、駅固有の印刷面225柄を1種類にまとめました。
+- Android 0.1.24 では、ミニチュアに周辺の建物1,025棟、街路樹40本、道路と線路118区間を追加しました。駅のモデルと案内図は引き続き v1.0.0 です。[Android 0.1.23 用の駅データ](https://msrot.github.io/norimono-world/numazu/Numazu-Station-Data-v1.0.0.zip) も取得できます。
 - ミニチュアと「夏の光」はアプリ側に対応する描画データが必要です。建物の高さや商品の並びなどは推定を含みます。[参考資料と出典](../CREDITS.md#沼津駅と駅前)
 
-[立体マップ](https://msrot.github.io/norimono-world/numazu/)　[夏の光のゲーム画面](https://msrot.github.io/norimono-world/numazu/#summer)　[駅データをダウンロード（ZIP・9.7 MB）](https://msrot.github.io/norimono-world/numazu/Numazu-Station-Data-v1.0.0.zip)　[ファイル照合用 SHA-256](https://msrot.github.io/norimono-world/numazu/SHA256SUMS)
+[立体マップ](https://msrot.github.io/norimono-world/numazu/)　[夏の光のゲーム画面](https://msrot.github.io/norimono-world/numazu/#summer)　[駅データをダウンロード（ZIP・9.9 MB）](https://msrot.github.io/norimono-world/numazu/Numazu-Station-Data-v1.0.0-Android-0.1.24.zip)　[ファイル照合用 SHA-256](https://msrot.github.io/norimono-world/numazu/SHA256SUMS)
 
 ## 沼津港とその周辺
 
