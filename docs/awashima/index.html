@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="../norimono-icon.png">
+<link rel="canonical" href="https://msrot.github.io/norimono-world/awashima/">
+<meta name="description" content="沼津の内浦湾に浮かぶ淡島をミニチュアと夏の光で巡ります。連絡船で海を渡り、淡島水族館やカエル館、海沿いの遊歩道、山頂の淡島神社へ。">
+<meta property="og:title" content="あわしまマリンパークの3Dマップ">
+<meta property="og:url" content="https://msrot.github.io/norimono-world/awashima/">
+<meta property="og:image" content="https://msrot.github.io/norimono-world/awashima/frames/boat.jpg">
+<meta property="og:image:width" content="1600"><meta property="og:image:height" content="900">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#064361">
+<title>あわしまマリンパーク ｜ くにたちワールド</title>
+<style>
+:root{color-scheme:light;--ink:#073750;--blue:#006c82;--light:#fffef7;--mint:#94eed8;--gold:#ffca72;--top:max(17px,env(safe-area-inset-top));--bottom:max(18px,env(safe-area-inset-bottom));--shadow:0 6px 25px #00354826,0 1px 3px #01324d21;--pane:#fffef7f5}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body,html{margin:0;overflow:hidden;width:100%;height:100%;overscroll-behavior:none}
+body{background:#b8dfe1;color:var(--ink);font-family:"Yu Gothic UI","Hiragino Sans","Meiryo",system-ui,sans-serif;font-size:14px;letter-spacing:.028em;line-height:1.5;-webkit-font-smoothing:antialiased}
+[hidden],.day .mapOnly,body:not(.day) .dayOnly,.photos .renderOnly,.riding .noRide{display:none!important}
+button,select,a,input{font:inherit;color:inherit;letter-spacing:inherit}
+button,a,select{cursor:pointer;touch-action:manipulation}
+button{border:0;background:transparent;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;padding:0;white-space:nowrap;border-radius:12px;user-select:none}
+button:hover{background:#d9f3ef;color:var(--ink)}
+button:active{filter:brightness(.94)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffae37;outline-offset:3px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+a{color:#00657e;text-underline-offset:3px}
+#view,#tags,#still,#wait,#shade{position:fixed;inset:0}
+#view canvas{width:100%;height:100%;display:block;outline:none;touch-action:none}
+#still{width:100%;height:100%;object-fit:contain;background:#052235;z-index:1}
+#tags{pointer-events:none;z-index:2}
+#top{position:fixed;inset:var(--top) 20px auto;display:flex;justify-content:space-between;align-items:center;z-index:4;pointer-events:none}
+#top>*{pointer-events:auto}
+.glass{background:var(--pane);border:1px solid #ffffffaf;box-shadow:var(--shadow);border-radius:17px}
+#wordmark{display:flex;gap:11px;align-items:center;padding:10px 19px 10px 11px}
+#wordmark>svg{height:41px;width:41px}
+#wordmark small{display:block;letter-spacing:.19em;font-weight:700;color:var(--blue);font-size:10px;line-height:1.12}
+h1{font-size:clamp(15px,1.42vw,20px);letter-spacing:.021em;line-height:1.23;margin:4px 0 0;font-weight:800}
+#mode{position:absolute;left:50%;transform:translateX(-50%);padding:5px;display:flex;gap:3px}
+#mode button{height:42px;font-size:14px;padding:0 18px;line-height:1}
+#mode button[aria-pressed=true],#stops button[aria-pressed=true]{background:var(--ink);color:#fff}
+#mode button[aria-pressed=true] svg{color:var(--mint)}
+#actions{display:flex;gap:9px;align-items:center}
+#list{height:48px;gap:10px;padding:0 18px}
+#about{width:46px;height:46px;border-radius:50%}
+#tools{position:fixed;right:20px;top:49%;transform:translateY(-50%);display:grid;gap:9px;justify-items:center;z-index:4}
+#tools button{width:46px;height:46px;font-size:20px}
+#tools .stack{padding:3px;display:flex;flex-direction:column;gap:1px}
+#tools .stack button{width:42px;height:41px;}
+#north{border-radius:50%;width:50px!important;height:50px!important}
+#needle{height:41px;width:41px}
+#legend[aria-pressed=true]{background:var(--ink);color:#bdf9e8;border-color:var(--ink)}
+#legend[aria-pressed=false]{color:var(--blue)}
+.tag{pointer-events:auto;position:absolute;transform:translate(-50%,-100%);border:1px solid #fff9;box-shadow:0 3px 9px #062e502f;border-radius:18px;font-size:12px;line-height:1.25;padding:5px 10px 5px 5px;background:var(--pane);color:var(--ink);font-weight:700}
+.tag span{min-width:22px;height:22px;display:grid;place-items:center;background:var(--blue);color:#fff;border-radius:22px;font:700 10px/1.1 Arial;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.tag::before,.tag::after{content:"";position:absolute;top:100%;left:50%;pointer-events:none}
+.tag::before{height:var(--length);width:1.5px;background:#fff;box-shadow:.5px 0 1px #00304e9c;transform-origin:50% 0;transform:rotate(var(--slant));z-index:-1}
+.tag::after{width:7px;height:7px;border:2px solid #fff;background:var(--blue);border-radius:50%;box-shadow:0 1px 5px #062e50a8;transform:translate(calc(-50% + var(--tip)),calc(-50% + var(--leader)))}
+.tag:hover,.tag.active{background:var(--ink);color:white;border-color:var(--ink);z-index:3}
+.tag:hover span,.tag.active span,.tag.active::after{background:var(--gold);color:var(--ink)}
+#dock{position:fixed;bottom:var(--bottom);left:50%;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;gap:11px;align-items:center;pointer-events:none;max-width:calc(100vw - 34px)}
+#dock>*{pointer-events:auto}
+#stops{display:flex;gap:2px;max-width:100%;overflow:auto;padding:5px;scrollbar-width:none}
+#stops::-webkit-scrollbar{display:none}
+#stops button{padding:0 15px;height:43px;font-size:14px}
+#locate{display:flex;align-items:center;padding:5px 5px 5px 14px;gap:12px;white-space:nowrap;font-weight:700;max-width:100%}
+#back{width:30px;height:35px;margin-left:-5px}
+#spot{overflow:hidden;text-overflow:ellipsis}
+#tour{background:var(--ink);color:white;height:35px;padding:0 12px;font-size:13px}
+#tour svg{width:17px;color:var(--mint)}
+#tour:hover,#depart:hover{background:#065771}
+#capture{display:flex;align-items:stretch;gap:7px;max-width:100%;padding:5px}
+#capture>button{width:45px;height:56px}
+#waypoint{position:relative;display:flex;justify-content:center;flex-direction:column;min-width:230px;max-width:43vw;padding:0 24px 0 7px}
+#waypoint svg{position:absolute;right:1px;top:50%;transform:translateY(-50%);width:17px}
+#choice{position:absolute;inset:0;opacity:0;width:100%;height:100%}
+#waypoint:focus-within{outline:2px solid var(--blue);border-radius:10px}
+#position{font-size:10px;font-weight:750;color:var(--blue);letter-spacing:.12em}
+#vname{font-size:16px;letter-spacing:.04em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#progress{display:none;width:100%;height:6px;margin-top:4px;accent-color:var(--blue)}
+.riding #progress{display:block}
+.riding #waypoint{height:59px;padding:0 12px}
+#summerTools{display:flex;gap:7px;justify-content:center}
+#summerTools button{height:39px;padding:0 15px;font-size:13px}
+#depart{background:var(--ink);color:white;border:1px solid #ffffff55}
+#depart svg{color:var(--mint)}
+#guideText{position:fixed;left:18px;bottom:calc(var(--bottom) + 68px);font-size:11px;font-weight:600;letter-spacing:.07em;color:#fff;text-shadow:0 1px 4px #003752c9,0 1px 2px #07375094;pointer-events:none;z-index:2}
+#shade{z-index:6;background:#062e5038;backdrop-filter:blur(2px)}
+#sheet{position:fixed;background:var(--light);color:var(--ink);inset:0 0 0 auto;width:min(430px,100vw);padding:var(--top) 25px var(--bottom);z-index:7;box-shadow:-10px 0 48px #062e5042;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#sheet>header{display:flex;align-items:center;justify-content:space-between;position:sticky;top:calc(-1 * var(--top));z-index:2;background:var(--light);padding:10px 0 14px}
+#title{margin:0;font-size:21px;line-height:1.32}
+#close{height:42px;width:42px;background:#e0eeeb;border-radius:50%}
+#aboutBody{font-size:14px;line-height:1.97}
+#aboutBody h3{margin:20px 0 5px;font-size:16px}
+#aboutBody p{margin:8px 0}
+#aboutBody .save{display:flex;justify-content:space-between;align-items:center;padding:13px;margin:7px 0;width:100%;background:#e2f3ef}
+#aboutBody .save small{font-weight:500}
+#aboutBody .save:hover{background:#c6eee8}
+.sources{font-size:12px;color:#405e70;line-height:1.85}
+#query{border:1px solid #b7d7d5;display:flex;align-items:center;border-radius:14px;padding:0 12px;gap:10px;background:#fff}
+#search{flex:1;min-width:0;height:47px;border:0;background:transparent;font-size:16px}
+#count{color:#437084;font-size:12px}
+#results h3{margin:18px 0 5px;font-size:12px;letter-spacing:.13em;color:#34707a}
+#results section{display:grid;gap:2px}
+.item{height:42px;justify-content:start;gap:13px;padding:0 10px;font-size:14px}
+.item small{color:#458891;width:22px;text-align:center}
+.item span{margin-left:auto;font-size:13px;color:#44818a}
+.item[aria-current=true]{background:#ccefe8}
+#wait{z-index:9;background:#e1f3f1;display:grid;place-items:center;text-align:center}
+#wait h2{margin:17px 0 10px;font-size:21px}
+#wait p{font-size:13px;font-weight:600;color:#346774}
+#wait svg{height:71px;width:71px}
+.loader{height:4px;position:relative;width:177px;overflow:hidden;background:#c5e2df;border-radius:15px;margin:22px auto}
+.loader:after{content:"";height:100%;width:46%;position:absolute;top:0;left:0;background:var(--blue);border-radius:12px;animation:loading 1.22s infinite ease-in-out}
+@keyframes loading{from{transform:translateX(-110%)}to{transform:translateX(233%)}}
+#fallback{padding:10px 19px;background:var(--ink);color:white}
+@media(max-width:995px){
+ #mode button{padding:0 12px}
+ #stops button{padding:0 11px}
+ #wordmark{padding:8px 11px 8px 8px;gap:7px}
+ #wordmark>svg{height:32px;width:32px}
+ #guideText{display:none}
+}
+@media(max-width:810px){
+ #top{inset:var(--top) 11px auto}
+ #actions{gap:5px}
+ #list{padding:0 11px;height:43px}
+ #about{width:41px;height:41px}
+ #list span{display:none}
+ #tools{right:11px}
+ #mode button{height:38px;font-size:13px;padding:0 9px;gap:5px}
+ #mode svg{width:17px}
+}
+@media(max-width:699px) and (min-height:461px){
+ :root{--top:max(env(safe-area-inset-top),10px);--bottom:max(env(safe-area-inset-bottom),12px)}
+ #wordmark>svg{width:30px;height:30px}
+ #wordmark small{font-size:8px}
+ #wordmark h1{font-size:14px;margin-top:3px}
+ #mode{top:56px}
+ #mode button{padding:0 14px;height:35px}
+ #tools{right:8px;top:49%;gap:7px}
+ #tools button{width:40px;height:40px}
+ #tools .stack button{width:36px;height:36px}
+ #north{width:42px!important;height:42px!important}
+ #needle{width:36px;height:36px}
+ #stops{padding:4px}
+ #stops button{height:37px;padding:0 12px;font-size:13px}
+ #dock{width:calc(100vw - 18px);max-width:calc(100vw - 18px);gap:8px}
+ .tag{font-size:10px;gap:5px;padding:4px 8px 4px 4px}
+ .tag span{font-size:9px;min-width:19px;height:19px}
+ #waypoint{max-width:calc(100vw - 139px);min-width:0;width:238px}
+ #vname{font-size:14px}
+ #capture>button{height:48px;width:41px}
+ #summerTools button{font-size:12px;padding:0 12px}
+ #back{margin-left:-9px}
+ #locate{font-size:13px;gap:5px}
+ #spot{max-width:48vw}
+ .glass{border-radius:14px}
+ #sheet{padding-left:16px;padding-right:16px}
+}
+@media(max-height:460px){
+ :root{--top:7px;--bottom:7px}
+ #wordmark>svg,#wordmark small,#wordmark h1,#guideText,#capture #position,#mode svg{display:none}
+ #wordmark{visibility:hidden;width:1px;height:1px}
+ #mode{top:0;left:0;transform:none}
+ #mode button,#stops button,#list,#about{height:32px;font-size:12px}
+ #stops{padding:3px}
+ #tools .stack button,#tools button,#north{width:33px!important;height:33px!important}
+ #needle{width:29px;height:29px}
+ #tools{gap:4px;right:8px}
+ #capture>button{width:35px;height:33px}
+ #capture{height:43px}
+ #dock{gap:4px}
+ #vname{font-size:13px}
+ #waypoint{min-width:144px}
+ #summerTools button{height:33px;font-size:12px}
+ .tag{font-size:10px;padding:3px 7px 3px 4px}
+ .tag span{min-width:17px;height:17px;font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="emblem" viewBox="0 0 48 48"><circle fill="#025a77" cx="24" cy="24" r="24" stroke="none"/><g stroke="none"><circle cx="32" cy="14" r="6" fill="#ffd183"/><path fill="#aeead5" d="M5 27Q10 26 16 18Q19 13 23 18L33 28Z"/><path fill="#fffdf6" d="M4 27Q10 24 18 28T35 28Q40 26 44 26Q39 33 29 34T13 30Z"/></g><path stroke="#5dc5bf" d="M11 34Q17 33 22 36T38 35"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 22 7.5V17L12 22 2 17V7.5Z M2 7.5 12 13 22 7.5 M12 13V22M7 5 17 10"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.7"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M5 5 6.6 6.6M17.4 17.4 19 19M5 19 6.6 17.4M17.4 6.6 19 5"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M12 16V11H10.5M10 16H14M12 7.5v.4"/></symbol>
+<symbol id="searchI" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5.2 5.2"/></symbol>
+<symbol id="homeI" viewBox="0 0 24 24"><path d="M8 3H3V8M16 3H21V8M8 21H3V16M16 21H21V16"/><circle cx="12" cy="12" r="3.5"/></symbol>
+<symbol id="tagI" viewBox="0 0 24 24"><path d="M4.5 10a7.5 7.5 0 0 1 15 0c0 3.9-4.1 8-7.5 11-3.4-3-7.5-7.1-7.5-11Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="return" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="ferryI" viewBox="0 0 24 24"><path d="m6 17-3-6 9-3 9 3-3 6M5.8 10V5H18v5M12 8v8M10 5V2h4v3M2 19q2 2.4 5 0t5 0q2 2 5 0t5 0"/></symbol>
+<symbol id="game" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="15" rx="3"/><circle cx="15.6" cy="9" r="1.6"/><path d="m3 16 5-5 5 5 2.6-2.4L21 18"/></symbol>
+</defs></svg>
+<div id="view" aria-label="あわしまマリンパークの3D模型"></div>
+<img id="still" hidden alt="ゲーム画面">
+<div id="tags" aria-label="地点"></div>
+<header id="top">
+ <div class="glass" id="wordmark"><svg><use href="#emblem"/></svg><div><small>沼津・内浦湾　/　AWASHIMA</small><h1>あわしまマリンパーク</h1></div></div>
+ <nav id="mode" class="glass" aria-label="表示モード"><button id="map" aria-pressed="true"><svg><use href="#cube"/></svg>ミニチュア</button><button id="summer" aria-pressed="false"><svg><use href="#sun"/></svg>夏の光</button></nav>
+ <div id="actions"><button id="list" class="glass" aria-label="場所一覧" aria-expanded="false"><svg><use href="#searchI"/></svg><span>場所一覧</span></button><button class="glass" id="about" aria-label="この模型について"><svg><use href="#info"/></svg></button></div>
+</header>
+<nav id="tools" class="renderOnly noRide" aria-label="視点の操作">
+ <button id="north" class="glass mapOnly" title="北を上にする"><svg viewBox="0 0 44 44" id="needle"><text x="22" y="11" fill="#143444" stroke="none" text-anchor="middle" font-size="10" font-weight="800">N</text><path fill="#d6573f" stroke="#d6573f" d="M22 15 17 27 22 24 27 27Z"/><path fill="#126e82" stroke="#126e82" d="M22 37 17 27 22 29 27 27Z"/></svg></button>
+ <div class="stack glass">
+ <button id="plus" aria-label="拡大"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button>
+ <button id="minus" aria-label="縮小"><svg viewBox="0 0 24 24"><path d="M4 12h16"/></svg></button>
+ <button id="home" title="初期視点に戻す"><svg><use href="#homeI"/></svg></button>
+ </div>
+ <button id="legend" class="glass mapOnly" aria-pressed="true" title="地名を表示・非表示"><svg><use href="#tagI"/></svg></button>
+</nav>
+<div id="guideText" class="renderOnly noRide"><span class="mapOnly">ドラッグで回転　右ドラッグで移動　ホイールで拡大</span><span class="dayOnly">ドラッグで見回す　← → で次の視点へ</span></div>
+<div id="dock">
+ <div id="locate" class="mapOnly glass" hidden><button id="back" title="付近を表示"><svg><use href="#return"/></svg></button><span id="spot"></span><button id="tour"><svg><use href="#sun"/></svg>ここを見る</button></div>
+ <nav id="stops" class="mapOnly glass" aria-label="エリアとフロア"></nav>
+ <div id="summerTools" class="dayOnly">
+ <button id="depart" class="glass"><svg><use href="#ferryI"/></svg><span id="departLabel">船で渡る</span></button>
+ <button id="nativePhoto" class="glass noRide"><svg><use href="#game"/></svg><span>ゲーム画面を見る</span></button>
+ </div>
+ <div id="capture" class="dayOnly glass">
+ <button class="noRide" id="prev" aria-label="前の視点"><svg><use href="#return"/></svg></button>
+ <label id="waypoint"><span id="position"></span><strong id="vname"></strong><svg class="noRide" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg><select class="noRide" id="choice" aria-label="視点の選択"></select><progress id="progress" max="1" value="0"></progress></label>
+ <button class="noRide" id="next" aria-label="次の視点"><svg><use href="#forward"/></svg></button>
+ </div>
+</div>
+<div id="shade" hidden></div>
+<aside id="sheet" aria-labelledby="title" hidden>
+<header><h2 id="title">場所を探す</h2><button id="close" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M5 5 19 19M5 19 19 5"/></svg></button></header>
+<div id="directory">
+<label id="query"><svg><use href="#searchI"/></svg><input type="search" id="search" placeholder="名前や番号を入力" autocomplete="off" aria-label="場所や視点で絞り込む"><span id="count"></span></label>
+<div id="results"></div>
+</div>
+<div id="aboutBody" hidden>
+<p>くにたちワールドのために作成した、あわしまマリンパークと周辺の3D模型です。本土の桟橋から山頂の淡島神社までを一つの縮尺で収めました。</p>
+<h3>島の歩き方</h3>
+<p>ミニチュアを回して案内札を選ぶと、その場所に近づきます。水族館の階を切り替えると屋根が外れます。「ここを見る」で夏の光の中へ移ります。</p>
+<p>「夏の光」では左右の矢印で視点を移し、画面をドラッグして周囲を見渡せます。「ゲーム画面を見る」で同じ場所のWindows試遊版の静止画を表示します。「船で渡る」はこのブラウザ版専用の体験です。</p>
+<h3>モデルを保存</h3>
+<button class="save" id="saveMap">ミニチュア <small>GLB　17.0 MB　↓</small></button>
+<button class="save" id="saveDay">夏の光 <small>GLB　26.1 MB　↓</small></button>
+<p id="notice" role="status"></p>
+<p><a href="Awashima-Data-v1.0.0.zip" id="saveData" download>ゲーム用データを保存（ZIP　8.7 MB）</a></p>
+<p>アプリは必要なデータを自動で取得します。<a href="../">ゲームのダウンロード</a></p><h3>制作資料</h3>
+<div class="sources"><p>建物の外形と地形、園内の写真を参照したゲーム用の推定復元です。各室の配置や展示、植生、航路には演出を含みます。ホテルは外観のみです。現地の通行・営業情報は<a href="https://www.marinepark.jp/map/" rel="noopener" target="_blank">公式の園内図</a>などをご確認ください。</p>
+<p><a href="https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2021" target="_blank" rel="noopener">国土交通省 PLATEAU 沼津市 2021</a> を加工して使用（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>）。<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>の全国最新写真を参照し、標高タイルを加工して作成しました。地物と遊歩道は <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>に基づきます。<a href="survey.json.gz" download>加工した地理データ</a>は <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a> で提供します。</p>
+<p>外観と展示の参考　<a href="https://awashimahotel.com/" target="_blank" rel="noopener">淡島ホテル</a>　<a href="https://nishiizurailway.aomidomemo.com/awashima-marine-park-1/" target="_blank" rel="noopener">水族館・船</a>　<a href="https://nishiizurailway.aomidomemo.com/awashima-marine-park-2/" target="_blank" rel="noopener">遊歩道・神社</a></p>
+<details><summary>Three.js ライセンス</summary><pre style="white-space:pre-wrap">The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+</pre></details></div>
+</div></aside>
+<div id="wait"><div role="status"><svg><use href="#emblem"/></svg><h2>あわしまマリンパーク</h2><p id="status">島の模型を準備中</p><div class="loader"></div><noscript>JavaScriptを有効にしてください。<a href="frames/island.jpg">島の全景</a>もご覧いただけます。</noscript><button id="fallback" hidden>ゲーム画面を見る</button></div></div>
+<script type="application/json" id="index">{"bounds":[-410.0,-320.0,403.0,343.0],"cover":{"0":"ground","1":"aquarium upper floor","2":"canopy and roofs","3":"context"},"gameOrigin":[53180.0,-78.75,71790.0],"labels":[{"label":"水族館の階段","level":1,"position":[15.5525,0.083,19.1424],"weight":6},{"label":"淡島水族館","level":1,"position":[3.4342,0.083,-2.2476],"weight":10},{"label":"大水槽","level":1,"position":[1.8284,0.083,8.7995],"weight":8},{"label":"総合案内","level":1,"position":[-3.1682,0.083,-1.7036],"weight":4},{"label":"駿河湾の魚","level":1,"position":[10.6757,0.083,14.2708],"weight":4},{"label":"コインロッカー","level":1,"position":[13.6827,0.083,23.532],"weight":3},{"label":"ふれあい水槽","level":2,"position":[4.6911,3.784,5.2899],"weight":8},{"label":"個別水槽","level":2,"position":[0.5082,3.784,10.2287],"weight":6},{"label":"海の見える窓","level":2,"position":[10.6202,3.784,9.7112],"weight":4},{"label":"マリンパーク バス停","level":1,"position":[334.473,0.0,149.523],"weight":8},{"label":"駐車場","level":1,"position":[341.7267,0.038,95.7923],"weight":8},{"label":"チケット売り場","level":1,"position":[283.2006,0.06,98.0409],"weight":10},{"label":"本土の案内所","level":1,"position":[279.3708,0.06,97.5908],"weight":4},{"label":"本土の船のりば","level":1,"position":[263.7617,0.119,101.7558],"weight":10},{"label":"淡島の船のりば","level":1,"position":[55.1504,0.112,13.1418],"weight":10},{"label":"北の連絡橋","level":1,"position":[26.4585,0.112,-42.2754],"weight":4},{"label":"南の連絡橋","level":1,"position":[75.3385,0.112,-2.77],"weight":4},{"label":"レストラン離宮","level":1,"position":[73.5154,0.119,-40.5642],"weight":10},{"label":"内浦湾の展望席","level":1,"position":[85.6016,0.119,-35.4312],"weight":6},{"label":"イルカプール","level":1,"position":[38.1743,-2.15,-12.4864],"weight":10},{"label":"ペンギンプール","level":1,"position":[-55.0499,0.31,-33.6582],"weight":8},{"label":"アシカプール","level":1,"position":[-66.1618,0.38,-38.4933],"weight":10},{"label":"アザラシプール","level":1,"position":[-79.2278,0.41,-44.4892],"weight":8},{"label":"屋外観客席","level":1,"position":[-72.9632,0.043,-37.1133],"weight":4},{"label":"観覧通路","level":1,"position":[-88.4472,0.04,-44.6588],"weight":4},{"label":"うみねCafe","level":1,"position":[-37.7634,0.067,-32.3858],"weight":8},{"label":"ショップ しまたろう","level":1,"position":[-21.6945,0.067,-25.5053],"weight":8},{"label":"海沿いのプロムナード","level":1,"position":[-26.2061,0.033,-32.8642],"weight":4},{"label":"水族館前 お手洗い","level":1,"position":[-15.3056,0.026,-6.3759],"weight":4},{"label":"カエル館","level":1,"position":[20.5354,0.092,108.0485],"weight":10},{"label":"世界のカエル","level":1,"position":[14.4506,0.095,116.2734],"weight":6},{"label":"森のテラリウム","level":1,"position":[15.2991,0.086,97.9789],"weight":4},{"label":"カエル館前 お手洗い","level":1,"position":[26.7582,0.025,59.3526],"weight":4},{"label":"南の休憩所","level":1,"position":[25.3035,0.025,48.7113],"weight":4},{"label":"いきもの広場","level":1,"position":[20.7494,0.042,146.8265],"weight":8},{"label":"水辺の観察デッキ","level":1,"position":[21.0097,0.078,140.4109],"weight":4},{"label":"淡島ホテル","level":1,"position":[-259.3108,0.091,-223.9993],"weight":8},{"label":"海辺の庭園","level":1,"position":[-258.3792,0.073,-246.7447],"weight":4},{"label":"トンネル東口","level":1,"position":[-217.4152,0.063,-148.7078],"weight":6},{"label":"トンネル西口","level":1,"position":[-342.0622,0.063,-151.6792],"weight":4},{"label":"光のトンネル","level":1,"position":[-280.0341,0.086,-150.2005],"weight":6},{"label":"淡島神社","level":1,"position":[-211.6842,134.4,53.2932],"weight":10},{"label":"淡島神社の鳥居","level":1,"position":[22.3997,0.081,184.569],"weight":8},{"label":"石段の中腹","level":1,"position":[-43.8752,38.8455,151.0628],"weight":3},{"label":"南側の尾根道","level":1,"position":[-80.4583,83.112,184.4042],"weight":3},{"label":"山頂への分岐","level":1,"position":[-140.831,109.4176,134.0661],"weight":3},{"label":"西側の旧桟橋","level":1,"position":[-367.2011,0.115,-149.4191],"weight":4},{"label":"南側の海岸遊歩道","level":1,"position":[-163.523,0.045,277.743],"weight":4},{"label":"西側の磯","level":1,"position":[-361.258,0.058,-17.437],"weight":4},{"label":"ロックテラス","level":1,"position":[-77.0868,81.1392,201.5283],"weight":8},{"label":"銭洗弁天","level":1,"position":[-136.0329,0.088,-85.347],"weight":6},{"label":"獅子岩","level":1,"position":[36.511,0.042,286.55],"weight":6},{"label":"体感広場","level":1,"position":[-106.4396,0.041,-54.168],"weight":4},{"label":"あわしまマリンパーク","level":1,"position":[5.2234,0.07,-3.4471],"weight":10}],"name":"あわしまマリンパーク","north":[0,0,-1],"scale":"metres","venue":"park.awashima","version":"1.0.0","views":[{"eye":[406.0,276.0,-310.0],"fov":47,"frame":"frames/island.jpg?v=bcdc7eb0a4ef","id":"island","look":[-72.0,21.0,4.0],"title":"淡島と内浦湾を一望"},{"eye":[136.3,68.1,-111.6],"fov":41,"frame":"frames/quayside.jpg?v=c32975689def","id":"quayside","look":[-7.863,0.971,-2.019],"title":"水族館と海のプール"},{"eye":[308.2602,17.532,105.4691],"fov":57,"frame":"frames/parking.jpg?v=d27fb7234b50","id":"parking","look":[346.713,0.86,83.3546],"title":"県道沿いの駐車場"},{"eye":[290.3741,1.657,109.8727],"fov":64,"frame":"frames/ticket.jpg?v=fcaf733eb5c5","id":"ticket","look":[282.4727,2.167,96.8048],"title":"本土のチケット売り場"},{"eye":[268.984,1.59,95.6823],"fov":67,"frame":"frames/mainland.jpg?v=9f8fe948fb96","id":"mainland","look":[262.5376,1.267,105.802],"title":"島へ出発する桟橋"},{"eye":[72.8973,2.06,18.456],"fov":51,"frame":"frames/boat.jpg?v=ff541cd9db3b","id":"boat","look":[56.1818,0.124,17.8889],"title":"内浦湾の青い連絡船"},{"eye":[165.993,4.749,48.005],"fov":54,"frame":"frames/crossing.jpg?v=d7acf391c543","id":"crossing","look":[9.466,14.623,-18.478],"title":"海から眺める淡島"},{"eye":[54.5949,1.71,13.7567],"fov":65,"frame":"frames/pier.jpg?v=c3526111946c","id":"pier","look":[37.3115,1.764,26.0041],"title":"島の船のりば"},{"eye":[16.3089,28.691,15.117],"fov":60,"frame":"frames/lagoon.jpg?v=69ab4442b8b7","id":"lagoon","look":[47.7911,-1.91,-18.4955],"title":"桟橋と附島"},{"eye":[33.35,1.259,2.8227],"fov":56,"frame":"frames/dolphins.jpg?v=827be30c6f8e","id":"dolphins","look":[39.8061,-0.166,-8.6828],"title":"イルカの海上プール"},{"eye":[37.2622,6.465,-41.8797],"fov":56,"frame":"frames/rikyu.jpg?v=4704d2451c4e","id":"rikyu","look":[74.7398,1.147,-43.863],"title":"附島の上に建つレストラン離宮"},{"eye":[84.9545,1.681,-35.0065],"fov":69,"frame":"frames/dining.jpg?v=a69258773575","id":"dining","look":[82.3969,1.195,-43.9556],"title":"離宮の海に浮かぶ客席"},{"eye":[26.3768,2.34,-14.8262],"fov":57,"frame":"frames/aquarium.jpg?v=c6ca40ec1930","id":"aquarium","look":[7.6752,2.942,7.8536],"title":"海上プールから見た淡島水族館"},{"eye":[-2.0514,1.539,2.3441],"fov":70,"frame":"frames/gallery.jpg?v=7e3764d38fdc","id":"gallery","look":[3.821,1.693,12.9216],"title":"淡島水族館の大水槽"},{"eye":[1.0861,1.611,7.0261],"fov":64,"frame":"frames/reef.jpg?v=37d2b98fea80","id":"reef","look":[-0.2894,1.928,10.5022],"title":"大水槽の魚たち"},{"eye":[8.5508,5.635,9.928],"fov":65,"frame":"frames/touch.jpg?v=5bbd651d7250","id":"touch","look":[2.1849,4.703,7.5858],"title":"２階のふれあい水槽"},{"eye":[-9.2668,1.625,-26.3932],"fov":61,"frame":"frames/shops.jpg?v=a6daa0d731cc","id":"shops","look":[-23.6848,1.77,-28.5092],"title":"海沿いの売店とカフェ"},{"eye":[-21.7285,1.696,-26.5185],"fov":73,"frame":"frames/shop.jpg?v=f77083170ab5","id":"shop","look":[-23.3032,1.441,-20.3232],"title":"ショップ しまたろう"},{"eye":[-32.5945,1.642,-30.8198],"fov":68,"frame":"frames/cafe.jpg?v=a6f660eb7dd9","id":"cafe","look":[-41.2025,1.583,-26.4601],"title":"海に面したカフェ"},{"eye":[-69.3598,2.413,-31.2512],"fov":57,"frame":"frames/sealions.jpg?v=4e32ac58ec42","id":"sealions","look":[-64.8688,1.16,-40.117],"title":"アシカプールのスタンド"},{"eye":[-82.4926,1.493,-41.7503],"fov":58,"frame":"frames/seals.jpg?v=54c031511060","id":"seals","look":[-78.7134,0.799,-46.8355],"title":"ゴマフアザラシ"},{"eye":[27.8041,1.817,97.032],"fov":61,"frame":"frames/froghouse.jpg?v=16744a932754","id":"froghouse","look":[22.071,2.461,107.1218],"title":"木造のカエル館"},{"eye":[16.5191,1.646,96.7331],"fov":66,"frame":"frames/terraria.jpg?v=1e515ea0b648","id":"terraria","look":[13.3456,1.345,104.4039],"title":"カエル館の飼育ケース"},{"eye":[13.4071,1.575,106.386],"fov":52,"frame":"frames/frog.jpg?v=b6cb109f03c2","id":"frog","look":[12.3592,1.411,106.2302],"title":"葉陰のカエル"},{"eye":[20.07,1.678,143.3735],"fov":44,"frame":"frames/penguins.jpg?v=caa501e8d533","id":"penguins","look":[13.7725,0.841,145.1019],"title":"いきもの広場のペンギン"},{"eye":[26.9648,1.726,186.7411],"fov":64,"frame":"frames/torii.jpg?v=b65adb6b8e35","id":"torii","look":[19.1664,1.959,182.4313],"title":"鳥居と参道の石段"},{"eye":[-79.6473,84.6273,183.7152],"fov":61,"frame":"frames/hike.jpg?v=cf82f1aee3ac","id":"hike","look":[-83.9008,86.1483,187.7544],"title":"山の参道を登る"},{"eye":[-78.2526,82.7892,199.9383],"fov":65,"frame":"frames/terrace.jpg?v=21f881644857","id":"terrace","look":[-75.3816,82.1912,205.9965],"title":"ロックテラスから望む湾"},{"eye":[-207.0424,135.987,57.3365],"fov":56,"frame":"frames/summit.jpg?v=1b0f497e915a","id":"summit","look":[-214.0667,137.297,51.1839],"title":"木立の中の淡島神社"},{"eye":[-332.908,195.441,345.832],"fov":54,"frame":"frames/trail.jpg?v=fac3d200b044","id":"trail","look":[-132.6,39.2,67.548],"title":"緑の峰と海岸線"},{"eye":[-132.1846,1.491,-89.0983],"fov":58,"frame":"frames/benten.jpg?v=cf8ce720f768","id":"benten","look":[-136.5421,1.461,-84.6895],"title":"海岸の銭洗弁天"},{"eye":[-235.9462,1.413,-149.1665],"fov":74,"frame":"frames/tunnel.jpg?v=7880505de982","id":"tunnel","look":[-250.3452,1.908,-149.3827],"title":"光のトンネル"},{"eye":[-387.0041,1.536,-147.4277],"fov":66,"frame":"frames/west.jpg?v=f8cc8b2e7204","id":"west","look":[-369.5423,3.531,-144.5789],"title":"旧桟橋から見るトンネル西口"},{"eye":[-354.91,1.643,-91.16],"fov":66,"frame":"frames/capes.jpg?v=afcdd24d96e9","id":"capes","look":[-352.889,2.296,-61.63],"title":"磯と岩場の遊歩道"},{"eye":[39.5538,1.496,284.0463],"fov":74,"frame":"frames/lion.jpg?v=02c7e2a824b2","id":"lion","look":[34.9073,3.618,286.4781],"title":"獅子岩の下を歩く"},{"eye":[-249.8773,2.27,-254.7783],"fov":59,"frame":"frames/garden.jpg?v=9f7ccaff0798","id":"garden","look":[-259.8634,3.593,-245.4292],"title":"ホテルの庭園"},{"eye":[-193.064,27.61,-247.1203],"fov":51,"frame":"frames/hotel.jpg?v=4cb8dd79733b","id":"hotel","look":[-266.5016,10.21,-217.4165],"title":"淡島ホテルの海側"}],"water":-2.25}</script>
+<script type="application/octet-stream" id="mPacket" data-url="Awashima-Miniature.glb.gz?v=87ba5935d6c9"></script>
+<script type="application/octet-stream" id="sPacket" data-url="Awashima-Summer.glb.gz?v=8569d1c4ec20"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+if(location.hash==='#summer')history.replaceState(null,'','#day-island')
+window.awUnavailable=function(){var n=document.getElementById('status');n.textContent='3D表示の準備に失敗しました。';var p=document.createElement('p');p.innerHTML='<a href="frames/island.jpg">島の全景を見る</a>　<a href="./">再読み込み</a>';n.parentNode.appendChild(p);document.querySelector('.loader').hidden=true}
+</script><script src="view-18b04b472c73.js" onerror="awUnavailable()"></script>
+</body></html>

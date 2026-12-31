@@ -34,6 +34,14 @@
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
 
+## あわしまマリンパーク
+
+[島のミニチュア](https://msrot.github.io/norimono-world/awashima/)　・　[連絡船で渡る](https://msrot.github.io/norimono-world/awashima/#cruise)　・　[大水槽を見る](https://msrot.github.io/norimono-world/awashima/#day-reef)　・　[ゲーム用データを保存](https://msrot.github.io/norimono-world/awashima/Awashima-Data-v1.0.0.zip)
+
+本土の桟橋から船で渡り、海のイルカプールや淡島水族館、カエル館を巡れます。トンネルを抜けて海岸沿いを歩いたり、山頂の淡島神社へ登ったりできます。ミニチュアの案内は54か所、「夏の光」は37の視点です。
+
+アプリでは、オンラインで街に入り、沼津御用邸の南にある内浦湾の淡島を広域地図で拡大してください。施設マップの「場所一覧」から本土や島の各地点へ移動できます。船の移動演出はブラウザー版専用です。[対応データ](v3/README.md#あわしまマリンパーク)　[制作資料](docs/awashima/CREDITS.md)
+
 ## 沼津御用邸記念公園
 
 [ミニチュアを見る](https://msrot.github.io/norimono-world/numazu-goyotei/)　・　[夏の光で巡る](https://msrot.github.io/norimono-world/numazu-goyotei/#summer)　・　[試遊版の画面を見る](https://msrot.github.io/norimono-world/numazu-goyotei/#photos)　・　[モデルデータを保存する](https://msrot.github.io/norimono-world/numazu-goyotei/NumazuVilla-Data-v1.0.1.zip)
