@@ -24,6 +24,12 @@
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
 
+## 沼津駅と駅前
+
+沼津駅の南口広場から改札へ入り、地下連絡通路や跨線橋を抜けて1〜6番線のホーム、北口、駅ビル「アントレ」へ歩いて行けます。南口の保存動輪やバスのりば、北口のモニュメントも設置しました。
+
+[駅と共通部品の配信データ](v3/README.md#沼津駅と駅前)　[参考資料](CREDITS.md#沼津駅と駅前)
+
 ## 沼津港とその周辺
 
 [港のミニチュアを見る](https://msrot.github.io/norimono-world/numazu-port/)　・　[夏の光で巡る](https://msrot.github.io/norimono-world/numazu-port/#summer)　・　[ゲーム画面を見る](https://msrot.github.io/norimono-world/numazu-port/#photos)　・　[モデルデータを保存する](https://msrot.github.io/norimono-world/numazu-port/NumazuPort-Data-v1.0.0.zip)
