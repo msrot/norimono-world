@@ -4,6 +4,8 @@
 
 ## アプリ本体の更新情報
 
+**Windows・Android 版 0.1.25** では、配信中の16施設のマップをミニチュアに統一しました。広域地図から一橋大学や沼津港を拡大してみてください。徒歩中はミニチュアから行き先を選べます。今後、同じ形式のミニチュアは施設の3Dモデルと一緒に配信され、アプリの更新なしで追加できます。
+
 **Android 版 0.1.24** では、沼津駅のミニチュアに周辺の道路や建物、線路を追加しました。沼津港の施設マップも立体表示になり、魚市場や水門「びゅうお」を見渡せます。
 
 **Android 版 0.1.23** では、沼津駅の立体駅マップで地下連絡通路からホーム、跨線橋までを階ごとに見られます。駅前のバスやタクシー、光と影の表現を整え、広域地図の航空写真を少し縮小したときのぼやけも抑えました。
@@ -34,7 +36,7 @@
 
 [立体マップ](https://msrot.github.io/norimono-world/numazu/)　[夏の光のゲーム画面](https://msrot.github.io/norimono-world/numazu/#summer)　[駅データをダウンロード（ZIP・9.9 MB）](https://msrot.github.io/norimono-world/numazu/Numazu-Station-Data-v1.0.0-Android-0.1.24.zip)
 
-徒歩で沼津駅へ行くには、Android 版 0.1.23 以降で「地図」から「駅を探す」を選びます。地図を縮小して国立の南西、駿河湾の北側にある「沼津駅」を押すと南口広場に着きます。駅マップの「場所一覧」からホームや改札など73地点を選べます。
+徒歩で沼津駅へ行くには、Windows 版 0.1.25 以降、または Android 版 0.1.23 以降で「地図」から「駅を探す」を選びます。地図を縮小して国立の南西、駿河湾の北側にある「沼津駅」を押すと南口広場に着きます。駅マップの「場所一覧」からホームや改札など73地点を選べます。
 
 [駅と共通部品の配信データ](v3/README.md#沼津駅と駅前)　[参考資料](CREDITS.md#沼津駅と駅前)
 
@@ -82,33 +84,33 @@ Windows・iPad・Android のブラウザーで、泉地区と西元地区の40�
 2. 到着後、徒歩画面の右上にある地図ボタンを押します。「施設マップ」で「全景」「泉地区」「西元地区」「池と橋」を切り替えられます。
 3. 園路や名前をタップするか、「場所一覧」から行き先を選んで「ここへ移動」を押します。
 
-初めて公園を読み込むときに、モデル約6.4 MBと案内図約0.72 MBを取得します。[配信内容と表示上の注意](v3/README.md)
+Windows・Android 版 0.1.25 で初めて公園を訪れたときに、モデル約6.4 MBとミニチュア約1.6 MBを取得します。[配信内容と表示上の注意](v3/README.md)
 
 ## 施設と共通オブジェクトの自動更新
 
-Windows・Android 版 0.1.4 以降は、起動後に初めて街を読み込むときに[施設と共通オブジェクトの追加・更新](v3/README.md)を確認します。地図で周辺の施設を探して移動先に選ぶか、近くまで行くと、必要なモデルと、その施設に案内図がある場合は3Dフロアマップも取得します。対応形式で追加される施設のたびにアプリを更新する必要はありません。プレイ中に公開された変更は次回起動時に確認します。[既存の駅の配信](v2/README.md)も継続します。
+Windows・Android 版 0.1.4 以降は、起動後に初めて街を読み込むときに[施設と共通オブジェクトの追加・更新](v3/README.md)を確認します。地図で周辺の施設を探して移動先に選ぶか、近くまで行くと、必要なモデルを取得します。0.1.25 以降は、地図から施設のミニチュアだけを先に開くこともできます。対応形式で追加される施設のたびにアプリを更新する必要はありません。プレイ中に公開された変更は次回起動時に確認します。[既存の駅の配信](v2/README.md)も継続します。
 
 ## Android 版
 
-[Android 版 0.1.24 をダウンロード（APK・49.5 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.24/Norimono-Android-0.1.24.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.24)
+[Android 版 0.1.25 をダウンロード（APK・46.2 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.25/Norimono-Android-0.1.25.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.25)
 
-Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.23 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.24 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
 
 タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
 
 ## Windows 版
 
-[Windows 64ビット版 0.1.11 をダウンロード（ZIP・34.9 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-7a56ae4bbfebaad4d4f5/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-7a56ae4bbfebaad4d4f5)
+[Windows 64ビット版 0.1.25 をダウンロード（ZIP・35.0 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-547c63c0cc45bab6d409/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-547c63c0cc45bab6d409)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
-2. 初回は約318 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
+2. 初回は約324 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
 3. タイトル画面で「始めから」を選びます。次回からは同じファイルを開いてオフラインでも遊べます。
 
 ゲーム本体・追加データ・セーブは起動ファイルの隣の `NorimonoData` に保存します。移動するときはゲームを終了し、フォルダーごと移してください。別の場所のセーブは自動移行されません。
 
 **ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-7a56ae4bbfebaad4d4f5/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-547c63c0cc45bab6d409/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
