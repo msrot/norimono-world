@@ -4,6 +4,8 @@
 
 ## アプリ本体の更新情報
 
+**Windows・Android 版 0.1.33** では、[沼津・三島の4施設](#沼津三島の4施設)を追加しました。現在地や地図に表示する地域に合わせて施設情報を読み込みます。新しい4施設を利用するには一度アプリ本体を更新してください。
+
 **Windows・Android 版 0.1.32** では、徒歩中に遠くの地形や街並みを簡略化しました。富士スバルライン五合目やあわしまマリンパークなどで、遠くまで見渡すときの描画負荷を抑えます。駅前など建物の多い場所では、日陰や屋根の情報を数フレームに分けて更新します。
 
 **Windows・Android 版 0.1.31** では、広葉樹や自動販売機など58種類の共通オブジェクトを遠くでは簡略化し、近づくと元の細かさに戻します。[富士スバルライン五合目](#富士スバルライン五合目)のミニチュアには地域データから周辺の斜面、道路、森を表示します。
@@ -45,6 +47,17 @@
 [更新履歴](https://msrot.github.io/norimono-world/#updates)で各版の公開日と変更点を確認できます。Windows版とAndroid版は、それぞれのダウンロードボタンから入手できます。iPadテスト版は[Macからの更新](https://msrot.github.io/norimono-world/#download-ipad)に対応しています。
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
+
+## 沼津・三島の4施設
+
+地図で沼津駅の周辺または三島駅を拡大し、施設を選んでミニチュアを開いてください。行き先を選ぶと現地へ移動できます。初回はインターネット接続が必要です。
+
+| 施設 | 散策できる場所 | ゲーム画面 |
+| --- | --- | --- |
+| 三島駅 | 南北の駅前広場、地下通路、在来線・新幹線・駿豆線のホーム | [ミニチュア](docs/numazu-mishima/mishima-map.jpg) ・ [南口](docs/numazu-mishima/mishima-walk.jpg) |
+| 沼津仲見世商店街 | 沼津駅南口に近いアーケードと沿道のお店 | [ミニチュア](docs/numazu-mishima/nakamise-map.jpg) ・ [アーケード](docs/numazu-mishima/nakamise-walk.jpg) |
+| 千本浜公園・千本松原 | 松林の園路、遊具広場、防潮堤、駿河湾に面した浜 | [ミニチュア](docs/numazu-mishima/senbonhama-map.jpg) ・ [松林](docs/numazu-mishima/senbonhama-walk.jpg) |
+| プラサ ヴェルデ | 沼津駅北口側の会議場、展示場、ホテル、屋上庭園 | [ミニチュア](docs/numazu-mishima/plaza-verde-map.jpg) ・ [ホール](docs/numazu-mishima/plaza-verde-walk.jpg) |
 
 ## 富士スバルライン五合目
 
@@ -146,15 +159,15 @@ Windows・Android 版 0.1.4 以降は、起動後に初めて街を読み込む�
 
 ## Android 版
 
-[Android 版 0.1.32 をダウンロード（APK・49.2 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.32/Norimono-Android-0.1.32.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.32)
+[Android 版 0.1.33 をダウンロード（APK・49.3 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.33/Norimono-Android-0.1.33.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.33)
 
-Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.31 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.32 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
 
 タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
 
 ## Windows 版
 
-[Windows 64ビット版 0.1.32 をダウンロード（ZIP・35.1 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-8fe506252b5d3705ce35/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-8fe506252b5d3705ce35)
+[Windows 64ビット版 0.1.33 をダウンロード（ZIP・35.1 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-21a0a52a8038c17f09ae/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-21a0a52a8038c17f09ae)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約327 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
@@ -164,7 +177,7 @@ Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は
 
 **ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-8fe506252b5d3705ce35/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-21a0a52a8038c17f09ae/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
