@@ -40,6 +40,14 @@
 
 アプリ本体の版と変更点は [app-updates.json](docs/app-updates.json) で管理しています。駅や公園などのデータだけを更新したときは、アプリ本体の版は変わりません。
 
+## 富士スバルライン五合目
+
+ゲーム内の広域地図で、富士山頂の北側にある「富士スバルライン五合目」を選ぶと、広場やバスのりばをミニチュアで見渡せます。「場所一覧」には五合目簡易郵便局、小御嶽神社、乗馬場など20地点があります。
+
+[周辺地形を含むミニチュア](https://msrot.github.io/norimono-world/fuji-fifth/miniature.jpg)　[五合目広場](https://msrot.github.io/norimono-world/fuji-fifth/plaza.jpg)
+
+[施設と共通オブジェクトの配信内容](v3/README.md#富士スバルライン五合目)　[参考資料と出典](docs/fuji-fifth/CREDITS.md)
+
 ## 富士山頂
 
 [火口のミニチュア](https://msrot.github.io/norimono-world/fuji-summit/)　・　[剣ヶ峰の石碑から見渡す](https://msrot.github.io/norimono-world/fuji-summit/#mode=day&view=summit)　・　[ゲーム用データを保存](https://msrot.github.io/norimono-world/fuji-summit/FujiSummit-Data-v1.0.0.zip)

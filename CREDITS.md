@@ -17,6 +17,10 @@
 
 [国土交通省 PLATEAU 沼津市 2021](https://www.geospatial.jp/ckan/dataset/plateau-22203-numazu-shi-2021)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）の建物形状と、[地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)の標高を加工しました。空中写真は位置関係の参照に使用しました。海岸線、道路、参道は [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) のデータに基づきます。[加工した地理データ](docs/awashima/survey.json.gz) を [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供しています。[制作資料と加工内容](docs/awashima/CREDITS.md)もご覧ください。
 
+## 富士スバルライン五合目
+
+[国土地理院の地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)の標高、地図、空中写真を加工し、広場や駐車場、登山道と建物を地形に合わせました。建物の輪郭、地名、登山道の一部には [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) のデータを使用しました。[参照範囲の地理データ](https://msrot.github.io/norimono-world/fuji-fifth/survey.osm.gz) は [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供します。[参考にした地図・写真・映像](https://github.com/msrot/norimono-world/blob/main/docs/fuji-fifth/CREDITS.md)
+
 ## 富士山頂
 
 [国土地理院の地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)の標高、地図、空中写真を加工し、火口壁と山腹に起伏を付けました。建物の輪郭、地名、登山道の一部は [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) のデータを使用しました。[参照範囲の地理データ](https://msrot.github.io/norimono-world/fuji-summit/survey.osm.gz) は [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供します。[参考にした地図・写真・映像](https://github.com/msrot/norimono-world/blob/main/docs/fuji-summit/CREDITS.md)
