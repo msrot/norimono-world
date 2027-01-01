@@ -4,7 +4,7 @@
 
 ## アプリ本体の更新情報
 
-**Android 版 0.1.30** では、散策中と飛行中にポリゴン数を確認できます。一時停止メニューで「情報表示」を ON にすると、平均 FPS、3D 解像度の下に、1 フレームで描画処理した三角形の数が表示されます。ポリゴン数は送信されません。
+**Windows・Android 版 0.1.30** では、散策中と飛行中にポリゴン数を確認できます。一時停止メニューで「情報表示」を ON にすると、平均 FPS、3D 解像度の下に、1 フレームで描画処理した三角形の数が表示されます。ポリゴン数は送信されません。
 
 **Android 版 0.1.29** では、徒歩画面の左上にあるミニマップをタップすると地図が開きます。その下の「アイテム」「飛行機」「車」から使いたいものを選べます。画面下の6枠はバッグの先頭6枠と連動します。飛行機に乗るときは近づいて機体をタップしてください。格納庫へは一時停止メニューから戻れます。
 
@@ -140,7 +140,7 @@ Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は
 
 ## Windows 版
 
-[Windows 64ビット版 0.1.28 をダウンロード（ZIP・35.0 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-55428e5259a003697407/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-55428e5259a003697407)
+[Windows 64ビット版 0.1.30 をダウンロード（ZIP・35.0 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-564a5b33ca1edc821abc/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-564a5b33ca1edc821abc)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約324 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
@@ -150,7 +150,7 @@ Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は
 
 **ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-55428e5259a003697407/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-564a5b33ca1edc821abc/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
