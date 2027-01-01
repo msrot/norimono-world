@@ -73,3 +73,74 @@
 環境マップは [Poly Haven](https://polyhaven.com/license)（CC0）、フォントは Noto Sans JP（SIL Open Font License 1.1）を使用しています。フォントの著作権表示と利用条件は同梱の NotoSansJP-OFL-1.1.txt をご覧ください。
 
 実際の駅・施設とは異なる箇所があります。移動や避難の案内には使用できません。
+
+## 沼津・三島の追加施設
+
+現地の形状・配置・案内を検討する際の参考資料です。写真と原図は確認版に収録していません。
+
+### 三島駅
+
+- [JR東海の三島駅構内図](https://railway.jr-central.co.jp/station-guide/shinkansen/mishima/map.html)
+- [新幹線の乗車位置](https://jr-central.co.jp/000044880.pdf#page=7)
+- [JR東海リテイリング・プラス](https://www.jr-plus.co.jp/station/mishima/)
+- [駅構内写真](https://ekilove.net/%E4%B8%89%E5%B3%B6%E9%A7%85_jr%E6%9D%B1%E6%B5%B7%E9%81%93%E7%B7%9A)
+- [旧来の駅舎写真](https://www.uraken.net/rail/station/jrt/17.html)
+- [現地映像の連続コマ](https://www.youtube.com/watch?v=iH__kApB4bQ)
+- [別の訪問時の映像](https://www.youtube.com/watch?v=GpbPRn6tMEA)
+- [ミトワみしまの施設案内](https://mitowa-mishima.jp/access/)
+- [階別店舗図](https://mitowa-mishima.jp/shopguide/)
+- [三島市の建物外観写真](https://www.city.mishima.shizuoka.jp/page/2408.html)
+- [国土地理院の全国最新写真](https://maps.gsi.go.jp/development/ichiran.html#seamlessphoto)
+- [PLATEAUの利用条件](https://www.mlit.go.jp/plateau/faq/)
+- [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [OpenStreetMapの出典とライセンス](https://www.openstreetmap.org/copyright)
+
+### 沼津仲見世商店街
+
+- [組合の店舗配置図](https://www.numazu-nakamise.jp/wp/wp-content/uploads/2026/10/map20261024.pdf)
+- [店舗一覧の外観写真](https://www.numazu-nakamise.jp/shop/)
+- [商店街の沿革](https://www.numazu-nakamise.jp/about/)
+- [沼津観光ポータルのロケ地資料](https://numazukanko.jp/fc/location/50013)
+- [屋根を開けた様子](https://www.numa2.jp/archives/numazu.nakamise.20221129)
+- [2026年3月の通り](https://www.numa2.jp/archives/archive/numazunakamise/numazu/20260309)
+- [現地を南から北に進む映像](https://www.youtube.com/watch?v=J310rPh8-uQ&t=1008s)
+- [満留八の店舗写真](https://www.numazu-nakamise.jp/shop/maruhachi/)
+- [店内の紹介](https://tabelog.com/matome/31877/)
+- [磯丸水産の開店時の写真](https://www.numa2.jp/archives/open/shop/gourmet/isomaru/20260609)
+- [香香飯店の移転案内](https://china285.com/blog/post-591/)
+- [店先の写真](https://www.numa2.jp/archives/shanshan/miteru/numazu/20260614)
+- [旧店舗の閉店](https://china285.com/blog/post-870/)
+- [旧マルサン書店](https://www.numa2.jp/shop.close.book.marusanshoten.20220531)
+- [国土交通省 PLATEAU 沼津市 2021年度](https://assets.cms.plateau.reearth.io/assets/a5/88eb21-eb50-4b8f-9191-ba47313bdf7b/22203_numazu-shi_2021_citygml_4_op.zip)
+- [国土地理院の全国最新写真](https://maps.gsi.go.jp/#18/35.1005/138.8576/)
+- [OpenStreetMapの歩行者道](https://www.openstreetmap.org/way/126228874)
+- [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
+### 千本浜公園と千本松原
+
+- [沼津市の施設案内](https://city.numazu.shizuoka.jp/kurashi/sumai/park/kouen/kobetu/senbonhama.htm)
+- [沼津市の文学碑マップ](https://www.city.numazu.shizuoka.jp/shisei/profile/bunkazai/bungaku/senbon.htm)
+- [沼津観光ポータルの千本浜](https://numazukanko.jp/fc/location/50010)
+- [地域の遊具紹介](https://www.numa2.jp/archives/senbonhamakouen-20220909)
+- [静岡県の桜の案内](https://www.pref.shizuoka.jp/kurashikankyo/shizenkankyo/sakura/1057743/1058447/1058462.html)
+- [地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)
+- [Project PLATEAU](https://www.mlit.go.jp/plateau/)
+- [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
+### プラサ ヴェルデ
+
+- [コンベンションぬまづの公式平面図](https://www.plazaverde.jp/uploads/convention_numazu.pdf)
+- [キラメッセぬまづの公式平面図](https://www.plazaverde.jp/uploads/kiramesse_numazu.pdf)
+- [ホールA図](https://www.plazaverde.jp/img/files/facilitie/01_01_hall_A.pdf)
+- [ホールB図](https://www.plazaverde.jp/img/files/facilitie/02_01_halll_B.pdf)
+- [展示イベントホールの図](https://www.plazaverde.jp/img/files/facilitie/06_multipurpose_hall.pdf)
+- [市民サロン](https://www.plazaverde.jp/img/files/facilitie/07_salon.pdf)
+- [市民ギャラリー](https://www.plazaverde.jp/img/files/facilitie/08_gallery.pdf)
+- [会議室図](https://www.plazaverde.jp/img/files/facilitie/09_kiramesse_meeting_room.pdf)
+- [沼津市の正面外観](https://www.city.numazu.shizuoka.jp/shisei/keikaku/station/shinchoku/utsurikawari/img/2-5.jpg)
+- [施設ギャラリー](https://www.plazaverde.jp/organizer/facilitie/)
+- [屋上緑化広場の写真](https://www.plazaverde.jp/img/visiter/facilitie/img_facilitie_guide_05.jpg)
+- [駐車場の案内図](https://www.plazaverde.jp/img/files/access/parking.pdf)
+- [ホテル公式案内](https://www.daiwaroynet.jp/numazu/facilities/)
+- [ホテルのパンフレット](https://www.daiwaroynet.jp/numazu/assets/hotel_brochure.pdf)
+- [Project PLATEAU](https://www.mlit.go.jp/plateau/)
