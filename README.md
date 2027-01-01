@@ -4,6 +4,8 @@
 
 ## アプリ本体の更新情報
 
+**Windows・Android 版 0.1.32** では、徒歩中に遠くの地形や街並みを簡略化しました。富士スバルライン五合目やあわしまマリンパークなどで、遠くまで見渡すときの描画負荷を抑えます。駅前など建物の多い場所では、日陰や屋根の情報を数フレームに分けて更新します。
+
 **Windows・Android 版 0.1.31** では、広葉樹や自動販売機など58種類の共通オブジェクトを遠くでは簡略化し、近づくと元の細かさに戻します。[富士スバルライン五合目](#富士スバルライン五合目)のミニチュアには地域データから周辺の斜面、道路、森を表示します。
 
 「FPS自動送信」がオンの場合は、施設を出たあとに最低FPS時のポリゴン数も送ります。最低FPSを記録した約1秒間で、最も時間のかかったフレームの三角形数です。情報表示のオン・オフとは別に、設定で送信を止められます。
@@ -144,15 +146,15 @@ Windows・Android 版 0.1.4 以降は、起動後に初めて街を読み込む�
 
 ## Android 版
 
-[Android 版 0.1.31 をダウンロード（APK・49.2 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.31/Norimono-Android-0.1.31.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.31)
+[Android 版 0.1.32 をダウンロード（APK・49.2 MB）](https://github.com/msrot/norimono-world/releases/download/android-v0.1.32/Norimono-Android-0.1.32.apk)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/android-v0.1.32)
 
-Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.30 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
+Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は旧版を削除せずに APK を上書きインストールしてください。0.1.6～0.1.11、0.1.19～0.1.31 から更新する場合は、取得済みの初回データを再利用します。APK を開いてインストールし、赤い飛行機のアイコンから起動してください。初回に地図・駅・乗り物のデータを約306 MB取得します。次回からはオフラインでも遊べます。新しい地域の初回表示には通信が必要です。セーブと取得済みデータは端末のアプリ専用領域に保存されます。
 
 タイトルの「設定」→「追加ダウンロード」から、使いたいものだけを選べます。4K の空（約97 MB、RGB9e5）と詳細な写真地図（約20 MB、ETC2）は Android 用です。立川駅の細部、雲、国分寺駅・西国分寺駅・三鷹駅・ひかりプラザの内装と、[駅・オブジェクトの更新](v2/README.md)は Windows 版と共通です。新しい国立駅は標準データに含まれます。
 
 ## Windows 版
 
-[Windows 64ビット版 0.1.31 をダウンロード（ZIP・35.0 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-aa3e2a36ae3b6f419bad/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-aa3e2a36ae3b6f419bad)
+[Windows 64ビット版 0.1.32 をダウンロード（ZIP・35.1 MB）](https://github.com/msrot/norimono-world/releases/download/win-content-8fe506252b5d3705ce35/Norimono.zip)　[配布ファイル一覧と SHA-256](https://github.com/msrot/norimono-world/releases/tag/win-content-8fe506252b5d3705ce35)
 
 1. `Norimono.zip` を保存し、右クリックで「すべて展開」を選びます。展開先の `Norimono.exe` を開きます。試作版のため未署名です。
 2. 初回は約327 MBのデータを自動で取得します。インターネット接続と1 GBの空き容量をご用意ください。GitHub へのログインは不要です。
@@ -162,7 +164,7 @@ Android 8.0 以降の 64ビット ARM 端末向けです。更新する場合は
 
 **ポータブル版を更新する場合**は、ゲームを終了して `NorimonoData` を残し、その隣の `Norimono.exe` を新しいファイルに置き換えてください。今回の更新時は初回データを再取得します。
 
-[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-aa3e2a36ae3b6f419bad/geodata.zip)（プレイには不要です）
+[出典と利用条件](CREDITS.md) · [フォントのライセンス](NotoSansJP-OFL-1.1.txt) · [地理データの配布用コピー](https://github.com/msrot/norimono-world/releases/download/win-content-8fe506252b5d3705ce35/geodata.zip)（プレイには不要です）
 
 ## Windows 版の高画質データ
 
