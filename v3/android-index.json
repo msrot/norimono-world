@@ -1,0 +1,56 @@
+{
+ "areaMetres": 4096,
+ "revision": 37,
+ "schema": 4,
+ "stream": {
+  "sha": "66debb1e0b6be503b0af13bda7863488417e2651591d36bc8f0a70e470183d47",
+  "size": 567
+ },
+ "scenery": [
+  {
+   "name": "FacilityCatalog.bytes",
+   "sha": "b97cf66da64e2248cf8bd36ba271cd1ef13a17970f37ead6ce0448bcfd6ef53f",
+   "size": 219903
+  },
+  {
+   "name": "FacilitySet.bytes",
+   "sha": "c71829c6f0c1d4481a9bd2349f7d06bf73e2fdf80cf2eb4a2eb74bf2306cea98",
+   "size": 23044696
+  },
+  {
+   "name": "Kunitachi/LaLaport/Frame.bytes",
+   "sha": "d77593e7d4144893fdc07524f12e440c2bc63bda51b5dd8ccfbab0bf30cd55b2",
+   "size": 2882929
+  },
+  {
+   "name": "Kunitachi/LaLaport/Goods.bytes",
+   "sha": "78dcd8fd05f734aa69cf18b25673f041c130138d55ec1977879e3ea8cd3376d8",
+   "size": 99531
+  },
+  {
+   "name": "Kunitachi/NumazuFleet.bytes",
+   "sha": "d2e8aad3179768f188aaa26fc510dff10f017c0395598c56b6ebb97857b51af4",
+   "size": 187860
+  },
+  {
+   "name": "Kunitachi/Ridges.bytes",
+   "sha": "d2e7099fec0031d2eac7861cbb5954d3565487f43cf297ceec22f8ccc094d8b3",
+   "size": 2926277
+  },
+  {
+   "name": "Kunitachi/RoadPaint.bytes",
+   "sha": "85024ae4ae607cfb6b630e605b4054118c249ba66e98262b95ddd87ae780446c",
+   "size": 658523
+  },
+  {
+   "name": "Kunitachi/Signals.bytes",
+   "sha": "36cfbfcbcdb32e2f8da5dcadd7c1302a5e263a342e7dcd01ac860e87c1fcf6ea",
+   "size": 507808
+  },
+  {
+   "name": "station.tachikawa.ready",
+   "sha": "139b2339e73dc9e6e0135bdc8ce71f46da603f4c61123797bba39ea24d775ac7",
+   "size": 29
+  }
+ ]
+}
